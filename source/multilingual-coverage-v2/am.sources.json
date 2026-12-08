@@ -1,0 +1,35 @@
+{
+  "code": "am",
+  "preprocessingVersion": 2,
+  "source": {
+    "url": "https://data.hplt-project.org/three/sorted/amh_Ethi/9_1.jsonl.zst",
+    "sha256": "aab7d303603391c7ec809135d609e25ac633c42e03ed78963e41fe2e05109574",
+    "downloaded": {
+      "bytes": 39845888,
+      "complete": false
+    },
+    "packagingLicense": "CC0-1.0",
+    "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+    "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+  },
+  "counts": {
+    "sentences": 100000,
+    "holdout": 10000,
+    "documents": 907,
+    "eligibleWords": 22775,
+    "domains": 231
+  },
+  "admission": {
+    "minOccurrences": 8,
+    "minDocuments": 5,
+    "minDomains": 3,
+    "maxWordCodepoints": 32
+  },
+  "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+  "outputs": {
+    "_sentences.tsv": "54e8aba4895a02ce973d8441ee9d6b2e9b3b2f5a74cd9d1ab135ce2f01c4e9e1",
+    "_holdout.tsv": "daa37e48076e620ecb64a2924d1896b8091c89fb5d30fa0a8402e91646afbf18",
+    ".eligible.txt": "eda6ff2fae5ce0ccf3606d61ffb032d70bb98a3b6f114277c9de21ded4fbe1be",
+    ".txt": "0594e8f63a4d654a7899670123fc68cadbbbaca2581d2f117bc4a4a70428461b"
+  }
+}

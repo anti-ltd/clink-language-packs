@@ -1,0 +1,104 @@
+{
+  "recipe": {
+    "language": "fil",
+    "sources": [
+      {
+        "path": "extended-corpus/fil_sentences.tsv",
+        "sha256": "9b674a25aeb3ff8237c6cb0cbe4696188bb3ada96ca6e2953ac03e91590e45ff",
+        "receipt": "extended-corpus/fil.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/fil_sentences.tsv",
+        "sha256": "f72c6ced14a26a4b249119a115d194904f983c73c7e150c39164ad53cd56a9f9"
+      }
+    ],
+    "sentences": 30000,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+    "corpusSHA256": "e6d924d179e68fd578a7b253c8c51b035f8b34eedbe5d9367a4767df0b28eae8",
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "fil",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/fil_Latn/9_1.jsonl.zst",
+        "sha256": "4932add290e01fc2d3de45c04cc57ce590cc2dd86ffb447b7d666258a2267a69",
+        "downloaded": {
+          "bytes": 33554432,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 100000,
+        "holdout": 10000,
+        "documents": 1041,
+        "eligibleWords": 10746,
+        "domains": 402
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "lunar-explorer.com": 450,
+        "sfhsa.org": 79,
+        "saveatrain.com": 206,
+        "sccgov.org": 291,
+        "momgrind.com": 325,
+        "omg-solutions.com": 203,
+        "vescell.com": 701,
+        "trainingcognitivo.it": 33,
+        "mgabayani.ph": 133,
+        "fsmarchives.org": 153,
+        "beeblebrox.org": 586,
+        "aqua-arm.com": 1000,
+        "connectionjapan.com": 33,
+        "goodshelp.com": 50,
+        "harpazo.net": 204,
+        "acnn.org": 93,
+        "asopazco.net": 490,
+        "austinpartners.org": 40,
+        "websetnet.net": 976,
+        "vsu-online.info": 77,
+        "com.ph": 326,
+        "raw3h.net": 254,
+        "iglesianicristohinirang.com": 366,
+        "berrygo.fr": 44,
+        "hesperian.org": 47,
+        "vivactis-newton.fr": 112,
+        "usapangpera.ph": 80,
+        "burnbrightlove.com": 625,
+        "cdrewu.edu": 138,
+        "bombora.com": 46,
+        "palawandailynews.com": 71,
+        "model160.com": 196,
+        "sadi.me": 42,
+        "flymedica.pl": 67,
+        "turbomedia.io": 65,
+        "balangigapress.com": 274,
+        "pforex.com": 526,
+        "serve-others.com": 77,
+        "clappify.com": 93,
+        "dayspringchurch-online.com": 390,
+        "mediawar.info": 38
+      },
+      "outputs": {
+        "_sentences.tsv": "9b674a25aeb3ff8237c6cb0cbe4696188bb3ada96ca6e2953ac03e91590e45ff",
+        "_holdout.tsv": "ab344aaaaf5021942a47a9fdad5b603aaa0c4bfa585d9aca035f9758ca16ab6a",
+        ".eligible.txt": "d4a7dd84212dd2cfd2de91507dace4938cdb8db15dff3e1496a692b49d278ec6",
+        ".txt": "ece1a3e40552615c1d7457789836df5c0c3c9e76710b7b5c5270fc58ca820afa"
+      }
+    }
+  ]
+}

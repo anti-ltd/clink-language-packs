@@ -1,0 +1,51 @@
+{
+  "recipe": {
+    "language": "hr",
+    "sourceReceipt": "corpus/hr.sources.json",
+    "sourceSHA256": "d0d5fe58576e24e5bb1061bb13d05615dcee5d2df68a9c9ce0785aa9f372a969",
+    "corpusSHA256": "67097e5e31703d86a0ff62457a5690306c9f2ad7b805f732b37bb068e586b196",
+    "sentences": 22982,
+    "selection": "Seed-42 shuffled first 20000 training-domain HPLT sentences plus up to 5000 original corpus sentences; deduplicated, seed-43 combined shuffle",
+    "epochs": 3,
+    "batch": 512,
+    "bpeMerges": 4000,
+    "seed": 0
+  },
+  "sourceReceipts": [
+    {
+      "code": "hr",
+      "preprocessingVersion": 2,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/hrv_Latn/9_1.jsonl.zst",
+        "sha256": "586381a5b9f71c5c7565fb664f71af30e52c3c390fc4e4f4866af5fdb8126427",
+        "downloaded": {
+          "bytes": 16777216,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 18021,
+        "holdout": 2156,
+        "documents": 242,
+        "eligibleWords": 5523,
+        "domains": 190
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "outputs": {
+        "_sentences.tsv": "467fb98942a96c15eb2571ba87555d8f497b3bfcf6d33dd98eae07a9e4e869f4",
+        "_holdout.tsv": "2c63035d6ca1bfb7b86ec3fcca594ec346d4f83909b13ca49e93c9c7698f411c",
+        ".eligible.txt": "08aa716e3ba3fa23f63f7b072c7be33ede381d54e48ee8a15f394efdf4fb6185",
+        ".txt": "df5f4ca8ae23bfdd86846feccae4741a3ec48230483a06e4182c59bdec33d55a"
+      }
+    }
+  ]
+}

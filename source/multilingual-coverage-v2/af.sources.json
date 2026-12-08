@@ -1,0 +1,35 @@
+{
+  "code": "af",
+  "preprocessingVersion": 2,
+  "source": {
+    "url": "https://data.hplt-project.org/three/sorted/afr_Latn/10_1.jsonl.zst",
+    "sha256": "9e73746f35646ae3dad4ade6abde282af1d7f5aacb584e5e89f2020c3a8bfab9",
+    "downloaded": {
+      "bytes": 12635673,
+      "complete": true
+    },
+    "packagingLicense": "CC0-1.0",
+    "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+    "selection": "HPLT 3 WDS bin 10, language probability >= .95; bounded per-domain contribution"
+  },
+  "counts": {
+    "sentences": 100000,
+    "holdout": 10000,
+    "documents": 1147,
+    "eligibleWords": 10455,
+    "domains": 442
+  },
+  "admission": {
+    "minOccurrences": 8,
+    "minDocuments": 5,
+    "minDomains": 3,
+    "maxWordCodepoints": 32
+  },
+  "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+  "outputs": {
+    "_sentences.tsv": "567eb6ac6c3f0dd6c27d7e958c57753489667a46976704396bc290b2c2826b34",
+    "_holdout.tsv": "e1a6d4c8f01ac0cd80b4dbf556a04ee320ac5dc6193683e789553c0170743fac",
+    ".eligible.txt": "81204aa7ebbe756f8d46afc441cb008102fe1832e753620a48be6a8d4e9c5101",
+    ".txt": "663e4e3537f150894909f1a932c00e62df27aa1c802c02e3bb112278627d601d"
+  }
+}

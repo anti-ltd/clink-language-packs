@@ -1,0 +1,102 @@
+{
+  "recipe": {
+    "language": "mk",
+    "sources": [
+      {
+        "path": "extended-corpus/mk_sentences.tsv",
+        "sha256": "2c616e95bcfa75a6443a4040b6a647262db6411340451bff9af5541c6534999f",
+        "receipt": "extended-corpus/mk.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/mk_sentences.tsv",
+        "sha256": "fc81c08be24f0a4d8c99598644e4d7182b6019660d7d0cbbcc2056bac5367a15"
+      }
+    ],
+    "sentences": 29999,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+    "corpusSHA256": "a14c133621bc8ed38312467ed605aaac8343fc141f44f40665aa05c28ce532fe",
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "mk",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/mkd_Cyrl/9_1.jsonl.zst",
+        "sha256": "3ce331853af00afb4590c93d48d2af644ac89a9c349f6f635e99567f94fa78c0",
+        "downloaded": {
+          "bytes": 33554432,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 100000,
+        "holdout": 10000,
+        "documents": 1270,
+        "eligibleWords": 18336,
+        "domains": 359
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "okno.mk": 1000,
+        "panacea.mk": 263,
+        "inovativnost.mk": 769,
+        "24vakti.mk": 98,
+        "org.mk": 1000,
+        "glasnik.mk": 1000,
+        "javno.mk": 417,
+        "apliciraj.mk": 63,
+        "it.mk": 339,
+        "pressingtv.mk": 194,
+        "strelec.mk": 54,
+        "ldp.mk": 209,
+        "franchising.mk": 83,
+        "alkoholizam.net": 71,
+        "outboard-boat-motor-repair.com": 81,
+        "beyondtheresults.com": 40,
+        "skopje.global": 42,
+        "afd.mk": 27,
+        "brainster.co": 138,
+        "fondumozamenhof.org": 65,
+        "healthcarestudies.com": 1000,
+        "krajbrezjenadvasprotivnisveta.com": 239,
+        "keramikajovanovic.mk": 39,
+        "kupinapopust.mk": 70,
+        "academiccourses.com": 982,
+        "lenka.mk": 343,
+        "loza.mk": 77,
+        "securityinabox.org": 86,
+        "romasosprilep.org": 106,
+        "patuvanja.info": 116,
+        "vallery.mk": 60,
+        "kukuriku.mk": 256,
+        "org.ua": 203,
+        "lgbti.mk": 118,
+        "thebrandview.co": 44,
+        "nemrazi.mk": 25,
+        "idsbiolozi.com": 56,
+        "theforexclub.eu": 54,
+        "tax-definition.org": 173
+      },
+      "outputs": {
+        "_sentences.tsv": "2c616e95bcfa75a6443a4040b6a647262db6411340451bff9af5541c6534999f",
+        "_holdout.tsv": "85843421fb9020287b7c6a1e97689bffee29e8355af3cae654cd6081eebbd98b",
+        ".eligible.txt": "9fa402eeaa91a29ea38560314bbb757286e4aa771df0796c6b6cf6d0f72cfdd9",
+        ".txt": "d0140dbb1d95bdeb61c6075d6434646faecec307eddb4439171ef64df6d87139"
+      }
+    }
+  ]
+}

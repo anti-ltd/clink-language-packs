@@ -1,0 +1,38 @@
+{
+  "languages": 79,
+  "totals": {
+    "n": {
+      "baseline": 124648,
+      "candidate": 124648
+    },
+    "top1": {
+      "baseline": 8391,
+      "candidate": 12818
+    },
+    "top3": {
+      "baseline": 15088,
+      "candidate": 21746
+    },
+    "prefixRows": {
+      "baseline": 462079,
+      "candidate": 462079
+    },
+    "prefixTop3": {
+      "baseline": 232838,
+      "candidate": 248027
+    }
+  },
+  "limitations": [
+    "English-quality parity is not established by heterogeneous language corpora.",
+    "French and Serbian context alternatives were rejected; no aggregate top1/top3/prefixTop3 score losses remain on either measured backend.",
+    "Six retained-literal repair misses remain documented; do not weaken preservation or hardcode word maps."
+  ],
+  "selectedModels": {
+    "updated": 57,
+    "retained": 22
+  },
+  "contextSelection": {
+    "fr": "Original next-word pairs remapped to expanded dictionary; extra pairs rejected",
+    "sr": "Original next-word pairs retained; proposed CPP1 omitted"
+  }
+}

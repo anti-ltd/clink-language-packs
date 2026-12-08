@@ -1,0 +1,105 @@
+{
+  "recipe": {
+    "language": "si",
+    "sources": [
+      {
+        "path": "balanced-corpus/si_sentences.tsv",
+        "sha256": "252d3feec6dcee80e82f19b8f0b50b13c62b88a3903a26515b5148be183ae935",
+        "receipt": "balanced-corpus/si.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/si_sentences.tsv",
+        "sha256": "4efebb70b3152ff0d48bf17802b8f7249a045bdc3a0ace7e1d980184a724b750"
+      }
+    ],
+    "sentences": 50074,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first50000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream. Continued for three additional epochs at learning rate0.0005; Adam restarted from frozen three-epoch weights; exact BPE token IDs reused.",
+    "corpusSHA256": "158d4e9d8b929e965246756eec75f0e324b1db271724e7691cf40413d336e945",
+    "bpeMerges": 12000,
+    "epochs": 6,
+    "batch": 512,
+    "seed": 0,
+    "window": 12,
+    "vocabularySource": "/Volumes/Whitehouse/Clink-iOS/test-results/multilingual-models-remaining/.build/remaining-resources/Lexicons/si.bpevocab",
+    "continuedFromCheckpointSHA256": "a59bb12452325a27356b90ebb56b5a342f2277579f60bec3b23cab0169479493",
+    "reuseVocabularySHA256": "d39effdfa69166ca762dac7c36ba493cb04c224fb9a00d3704294bfae3befdae",
+    "learningRateSchedule": [
+      {
+        "epochs": [
+          0,
+          1,
+          2
+        ],
+        "learningRate": 0.001
+      },
+      {
+        "epochs": [
+          3,
+          4,
+          5
+        ],
+        "learningRate": 0.0005
+      }
+    ]
+  },
+  "sourceReceipts": [
+    {
+      "code": "si",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/sin_Sinh/9_1.jsonl.zst",
+        "sha256": "39417f6bc96008a79fbb273ade2417de4ae4afa8fe27693f2d1cc849e8013b0f",
+        "downloaded": {
+          "bytes": 16777216,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 50000,
+        "holdout": 5000,
+        "documents": 527,
+        "eligibleWords": 9088,
+        "domains": 145
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "lankanewsweb.net": 500,
+        "silumina.lk": 500,
+        "srilankabrief.org": 290,
+        "tax-definition.org": 500,
+        "divaina.lk": 500,
+        "vivaranews.com": 500,
+        "lankadaily.com": 337,
+        "sannasa.lk": 24,
+        "hirufm.lk": 97,
+        "questiontime.me": 36,
+        "jiudingmaterial.com": 77,
+        "vikalpa.org": 465,
+        "odmce.com": 28,
+        "lakehouse.lk": 186,
+        "dingdangpets.com": 38,
+        "newswave.lk": 230,
+        "topic.lk": 69,
+        "direction.lk": 136,
+        "colomboguardian.com": 333,
+        "nandimaledirisooriya.com": 83,
+        "ibf-geneva.org": 71
+      },
+      "outputs": {
+        "_sentences.tsv": "252d3feec6dcee80e82f19b8f0b50b13c62b88a3903a26515b5148be183ae935",
+        "_holdout.tsv": "fd3241b3506cd2dcd34be3f15d8e4b55de3af4fd9884f4e7123f6333dbacacc3",
+        ".eligible.txt": "e52c5616b103b089a133d2d930d2a014b50463d26eed0cc2f9dca41d1ff4efc1",
+        ".txt": "845c22abe5c54e80d3d2fdab65b3c9cab0fbd990c90fd04ecfe708668e806fa6"
+      }
+    }
+  ]
+}

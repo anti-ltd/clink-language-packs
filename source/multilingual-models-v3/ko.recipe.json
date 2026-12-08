@@ -1,0 +1,130 @@
+{
+  "recipe": {
+    "language": "ko",
+    "sources": [
+      {
+        "path": "extended-corpus/ko_sentences.tsv",
+        "sha256": "fa417cf980579e80c8becb4da03323ac398e27133ff0bb7c70287a25bf345c31",
+        "receipt": "extended-corpus/ko.sources.json"
+      },
+      {
+        "path": "Tools/wordlists/ko_sentences.tsv",
+        "sha256": "85293e094255b22e486f29cfbfcc0e347a55cbbc02bc4c1edf73cfab8ca4dcaf"
+      }
+    ],
+    "sentences": 64998,
+    "selection": "Deduplicated normalized training-domain sentences from balanced and expanded corpora, seed71 first60000; up to5000 original sentences seed72, final deduplicated shuffle seed73. Domain-held-out rows excluded upstream.",
+    "corpusSHA256": "5a835eb1fa3a2de20d4d522c74939d59821abdb05774f81343af8be2ba45233c",
+    "bpeMerges": 12000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "ko",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/kor_Hang/9_1.jsonl.zst",
+        "sha256": "21d61ec963cffdea79e536cbdda855e022a13d39aa5add281f63c04bf44b9ffe",
+        "downloaded": {
+          "bytes": 33554432,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 100000,
+        "holdout": 10000,
+        "documents": 1628,
+        "eligibleWords": 21809,
+        "domains": 593
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "equalityact.kr": 46,
+        "zumst.com": 121,
+        "huffingtonpost.kr": 182,
+        "donga.com": 1000,
+        "ebmkorea.com": 52,
+        "kai-webzine.com": 68,
+        "com.cn": 469,
+        "notion.so": 27,
+        "pennmike.com": 23,
+        "go.kr": 1000,
+        "lightingnews.net": 45,
+        "hellot.net": 135,
+        "msdmanuals.com": 1000,
+        "festivalall.net": 40,
+        "repress.kr": 79,
+        "mariasarang.net": 47,
+        "kaistalumni.com": 96,
+        "hankyung.com": 815,
+        "favoriteme.kr": 41,
+        "icgbooks.net": 148,
+        "commbooks.com": 163,
+        "dbw.cn": 49,
+        "chohanlab.net": 58,
+        "kind-they-see.com": 263,
+        "minumsa.com": 61,
+        "samrocktw.com": 13,
+        "suffered-he-needs.com": 311,
+        "icrowdkorean.com": 22,
+        "jmpca.org": 94,
+        "sapyoung.com": 47,
+        "bookiessite.com": 103,
+        "dailywrn.com": 136,
+        "bifan.kr": 19,
+        "museumnews.kr": 115,
+        "onyangnews.com": 7,
+        "filmbusan.kr": 53,
+        "gujoron.com": 126,
+        "sworldrecord.com": 25,
+        "allergymedford.com": 403,
+        "xsplit.com": 38,
+        "appier.com": 481,
+        "e-newsp.com": 222,
+        "dolche-vita-yar.ru": 247,
+        "kangnung.org": 44,
+        "bygrace.kr": 35,
+        "ihg.com": 34,
+        "kcm.kr": 97,
+        "suyeong.net": 34,
+        "skecoplant.com": 21,
+        "lifein.news": 52,
+        "ybstv.net": 212,
+        "yagongso.com": 36,
+        "kjpbt.org": 15,
+        "seban.kr": 195,
+        "jejuin.org": 48,
+        "komacon.kr": 109,
+        "nongmin.com": 24,
+        "raphacom.net": 111,
+        "ehnews.net": 17,
+        "seoul.kr": 44,
+        "sponews.kr": 50,
+        "hyosungfms.com": 42,
+        "theteams.kr": 62,
+        "newsroh.com": 42,
+        "keri.org": 86,
+        "nowart.kr": 47,
+        "joohoshin.me": 53
+      },
+      "outputs": {
+        "_sentences.tsv": "fa417cf980579e80c8becb4da03323ac398e27133ff0bb7c70287a25bf345c31",
+        "_holdout.tsv": "a91561268c7abe4ab80ef284b6ec3a81a9c2f8c65c0d6d076ba7a99dc08c5f74",
+        ".eligible.txt": "000d3c9e02fd397731197053480487839ced41bbcbd96e45d074e929cbe0fc79",
+        ".txt": "08846367ba4a61ec669f48fed12c63710aa29c970bb46a42228b1b339da5f628"
+      }
+    }
+  ]
+}

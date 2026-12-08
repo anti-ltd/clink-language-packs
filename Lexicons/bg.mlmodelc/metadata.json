@@ -7,9 +7,9 @@
         "hasShapeFlexibility" : "0",
         "isOptional" : "0",
         "dataType" : "Float16",
-        "formattedType" : "MultiArray (Float16 1 × 12065)",
+        "formattedType" : "MultiArray (Float16 1 × 8073)",
         "shortDescription" : "",
-        "shape" : "[1, 12065]",
+        "shape" : "[1, 8073]",
         "name" : "logProbs",
         "type" : "MultiArray"
       }
@@ -60,7 +60,7 @@
       "name" : "MLModelType_mlProgram"
     },
     "userDefinedMetadata" : {
-      "com.github.apple.coremltools.conversion_date" : "2026-07-21",
+      "com.github.apple.coremltools.conversion_date" : "2026-10-21",
       "com.github.apple.coremltools.source" : "torch==2.8.0",
       "com.github.apple.coremltools.version" : "9.0",
       "com.github.apple.coremltools.source_dialect" : "TorchScript"

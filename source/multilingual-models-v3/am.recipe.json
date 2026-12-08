@@ -1,0 +1,246 @@
+{
+  "recipe": {
+    "language": "am",
+    "sources": [
+      {
+        "path": "balanced-corpus/am_sentences.tsv",
+        "sha256": "ed80bc4317586f1f740cf142a6556913ec12c967af12d281f803d761cd2924ee",
+        "receipt": "balanced-corpus/am.sources.json"
+      },
+      {
+        "path": "expanded-corpus/am_sentences.tsv",
+        "sha256": "cb2c51665a1c302b88c8182305b6856f7ba6834a5efa48534c51f00b2fd56e7d",
+        "receipt": "expanded-corpus/am.sources.json"
+      },
+      {
+        "path": "expanded-corpus-bin9/am_sentences.tsv",
+        "sha256": "f0fcf32ec38ce92ee8b136a55fce70b221c0694c61ad5add47c320abc0e7b772",
+        "receipt": "expanded-corpus-bin9/am.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/am_sentences.tsv",
+        "sha256": "d71b2402a329abe20b866a6e39e9bafa5f75433c2bfb7b6ac3f865e756d0b9d7"
+      }
+    ],
+    "sentences": 60312,
+    "selection": "Deduplicated normalized training-domain sentences from balanced and expanded corpora, seed71 first60000; up to5000 original sentences seed72, final deduplicated shuffle seed73. Domain-held-out rows excluded upstream. Continued for three additional epochs at learning rate0.0005; Adam restarted from frozen three-epoch weights; exact BPE token IDs reused.",
+    "corpusSHA256": "237bfcf1dd13ef45ae5736a87ba95e7325134c74e2bbf52562641be434a98cdf",
+    "bpeMerges": 12000,
+    "epochs": 6,
+    "batch": 512,
+    "seed": 0,
+    "window": 12,
+    "vocabularySource": "/Volumes/Whitehouse/Clink-iOS/test-results/multilingual-models-remaining/.build/refined-resources/Lexicons/am.bpevocab",
+    "continuedFromCheckpointSHA256": "1f5d092fe06d2a5c64282c62af91732eee93bbe6a718194d336f715abd69c090",
+    "reuseVocabularySHA256": "4eee1563ff6f3c48b53e2572e30989347eabf0d7fd6de21b71b21e2e7a24d747",
+    "learningRateSchedule": [
+      {
+        "epochs": [
+          0,
+          1,
+          2
+        ],
+        "learningRate": 0.001
+      },
+      {
+        "epochs": [
+          3,
+          4,
+          5
+        ],
+        "learningRate": 0.0005
+      }
+    ]
+  },
+  "sourceReceipts": [
+    {
+      "code": "am",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/amh_Ethi/9_1.jsonl.zst",
+        "sha256": "15682b2ae2418ba8c8e9b9db2638a5bd32ed9429d584c5fa5629099ee2bc5a69",
+        "downloaded": {
+          "bytes": 16777216,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 50000,
+        "holdout": 5000,
+        "documents": 422,
+        "eligibleWords": 13162,
+        "domains": 184
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "soccerethiopia.net": 500,
+        "minbertv.com": 110,
+        "ethiopiansite.com": 293,
+        "kassagebremariam.com": 59,
+        "video-chat.cn": 500,
+        "ethiothinkthank.com": 298,
+        "ethiocist.org": 43,
+        "ethiopanorama.com": 237,
+        "ahatitewahedo.com": 139,
+        "blogspot.kr": 362,
+        "co.il": 500,
+        "eotc-mkidusan.org": 54,
+        "hornaffairs.com": 454,
+        "internetional.news": 1,
+        "amharic-zehabesha.com": 500,
+        "healthtrip.com": 199,
+        "elcentrodelaraza.org": 32,
+        "video-chat.love": 500,
+        "abbaymedia.info": 57,
+        "robemedia.com": 156,
+        "yehabesha.com": 6
+      },
+      "outputs": {
+        "_sentences.tsv": "ed80bc4317586f1f740cf142a6556913ec12c967af12d281f803d761cd2924ee",
+        "_holdout.tsv": "3471b4351de7b132a51f7e2e43ebf8ffc49b380f1965d27e9bbd92911acc4a63",
+        ".eligible.txt": "26cbc60bf865e84e20a98256792a74b8b849c7b6342baa844d960879b650388d",
+        ".txt": "e7855032738a023daef6be1d24ec66937badc3624854367a6b6a33ad07b92bf1"
+      }
+    },
+    {
+      "code": "am",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/amh_Ethi/10_1.jsonl.zst",
+        "sha256": "e9e120a120d7ec8f3d3dae735aa8544533b6f7f68b17f569e8eb6176ae0e8071",
+        "downloaded": {
+          "bytes": 881021,
+          "complete": true
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 10, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 8975,
+        "holdout": 429,
+        "documents": 95,
+        "eligibleWords": 2722,
+        "domains": 54
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "amharic-zehabesha.com": 207,
+        "ethiothinkthank.com": 62,
+        "tenaadam.com": 8,
+        "hornaffairs.com": 48,
+        "uthiopia.com": 104
+      },
+      "outputs": {
+        "_sentences.tsv": "cb2c51665a1c302b88c8182305b6856f7ba6834a5efa48534c51f00b2fd56e7d",
+        "_holdout.tsv": "81fd44151a20a50f63aafc1f4d9c5d398de2135a07c6a11431e1a3f3357cfa40",
+        ".eligible.txt": "f7e099be47781c3c702955e1e0b30d52196337bee0c3f885ac94db000592bd40",
+        ".txt": "d53a636113e6e0f21f66387d680d77e6bed2a6a9cf0a7c3935ef055de5c1bb0b"
+      }
+    },
+    {
+      "code": "am",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/amh_Ethi/9_1.jsonl.zst",
+        "sha256": "d3513791ad9feb7feeaad8457d8e126593ee66a6c37c4b8f4f327378deeed15e",
+        "downloaded": {
+          "bytes": 67108864,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 200000,
+        "holdout": 20000,
+        "documents": 2147,
+        "eligibleWords": 39764,
+        "domains": 346
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "soccerethiopia.net": 2000,
+        "minbertv.com": 110,
+        "ethiopiansite.com": 2000,
+        "kassagebremariam.com": 95,
+        "video-chat.cn": 1874,
+        "ethiothinkthank.com": 1153,
+        "ethiocist.org": 712,
+        "ethiopanorama.com": 376,
+        "ahatitewahedo.com": 139,
+        "blogspot.kr": 549,
+        "co.il": 1055,
+        "eotc-mkidusan.org": 104,
+        "hornaffairs.com": 1928,
+        "internetional.news": 18,
+        "amharic-zehabesha.com": 1387,
+        "healthtrip.com": 783,
+        "elcentrodelaraza.org": 32,
+        "video-chat.love": 700,
+        "abbaymedia.info": 1089,
+        "robemedia.com": 203,
+        "yehabesha.com": 286,
+        "axumawian.com": 203,
+        "dw-inductionheater.com": 552,
+        "wa.gov": 66,
+        "kolfeprosperityparty.org": 115,
+        "bumrungrad.com": 5,
+        "oftsion.org": 408,
+        "ethiopianthisweek.com": 48,
+        "edu.et": 103,
+        "teaminitiatives.org": 274,
+        "hiberradio.com": 15,
+        "addisdimts.com": 194,
+        "huludaily.com": 79,
+        "joinsafedeal.com": 68,
+        "fashionrebelsbook.com": 90,
+        "gonderhibret.org": 93,
+        "outboard-boat-motor-repair.com": 202,
+        "fepethiopia.com": 5,
+        "eotc-nassu.org": 52,
+        "ethiopianlaw.com": 20,
+        "afarnrscouncil.com": 66,
+        "hmtcmachinery.com": 60,
+        "cryptit.at": 63,
+        "gutenbergmachines.com": 134,
+        "ethiopiannewsdigest.com": 103,
+        "savokusic.com": 93,
+        "turbomedia.io": 37,
+        "ethiopiantruth.com": 14,
+        "ethiopianembassy.org": 97,
+        "rebootconsult.com": 17,
+        "thelydiapost.com": 120,
+        "ethiopianyouthdemocrats.com": 11
+      },
+      "outputs": {
+        "_sentences.tsv": "f0fcf32ec38ce92ee8b136a55fce70b221c0694c61ad5add47c320abc0e7b772",
+        "_holdout.tsv": "d3a45fca79b7ce2a86925313bae08cfca70d961cc9fa9effb3ab55ccc0bab1ea",
+        ".eligible.txt": "38f699033286b2c479973a922787c40c84fea88ab05181136fb4aa6d78ad92cf",
+        ".txt": "05515853f447c51746805c12ae236c2cab0db58e3177a527ab43275751ebcbb6"
+      }
+    }
+  ]
+}

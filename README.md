@@ -42,7 +42,7 @@ Clink ships English in the app, then downloads the languages you choose. A pack 
 | 🇹🇭 Thai ★★★★ | 🇮🇳 Tamil ★★★ | 🇮🇳 Telugu ★★★ |
 | 🇵🇭 Tagalog ★★★★★ | 🇹🇿 Swahili ★★★ | 🇵🇰 Urdu ★★★ |
 | 🇵🇰 Roman Urdu (Latin Urdu) ★★★★★ |
-| 🇵🇭 Filipino — in preparation |
+| 🇵🇭 Filipino | 🇲🇹 Maltese | 🇲🇦 Standard Moroccan Tamazight |
 
 **Pack-depth key:** ★★★★★ dictionary + next-word model + neural model; ★★★★ dictionary + neural model; ★★★ dictionary + next-word model; ★★ dictionary only. Ratings describe shipped on-device assets, not the importance, quality, or fluency of a language.
 
@@ -107,8 +107,7 @@ assets. `tools/build-wave.py --train` builds reviewed entries and preserves an
 existing neural model unless `FORCE_RETRAIN=1` is set.
 
 Roman Urdu (`ur_latn`) is a separate Latin QWERTY typing pack alongside Urdu
-(`ur`), which uses its Urdu-script keyboard. Both work offline after installation. Android uses the dictionary and next-word
-model; Core ML neural ranking is an optional iOS enhancement.
+(`ur`), which uses its Urdu-script keyboard. Both work offline after installation. Both iOS and Android use the dictionary, next-word model and available neural ranking.
 `make train-roman-urdu` builds the dictionary, observed next-word pairs and matching
 BPE neural model from Zareen Sharf's [Roman Urdu Data Set](https://doi.org/10.24432/C58325)
 (UCI, 2017), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
@@ -133,7 +132,7 @@ Scottish Gaelic (`gd`) and Welsh (`cy`) use the existing Latin QWERTY layout.
 `make train-celtic` fetches their CC BY 2.0 FR Tatoeba sentence exports and
 derives each dictionary, next-word model, and neural model from the same source.
 
-The current wave has 37 completed direct-language packs. Five IME entries remain
+The current wave has 40 completed direct-language packs. Five IME entries remain
 intentionally blocked: `zh_hant_pinyin`, `zh_hant_zhuyin`, `zh_hant_wubi`,
 `yue_jyutping`, and `ja_romaji`. They require a redistributable reading/code to
 candidate source *and* an input-composition recipe that preserves the intended
@@ -250,6 +249,22 @@ version `1`, word count, then one little-endian UInt32 observed count per word
 ID. Older CLEX1 readers ignore the section. Updated Clink readers distinguish
 unavailable metadata from a measured zero and read counts from the existing
 memory mapping. Legacy and imported packs remain valid without the section.
+
+Vocabulary expansion can use `--coverage-only-additions` with a conservative
+`--max-added-logp -6.5`, a multi-domain `--allowed-additions` list and explicit
+minimum observation counts. The optional CLEX1 `CVOC` section contains its tag,
+little-endian version `1`, word count, then one byte per word ID: `0` retains
+ordinary dictionary authority; `1` marks attested coverage. Updated readers
+recognize and suggest coverage entries while preserving them as typed, but do
+not silently replace another word with one merely because it is a neighbour.
+Personal vocabulary and curated choices retain their authority. `CVOC` follows
+`CBOS` when both exist; every ID-remapping tool must preserve both sections.
+Older readers ignore optional sections, so coverage entries must also retain
+conservative priors. A malformed recognized confidence row is rejected.
+
+Model replacements carry `source/<code>.training.json` receipts bound to the exact vocabulary, weights and graph hashes. The release manifest verifies those hashes before using the recorded sentence count and model version. Keep the training sample selection, recipe and source attribution with the receipt; a raw corpus file left beside a replacement is not evidence of its training size.
+
+The multilingual coverage repair is recorded in `source/multilingual-coverage-v2/`: source selection receipts and compressed aggregate word/pair evidence for 19 expanded packs, plus paired-ID normalization and adjacency-repair receipts. HPLT packaging is CC0; underlying website text retains its original rights. Raw web sentences are not redistributed here. Domain-held-out checks are distinct from language fluency review, and these assets do not certify English-level quality in every language.
 
 Updating local assets does not update installed dictionaries. Publish the
 verified assets through the normal complete release manifest, and ensure Clink
@@ -378,3 +393,5 @@ Keep `Lexicons/`, `tools/`, and `.github/workflows/` in your fork. Build or upda
 ## Platform availability
 
 `platforms.json` sets the default platform for packs in this repository and optional overrides keyed by pack ID (language code or locale for language packs). Use `ios`, `android`, or `both`. The manifest builder writes `platform` on every entry; older entries without it mean `both`. Platform targeting affects repository discovery and downloads, not the portable format of a person’s own exported content.
+
+The next multilingual model update is recorded in `source/multilingual-models-v3/`: 57 selected replacement models, paired asset hashes, source receipts and aggregate dictionary evidence. All 79 language resources were compared on both inference backends and checked through iOS and Android entry paths. The original model is retained where its replacement did not improve the measured results. French retains its original next-word pairs with the expanded dictionary; Serbian retains its original context data. Six documented typo-repair tradeoffs remain, and these checks do not establish native-speaker fluency or English-level parity. These local changes have not been published as a pack release.

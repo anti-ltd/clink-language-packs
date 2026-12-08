@@ -1,0 +1,126 @@
+{
+  "recipe": {
+    "language": "nl",
+    "sources": [
+      {
+        "path": "extended-corpus/nl_sentences.tsv",
+        "sha256": "858e6200a7347375157c993562217cb9e02932ca688c1000b520acae77408f6d",
+        "receipt": "extended-corpus/nl.sources.json"
+      },
+      {
+        "path": "Tools/wordlists/nl_sentences.tsv",
+        "sha256": "b42a89a7e30ee64ee3433f8ce8198a7c10a49598cd5a00c6873b8b795bea710a"
+      }
+    ],
+    "sentences": 64997,
+    "selection": "Deduplicated normalized training-domain sentences from balanced and expanded corpora, seed71 first60000; up to5000 original sentences seed72, final deduplicated shuffle seed73. Domain-held-out rows excluded upstream.",
+    "corpusSHA256": "cdab8059723db8711c3e9f8c341d21667abf92e725727b2b075a374fd61af4ae",
+    "bpeMerges": 12000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "nl",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/nld_Latn/9_1.jsonl.zst",
+        "sha256": "b979f04fa0e92e0dd2e57d883974b99026718da8a50742723808a23e629c5487",
+        "downloaded": {
+          "bytes": 33554432,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 100000,
+        "holdout": 10000,
+        "documents": 710,
+        "eligibleWords": 11378,
+        "domains": 493
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "woonregieconsulting.nl": 64,
+        "buyphenqcheapin.com": 69,
+        "sportunie.nl": 73,
+        "jelenjenmeganeten.eu": 116,
+        "neutraalbredene.org": 160,
+        "tveet.nl": 271,
+        "muaythai-boksen.nl": 92,
+        "bartboskaljon.nl": 97,
+        "eugendeboer.com": 180,
+        "tweakers.net": 390,
+        "nieuwslog.nl": 56,
+        "liberales.be": 413,
+        "zwaremetalen.com": 187,
+        "news-medical.net": 53,
+        "flair.be": 145,
+        "peaceandloveism.com": 93,
+        "fnvbondgenoten.nl": 56,
+        "agentschapnl.nl": 128,
+        "oficinadepsicologia.com": 139,
+        "templatenetwork.org": 151,
+        "encyclo.nl": 195,
+        "rabomobiel.nl": 104,
+        "communityofpeace.net": 79,
+        "tmf.nl": 106,
+        "anno70.nl": 44,
+        "dirkzwager.nl": 93,
+        "cindyreist.be": 250,
+        "slapenisgoed.nl": 147,
+        "uitvaartplek.nl": 778,
+        "estade.nl": 85,
+        "planonsoftware.com": 54,
+        "slydregt.nu": 91,
+        "myhappypetshop.com": 58,
+        "alifetimeofhappiness.com": 79,
+        "scientanova.com": 75,
+        "homeopathiewinschoten.nl": 297,
+        "dokter.nl": 130,
+        "kinderdagverblijfpimmie.nl": 64,
+        "wikikids.nl": 430,
+        "modafinilbuynow.com": 435,
+        "bijbelcitaat.be": 92,
+        "bijleshuis.nl": 114,
+        "guidetoiceland.is": 114,
+        "mudsweattrails.nl": 420,
+        "krapuul.nl": 135,
+        "petities.nl": 110,
+        "astroangels.nl": 177,
+        "xxxstory.nl": 733,
+        "restauratoren.nl": 145,
+        "klimaan.be": 188,
+        "ca1000.be": 173,
+        "reviews.nl": 67,
+        "mobielabonnement.eu": 82,
+        "civismundi.nl": 160,
+        "ambulanceblog.nl": 65,
+        "healthyandbeautiful.nl": 116,
+        "travel-magazine.be": 114,
+        "agii.be": 35,
+        "smvi.nl": 35,
+        "oefentherapiezaandam.nl": 75,
+        "12of12.com": 66,
+        "pforex.com": 138,
+        "columbusmagazine.nl": 119
+      },
+      "outputs": {
+        "_sentences.tsv": "858e6200a7347375157c993562217cb9e02932ca688c1000b520acae77408f6d",
+        "_holdout.tsv": "ceffc54f45a9f698e760691ead8554edbf8f16701aff0cdcf614da80b821d6a9",
+        ".eligible.txt": "4691d95eefe3ff15e0f15dc229f8317011676e6cacf6288a49ef7094d8d4e784",
+        ".txt": "1feb41aad3fdcf61abc9fa92de1b7ffc13f64e886fd21cb602fd7c2a5df8f47b"
+      }
+    }
+  ]
+}

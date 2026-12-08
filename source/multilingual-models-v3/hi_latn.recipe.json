@@ -1,0 +1,39 @@
+{
+  "recipe": {
+    "language": "hi_latn",
+    "sources": [
+      {
+        "path": "romanized-corpus/hi_latn_sentences.tsv",
+        "sha256": "4ee341d63beb89a0c0a72a6fc95cbce68f4919a648aeafac281fd9a302dccf70",
+        "receipt": "romanized-corpus/hi_latn.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/hi_latn_sentences.tsv",
+        "sha256": "5164a65cbe9084b87ebee9eea975dc00e9cfc89ffed5ca5bc55777b792266211"
+      }
+    ],
+    "sentences": 18691,
+    "selection": "Source-group-held-out human-authored Romanized corpus training rows plus up to60000 original corpus rows, deduplicated and shuffled seed73; all new held-out rows excluded upstream.",
+    "corpusSHA256": "5e97c706042b9fa1e5d318fc34356952864290afd1fa90dc56f0b5217c5ed6e6",
+    "bpeMerges": 12000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "url": "https://huggingface.co/datasets/LingoIITGN/HinGE/resolve/main/HinGE.csv",
+      "name": "HinGE",
+      "author": "Vivek Srivastava and Mayank Singh, Lingo Research Group IIT Gandhinagar",
+      "license": "CC-BY-4.0",
+      "scope": "Only Human-generated Hinglish; WAC and PAC generated columns excluded. Authored translations, not spontaneous chat.",
+      "sha256": "dcfaf37ca9d7528e27da7be6b0cfffafb8bbe7825fe4da45077b96236cd9c9c3",
+      "trainingRows": 4981,
+      "heldoutRows": 638,
+      "excludedOriginalTraining": 0,
+      "split": "SHA256 source identity mod10=0 heldout; normalized duplicates and all exact original training sentences excluded",
+      "sourceGroups": 1976
+    }
+  ]
+}

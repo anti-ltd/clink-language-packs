@@ -1,0 +1,116 @@
+{
+  "recipe": {
+    "language": "fa",
+    "sources": [
+      {
+        "path": "extended-corpus/fa_sentences.tsv",
+        "sha256": "37514712434d45d45fab9ca7f06416c0c0972a028af1809c0d5146030cb7d21e",
+        "receipt": "extended-corpus/fa.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/fa_sentences.tsv",
+        "sha256": "60d0e5c5ef2974c2bec7e7612d3d3b086a49079d23d4919051d736f704aadaaa"
+      }
+    ],
+    "sentences": 29996,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+    "corpusSHA256": "de318abb48178be2bcefc48029142fbd3f8ea0feafa171a81a1e2a708a980483",
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "fa",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/pes_Arab/9_1.jsonl.zst",
+        "sha256": "f09ac54c9723ad1a134445233f9503bc53dc19b9f40a12aa46efbd5ef74ffabf",
+        "downloaded": {
+          "bytes": 33554432,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 100000,
+        "holdout": 10000,
+        "documents": 997,
+        "eligibleWords": 15206,
+        "domains": 560
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "memareno.com": 123,
+        "kar-online.com": 1000,
+        "khabarban.com": 186,
+        "tarikhema.org": 55,
+        "asarartmagazine.ir": 56,
+        "didarnews.ir": 231,
+        "roshangari.info": 196,
+        "tehranpethotel.ir": 975,
+        "cinemacinema.ir": 734,
+        "javanonline.ir": 212,
+        "donya-e-eqtesad.com": 464,
+        "manutd.ir": 45,
+        "carnet.ir": 151,
+        "anthropologyandculture.com": 204,
+        "jsnews.ir": 57,
+        "apmov.ir": 56,
+        "homeservize.com": 50,
+        "vinapress.ir": 70,
+        "hamiyannevelayat.ir": 87,
+        "asreghaem.ir": 60,
+        "ac.ir": 774,
+        "bicycle-kh.ir": 76,
+        "heavyratechampion.com": 43,
+        "lovesradio.com": 281,
+        "cabinsteel.ir": 343,
+        "iranpavilion-venice.ir": 396,
+        "shia-news.com": 69,
+        "ibmp.ir": 48,
+        "phdhonar.ir": 42,
+        "angahmag.com": 491,
+        "nadastan.com": 209,
+        "ketabchi.com": 97,
+        "mostaghel.ir": 63,
+        "cafewriters.xyz": 131,
+        "titrhonar.ir": 51,
+        "hooras.ir": 137,
+        "daraian.com": 54,
+        "eleconf.ir": 85,
+        "avangard.ir": 42,
+        "azariha.org": 63,
+        "kurdpress.com": 177,
+        "gadgetnews.net": 454,
+        "shahin-club.ir": 132,
+        "bailaw.ir": 50,
+        "iran-pedia.org": 97,
+        "iranhumanrights.org": 34,
+        "cinemapress.ir": 172,
+        "choobiner.ir": 67,
+        "alkhorasaniun.com": 62,
+        "gozaresh.com": 42,
+        "bekindtozombies.com": 51,
+        "zeitoons.com": 117,
+        "wikishimi.com": 38
+      },
+      "outputs": {
+        "_sentences.tsv": "37514712434d45d45fab9ca7f06416c0c0972a028af1809c0d5146030cb7d21e",
+        "_holdout.tsv": "a18ea7bf48c4eb1338a9b56a8350625143cfb14f3ba7c6cd0b1dd0e70a7da36b",
+        ".eligible.txt": "f0a199a0119408c86dfa85d2f4d3560d586ae839525a63cf86bb249a055d94e9",
+        ".txt": "4296550f0d4efbf03def2bf75a6cf921964b35a6b7b81f7dcd2ba7768ca843fd"
+      }
+    }
+  ]
+}

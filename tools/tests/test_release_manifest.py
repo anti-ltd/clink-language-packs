@@ -17,6 +17,7 @@ class ReleaseManifestTests(unittest.TestCase):
             (root / 'Lexicons').mkdir()
             script = root / 'tools/build-release-manifest.py'
             shutil.copy2(Path(__file__).resolve().parents[1] / script.name, script)
+            shutil.copy2(Path(__file__).resolve().parents[1] / 'training_metadata.py', script.parent)
             catalogue = {
                 'packs': [{'code': 'fil', 'status': 'blocked'},
                           {'code': 'ur_latn', 'status': 'complete'}],
@@ -30,6 +31,8 @@ class ReleaseManifestTests(unittest.TestCase):
             model = root / 'Lexicons/fil.mlmodelc'
             model.mkdir()
             (model / 'model.mil').write_text('blocked model')
+            predictions = root / 'Lexicons/ur_latn.cpred'
+            predictions.write_bytes(b'CPP1' + b'fixture prediction-only followers')
             output = root / 'out'
             result = subprocess.run(
                 [sys.executable, str(script), 'vtest', 'owner/repo', str(output)],
@@ -37,14 +40,26 @@ class ReleaseManifestTests(unittest.TestCase):
             )
             manifest = json.loads((output / 'manifest.json').read_text())
             self.assertEqual([p['code'] for p in manifest['packs']], ['en', 'ur_latn'])
-            self.assertEqual(len(list((output / 'assets').iterdir())), 4)
+            self.assertEqual(len(list((output / 'assets').iterdir())), 5)
             for pack in manifest['packs']:
                 self.assertEqual(pack['version'], 'vtest')
-                self.assertEqual(len(pack['assets']), 2)
+                self.assertEqual(len(pack['assets']), 3 if pack['code'] == 'ur_latn' else 2)
                 for asset in pack['assets']:
                     self.assertIn('/releases/download/vtest/', asset['url'])
+            prediction_asset = next(a for pack in manifest['packs'] for a in pack['assets']
+                                    if a['path'] == 'ur_latn.cpred')
+            self.assertEqual(prediction_asset['byteCount'], predictions.stat().st_size)
+            self.assertEqual((output / 'assets/ur_latn--ur_latn.cpred').read_bytes(), predictions.read_bytes())
             self.assertIn('Skipping blocked language fil', result.stderr)
             self.assertIn('Skipping blocked language ja_romaji', result.stderr)
+            predictions.write_bytes(b'CPX1' + b'legacy spelling evidence')
+            rejected = subprocess.run(
+                [sys.executable, str(script), 'vtest', 'owner/repo', str(root / 'rejected')],
+                capture_output=True, text=True,
+            )
+            self.assertNotEqual(rejected.returncode, 0)
+            self.assertIn('downloadable prediction context must use CPP1', rejected.stderr)
+            self.assertFalse((root / 'rejected/manifest.json').exists())
 
 
 if __name__ == '__main__':

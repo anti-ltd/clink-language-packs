@@ -1,0 +1,136 @@
+{
+  "recipe": {
+    "language": "hu",
+    "sources": [
+      {
+        "path": "extended-corpus/hu_sentences.tsv",
+        "sha256": "4817340f710181fb99e38456b9b6bebbf3b7f5d8a387ac0a59fee2f4fda6e390",
+        "receipt": "extended-corpus/hu.sources.json"
+      },
+      {
+        "path": "Tools/wordlists/hu_sentences.tsv",
+        "sha256": "7b7dd896b2d850d9b612c80e5877cc04685223c42189bf2bd2063cfd04c7434a"
+      }
+    ],
+    "sentences": 29998,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+    "corpusSHA256": "9f1e87e74db3e32c37ccdee1f5337c3c855fcf69eacecfc92fb0fc32b956e395",
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "hu",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/hun_Latn/9_1.jsonl.zst",
+        "sha256": "d4fb144d006028752f9a56933bb890de541f0422b3c4be36307cbd8f5b5479b7",
+        "downloaded": {
+          "bytes": 33554432,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 100000,
+        "holdout": 10000,
+        "documents": 1139,
+        "eligibleWords": 18755,
+        "domains": 643
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "cseperedo-ovoda.hu": 222,
+        "koteleslaszlo.hu": 193,
+        "gyongyosmezes.hu": 173,
+        "noklapja.hu": 294,
+        "adozona.hu": 455,
+        "szakadat.hu": 74,
+        "niif.hu": 728,
+        "innoteka.hu": 59,
+        "divany.hu": 68,
+        "conquest.hu": 44,
+        "budaplastrt.hu": 266,
+        "valcoursailingclub.org": 143,
+        "peace-ed-campaign.org": 86,
+        "356-restaurationen.com": 62,
+        "viktoria-eskuvo.hu": 243,
+        "kpmg.hu": 48,
+        "jesapekkeramia.hu": 35,
+        "iotzona.hu": 31,
+        "pergetoaruhaz.hu": 217,
+        "boraszportal.hu": 218,
+        "bekescsabainapilap.hu": 65,
+        "print-it-online.at": 234,
+        "babosmesekucko.hu": 97,
+        "cipofuzok.hu": 35,
+        "org.rs": 63,
+        "feszekpanzio.hu": 41,
+        "exindex.hu": 272,
+        "szkitiarock.hu": 159,
+        "privatbankar.hu": 49,
+        "kbcequitas.hu": 63,
+        "semmelweis.hu": 52,
+        "genom-gat.fun": 304,
+        "tekaband.hu": 66,
+        "abwind.hu": 183,
+        "blikk.hu": 39,
+        "mediapiac.com": 287,
+        "simonmiklos.hu": 42,
+        "jetcost.hu": 88,
+        "balesetiugyvedek.hu": 54,
+        "artportal.hu": 140,
+        "matebalazs.hu": 561,
+        "szechenyikerepes.hu": 58,
+        "sebestyenpeti.hu": 122,
+        "fogarasi-ingatlan.hu": 41,
+        "plazmaferezis.hu": 117,
+        "coolminers.hu": 34,
+        "tehetseg.hu": 49,
+        "parokia.hu": 160,
+        "leesweb.org": 133,
+        "ricapeupodate.com": 51,
+        "magyarnarancs.hu": 666,
+        "ado.hu": 56,
+        "legyenmasaszenvedelyed.hu": 69,
+        "phoenix.hu": 87,
+        "autooffrir.xyz": 142,
+        "ligetstudio.hu": 46,
+        "omagencies-medical.com": 442,
+        "ficsak11.hu": 51,
+        "magro.hu": 98,
+        "dataexplorer.hu": 24,
+        "gabriellabankuti.com": 72,
+        "obudaibecsiszelet.hu": 35,
+        "reformcukrasz.hu": 48,
+        "szeged.hu": 80,
+        "studio-emedico.com": 260,
+        "lepkelak.hu": 41,
+        "familyduo.hu": 90,
+        "stabilpartner.hu": 48,
+        "mora-kollegium-szeged.hu": 65,
+        "beszelgetesekistennel.hu": 35,
+        "ezazanap.hu": 37,
+        "tesztalelkemindennek.hu": 25,
+        "drmarczingos.hu": 165
+      },
+      "outputs": {
+        "_sentences.tsv": "4817340f710181fb99e38456b9b6bebbf3b7f5d8a387ac0a59fee2f4fda6e390",
+        "_holdout.tsv": "09b6a176f7dbeb2e8471862ce2fe621ec624da2cbe355670ef82bccfe0a28937",
+        ".eligible.txt": "de69fc03423312536b00495448208c04ca1a5a59a1f15ffbde5737eef5dfb10d",
+        ".txt": "b47cc2e096d5767fcd510ba45a222473a74d749a5e542f598792461cb8bd6e43"
+      }
+    }
+  ]
+}

@@ -12,7 +12,7 @@ import pathlib
 import re
 import struct
 import sys
-import unicodedata
+from lexicon_text import word, entries as source_entries
 
 if len(sys.argv) != 4:
     raise SystemExit("Usage: python3 tools/build-next-word.py <code> <word-list.txt> <sentences.txt>")
@@ -20,16 +20,8 @@ code, word_path, corpus_path = sys.argv[1], pathlib.Path(sys.argv[2]), pathlib.P
 if not code or not code.replace("_", "").replace("-", "").isalnum():
     raise SystemExit("Use a short language code such as tok or pt_br.")
 
-def word(value):
-    value = unicodedata.normalize("NFC", value.strip().lower())
-    return value if value and not any(char.isspace() for char in value) and any(char.isalpha() for char in value) else None
-
-# This is the same bytewise word order build-pack.py writes into the CLEX file.
-words = set()
-for raw in word_path.read_text(encoding="utf-8").splitlines():
-    if raw.strip() and not raw.lstrip().startswith("#"):
-        candidate = word(raw.rsplit(maxsplit=1)[0])
-        if candidate: words.add(candidate)
+# The exact same normalization/admission as build-pack.py keeps word IDs paired.
+words = {value for value, _count in source_entries(word_path, code)}
 ordered = sorted(words, key=lambda value: value.encode("utf-8"))
 if not ordered: raise SystemExit("The word list contains no usable words.")
 ids = {value: index for index, value in enumerate(ordered)}
@@ -39,9 +31,11 @@ for raw in corpus_path.read_text(encoding="utf-8").splitlines():
     # A Tatoeba export has id, language, sentence columns. A normal corpus line
     # has no tabs. In either case, the final field is the sentence text.
     sentence = raw.rsplit("\t", 1)[-1]
-    tokens = [word(token) for token in re.findall(r'[^\s.,!?;:"“”‘’()\[\]{}]+', sentence)]
-    tokens = [token for token in tokens if token in ids]
-    pairs.update(zip(tokens, tokens[1:]))
+    for clause in re.split(r'[.!?‽。！？।॥።፧፨؟۔။។៕]+', sentence):
+        tokens = [word(token, code) for token in re.findall(r'[^\s,;:"“”‘’()\[\]{}]+', clause)]
+        # Preserve positions: an OOV token, number or URL breaks adjacency.
+        # Dropping it first invents a pair the corpus never actually contained.
+        pairs.update((a, b) for a, b in zip(tokens, tokens[1:]) if a in ids and b in ids)
 if not pairs:
     raise SystemExit("No word pairs matched the word list. Check that the corpus and word list use the same spelling.")
 

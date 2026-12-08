@@ -1,0 +1,35 @@
+{
+  "code": "ne",
+  "preprocessingVersion": 2,
+  "source": {
+    "url": "https://data.hplt-project.org/three/sorted/npi_Deva/10_1.jsonl.zst",
+    "sha256": "35775b5c834363f1b9d97d0cbfec0803d258dc2bcff613ee74e4e2a554fc692a",
+    "downloaded": {
+      "bytes": 13230422,
+      "complete": true
+    },
+    "packagingLicense": "CC0-1.0",
+    "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+    "selection": "HPLT 3 WDS bin 10, language probability >= .95; bounded per-domain contribution"
+  },
+  "counts": {
+    "sentences": 99870,
+    "holdout": 5030,
+    "documents": 844,
+    "eligibleWords": 15910,
+    "domains": 448
+  },
+  "admission": {
+    "minOccurrences": 8,
+    "minDocuments": 5,
+    "minDomains": 3,
+    "maxWordCodepoints": 32
+  },
+  "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+  "outputs": {
+    "_sentences.tsv": "af411c02bbabe16fb6420bf157eaa74c2182dfe0f39fc07d5e881fbda85e865d",
+    "_holdout.tsv": "7f14ab47a3cffe8437a473d9305b964cf525bf49bca95949523b5682f9530192",
+    ".eligible.txt": "b6e49fc9d5bcf74b23b5e421071dff5aa923e930567101a0a059825b4eb5fded",
+    ".txt": "d5c32f7ae27dfd21aa5578101e49f21f43d03bbf341baa5bb8d0c7c2da7d6f55"
+  }
+}

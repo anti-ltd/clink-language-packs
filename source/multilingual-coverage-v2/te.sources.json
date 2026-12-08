@@ -1,0 +1,35 @@
+{
+  "code": "te",
+  "preprocessingVersion": 2,
+  "source": {
+    "url": "https://data.hplt-project.org/three/sorted/tel_Telu/9_1.jsonl.zst",
+    "sha256": "a16e3fe640e9ae69fedc5d4e96079d5e7a3cfa1a609cbfa2926fcd5492b1ee49",
+    "downloaded": {
+      "bytes": 33554432,
+      "complete": false
+    },
+    "packagingLicense": "CC0-1.0",
+    "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+    "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+  },
+  "counts": {
+    "sentences": 100000,
+    "holdout": 10000,
+    "documents": 1028,
+    "eligibleWords": 15528,
+    "domains": 292
+  },
+  "admission": {
+    "minOccurrences": 8,
+    "minDocuments": 5,
+    "minDomains": 3,
+    "maxWordCodepoints": 32
+  },
+  "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+  "outputs": {
+    "_sentences.tsv": "d50533e8da47ea733f6cfcdde4779eb1ef6eb5a7e6607acf41718f5ea203354a",
+    "_holdout.tsv": "180edd856dc169595b0076044f26cb08d88f20cc94c3e1408b40c7fb688b8748",
+    ".eligible.txt": "bcc3df17870e147110beb536ddd435f378c9d47dc6ad0d775ff7d0288f6ed87d",
+    ".txt": "8d26e795ac649798a58574127cec25ca2c30798eb98779b1875d91529b44e719"
+  }
+}

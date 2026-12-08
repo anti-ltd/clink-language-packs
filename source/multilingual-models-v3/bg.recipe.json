@@ -1,0 +1,133 @@
+{
+  "recipe": {
+    "language": "bg",
+    "sources": [
+      {
+        "path": "extended-corpus/bg_sentences.tsv",
+        "sha256": "aba637601c950340ad68709452a9413e71db52b46d6894fab8da0f2d1a84333a",
+        "receipt": "extended-corpus/bg.sources.json"
+      },
+      {
+        "path": "Tools/wordlists/bg_sentences.tsv",
+        "sha256": "7ee0570e4a6f5b87cbc2b2e24b5a3c43f7cbecbae4fdb2d442980773ae952575"
+      }
+    ],
+    "sentences": 29997,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+    "corpusSHA256": "32934b6d4afa9e102ff27e1ef0cbb345af9caeb80db801ed5ed5e3f42e26b920",
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "bg",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/bul_Cyrl/9_1.jsonl.zst",
+        "sha256": "85583183c4deb322cea2a5263f5fd7dbc5ad3d2e6fa535b484978c2e2d886bd5",
+        "downloaded": {
+          "bytes": 33554432,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 100000,
+        "holdout": 10000,
+        "documents": 1280,
+        "eligibleWords": 18458,
+        "domains": 698
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "pacostar.eu": 27,
+        "marica.bg": 444,
+        "kreativen.com": 22,
+        "financebg.com": 221,
+        "usyc.bg": 111,
+        "automaticmachinebeayta.com": 30,
+        "biomall.bg": 175,
+        "bluelink.net": 152,
+        "prkernel.com": 61,
+        "bta.bg": 277,
+        "bhra-bg.org": 56,
+        "tv1.bg": 1000,
+        "rasph.com": 144,
+        "bili-bg.org": 57,
+        "interiorendizain.bg": 69,
+        "knsb-bg.org": 105,
+        "lechitel.bg": 117,
+        "avtostrast.eu": 56,
+        "venera.bg": 62,
+        "jf-parede.pt": 24,
+        "flipperworld.org": 79,
+        "gtsofia.info": 81,
+        "3e-news.net": 642,
+        "primegear.bg": 302,
+        "blogotirni.com": 983,
+        "zora-news.com": 90,
+        "frida.bg": 57,
+        "myservername.com": 32,
+        "biota.bg": 83,
+        "vasco-electronics.bg": 244,
+        "books-e.eu": 128,
+        "bglobal.bg": 171,
+        "gov-civil-vilareal.pt": 152,
+        "imadeself.com": 105,
+        "ekipnews.com": 75,
+        "novini.bg": 198,
+        "ralimitreva.com": 37,
+        "viviebikes.com": 74,
+        "b2bmagazine.bg": 143,
+        "ou-fotinov.org": 103,
+        "onlinecasinorank.bg": 442,
+        "investor.bg": 100,
+        "xn--80aahfu4ar.net": 76,
+        "nsni.bg": 55,
+        "movie-online.info": 44,
+        "whattalking.com": 139,
+        "nbacetools.com": 62,
+        "eurovision-bulgaria.com": 55,
+        "indajausmusic.cl": 116,
+        "photo-toto.com": 119,
+        "avtora.com": 129,
+        "ahcbg.org": 43,
+        "dramaturgynew.eu": 74,
+        "vijmag.bg": 85,
+        "premium.bg": 48,
+        "kardzhali.org": 73,
+        "prisonreform.bg": 30,
+        "forumat-bg.com": 71,
+        "storyboardthat.com": 40,
+        "epicenter.bg": 32,
+        "vmro.bg": 181,
+        "slotsrank.bg": 58,
+        "plovdivderby.com": 52,
+        "iwoman.bg": 103,
+        "chaspic.com": 56,
+        "az-jenata.bg": 73,
+        "rsdaa.org": 18,
+        "assistfoundation.eu": 72,
+        "rechiol-cream.com": 210,
+        "judicialreports.bg": 355
+      },
+      "outputs": {
+        "_sentences.tsv": "aba637601c950340ad68709452a9413e71db52b46d6894fab8da0f2d1a84333a",
+        "_holdout.tsv": "fdc12f470eea1fba69aa85fe4b7f73a886d7f01815a1a271df3a840d097269bd",
+        ".eligible.txt": "c8a9c71cfc447cf4f5597e1275e36a1d93116611cc39918d47188dd531150df5",
+        ".txt": "1cd4f9f9c63c00a80295a316583d3e3bb451f3c8935d0660ec15f861178c745c"
+      }
+    }
+  ]
+}

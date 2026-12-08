@@ -1,0 +1,106 @@
+{
+  "recipe": {
+    "language": "kn",
+    "sources": [
+      {
+        "path": "balanced-corpus/kn_sentences.tsv",
+        "sha256": "bf43f1f7f81e6657b45a68ecec4e7081e9fb5629062fc2e5ac0e87d2e1fd4b98",
+        "receipt": "balanced-corpus/kn.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/kn_sentences.tsv",
+        "sha256": "3586a86a83be0c94f4251ae3e10fced54a53b748e673bd4d908af88c86bc99bd"
+      }
+    ],
+    "sentences": 50312,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first50000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream. Continued for three additional epochs at learning rate0.0005; Adam restarted from frozen three-epoch weights; exact BPE token IDs reused.",
+    "corpusSHA256": "f2b36679970a93bfc5a423330a25eb35c70eea1215c55ef6338912a6d24e61dc",
+    "bpeMerges": 12000,
+    "epochs": 6,
+    "batch": 512,
+    "seed": 0,
+    "window": 12,
+    "vocabularySource": "/Volumes/Whitehouse/Clink-iOS/test-results/multilingual-models-remaining/.build/remaining-resources/Lexicons/kn.bpevocab",
+    "continuedFromCheckpointSHA256": "e06d0e3f3e937516a400d5ac7c567bb8b43e72e1e6e2e4c3dff5dd413cbacf23",
+    "reuseVocabularySHA256": "911400cc96a343ee9032ab29c7c6c756551a5f80d1d31c7c4a919e9d79fe644b",
+    "learningRateSchedule": [
+      {
+        "epochs": [
+          0,
+          1,
+          2
+        ],
+        "learningRate": 0.001
+      },
+      {
+        "epochs": [
+          3,
+          4,
+          5
+        ],
+        "learningRate": 0.0005
+      }
+    ]
+  },
+  "sourceReceipts": [
+    {
+      "code": "kn",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/kan_Knda/9_1.jsonl.zst",
+        "sha256": "f780f3a11e19d507acd6cdae59c03bdb1ff5f9923c34592c9d87c9db849c9aeb",
+        "downloaded": {
+          "bytes": 16777216,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 50000,
+        "holdout": 5000,
+        "documents": 388,
+        "eligibleWords": 8700,
+        "domains": 129
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "prajavani.net": 500,
+        "outboard-boat-motor-repair.com": 320,
+        "video-chat.love": 339,
+        "kannadigaruuk.com": 158,
+        "samajamukhi.com": 500,
+        "utthana.in": 500,
+        "saveatrain.com": 50,
+        "omg-solutions.com": 185,
+        "sampada.net": 500,
+        "birlawhite.com": 19,
+        "adorecricket.com": 72,
+        "czhfmtransmitter.com": 79,
+        "searchcoorg.com": 43,
+        "news18.com": 111,
+        "bhaavalahari.com": 430,
+        "haanilkumar.com": 61,
+        "kirehalli.com": 91,
+        "satwadhara.news": 264,
+        "nationalistviews.com": 84,
+        "nammanaadu.com": 67,
+        "thestate.news": 425,
+        "aniketana.org": 202
+      },
+      "outputs": {
+        "_sentences.tsv": "bf43f1f7f81e6657b45a68ecec4e7081e9fb5629062fc2e5ac0e87d2e1fd4b98",
+        "_holdout.tsv": "fd7629e7fdb0172050e3f4846fa38e1ef94d8f942c272331fdeae73a08f9e6c5",
+        ".eligible.txt": "3512d110740c17691292893a81c2d3a62b36eba5ae0ea82546006a31c670d9e1",
+        ".txt": "15e014077f5c23be9589dfa1b0ecac746a85b8097817cb20ce2fbf0b3278c3ce"
+      }
+    }
+  ]
+}

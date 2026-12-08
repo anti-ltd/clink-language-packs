@@ -1,0 +1,54 @@
+{
+  "recipe": {
+    "language": "zgh",
+    "sources": [
+      {
+        "path": "reviewed-corpus/zgh_sentences.tsv",
+        "sha256": "d9d6183d67eedeb3cd0ea7e6c5b684a8c5127b16376d73b95a79c569fbbb6359",
+        "receipt": "reviewed-corpus/zgh.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/zgh_sentences.tsv",
+        "sha256": "812129372588464953c820a8fe08e0feed02dddfdc7502f01f84d836fa632cdd"
+      }
+    ],
+    "sentences": 10768,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+    "corpusSHA256": "b9ddad4a10ad7374d2094b8248ed42ef6bc7fe8906ba1300d03a62cf4afb7fa4",
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "zgh",
+      "source": {
+        "name": "OLDI Seed Standard Moroccan Tamazight, expert-corrected 2025 revision",
+        "url": "https://huggingface.co/datasets/openlanguagedata/oldi_seed",
+        "revision": "4bcdd99e91519487e98eef8efad17200959b8367",
+        "license": "CC-BY-SA-4.0",
+        "attribution": "Oktem, Farhi, Essaidi, Jabouja and Boudichat (2025), Correcting the Tamazight Portions of FLORES+ and OLDI Seed Datasets; Maillard et al. (2023), Small Data, Big Impact.",
+        "card": "https://oldi.org/cards/seed/zgh_Tfng",
+        "sha256": "e8b7e33f274827dc2c941cf089dd8c3e1a57456559eb2fea0e23de9edc3b7b6b"
+      },
+      "counts": {
+        "training": 5768,
+        "development": 875,
+        "confirmation": 488
+      },
+      "holdout": "Complete source articles disjoint across training, development and confirmation. Exact original-corpus overlap excluded. This is article diversity, not independent-domain diversity.",
+      "admission": {
+        "minOccurrences": 8,
+        "minSourceArticles": 5
+      },
+      "outputs": {
+        "_sentences.tsv": "d9d6183d67eedeb3cd0ea7e6c5b684a8c5127b16376d73b95a79c569fbbb6359",
+        "_holdout.tsv": "a3ad447c0163433bee1c640e72cd026ef81167c78b3c1507f421ebf39016a3dd",
+        ".eligible.txt": "c465c1de378de369e82ed78360b63ca6ac8cc300ba373c19b6ccad72605e6b8e",
+        ".txt": "efdbfa1b4fa948f4f6da7e45384368eb7aeace76a12367b4d616351f1bb93244"
+      }
+    }
+  ]
+}

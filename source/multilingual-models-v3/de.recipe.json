@@ -1,0 +1,134 @@
+{
+  "recipe": {
+    "language": "de",
+    "sources": [
+      {
+        "path": "extended-corpus/de_sentences.tsv",
+        "sha256": "536c5878b109dd2f05cec3c65d0f4d757e615aa07eea50aa1ed670b7333fe464",
+        "receipt": "extended-corpus/de.sources.json"
+      },
+      {
+        "path": "Tools/wordlists/de_sentences.tsv",
+        "sha256": "c1f8d75f8a7dcae5fde39e4b71b7467d61647c7cbea01408ae090c43e1d0b4bf"
+      }
+    ],
+    "sentences": 30000,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+    "corpusSHA256": "ba86e1ee219d43b97227b619889ed6e85a0f27a8840c4df7a152252424c36c61",
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "de",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/deu_Latn/9_1.jsonl.zst",
+        "sha256": "63dc4ad75c4142902f48a0c54c22ff0199f90842f23ff1be2ad89a0b339220d4",
+        "downloaded": {
+          "bytes": 33554432,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 100000,
+        "holdout": 10000,
+        "documents": 971,
+        "eligibleWords": 13201,
+        "domains": 677
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "zetkin.forum": 45,
+        "musikforschung.de": 67,
+        "siani-food.com": 628,
+        "jhg-traunreut.schule": 96,
+        "kanzlei-burgert.de": 85,
+        "eduactions.org": 1000,
+        "gofree.co": 121,
+        "bdsberlin.org": 33,
+        "reumareica.com": 97,
+        "immomedien.at": 58,
+        "edu.ph": 220,
+        "projekt-gutenberg.org": 723,
+        "die-linke-pforzheim.de": 83,
+        "com.mx": 219,
+        "witel.es": 53,
+        "kersti.de": 47,
+        "msmklawfirm.com": 160,
+        "leckereien-aus-frankreich.de": 139,
+        "itscolombiapruebas.com": 44,
+        "tierisch-zufrieden.de": 165,
+        "telgian.com": 26,
+        "jdsr.de": 75,
+        "lehrer-news.de": 91,
+        "ranowak.de": 101,
+        "palestrastarclub.eu": 93,
+        "land.lu": 166,
+        "ips-energy.com": 63,
+        "achtsames-selbstmitgefuehl.at": 48,
+        "materialverbrauch.de": 59,
+        "onefill.de": 61,
+        "proteintabelle.de": 250,
+        "ortholar.com": 169,
+        "brauerei162.de": 155,
+        "visa-newzealand.org": 83,
+        "erlkoenig-blog.de": 209,
+        "growwithless.de": 43,
+        "lipariluigi.de": 738,
+        "equadrat-online.de": 38,
+        "dasgelbeforum.net": 39,
+        "kunz-theatre.de": 62,
+        "termoidraulicavaldalpone.it": 374,
+        "toolsforfishings.com": 231,
+        "beechenghiangvn.com": 119,
+        "usk-urbansolutions.pt": 128,
+        "acc-store.pl": 46,
+        "thueringen-kreativ.de": 68,
+        "stolz-unterwegs.de": 175,
+        "bluestonefs.com": 126,
+        "nmz.de": 70,
+        "jaisway.com": 43,
+        "pension-schachtblick.de": 187,
+        "alexxanders.shop": 195,
+        "org.ua": 79,
+        "tierenzyklopaedie.de": 61,
+        "gewinnermagazin.de": 66,
+        "bergwelten.com": 37,
+        "scienceandsoul.de": 46,
+        "casa-massiva.de": 62,
+        "schaedlingshero.de": 120,
+        "taskoprudoviz.com": 135,
+        "wolfgunther.de": 52,
+        "transformists.ae": 56,
+        "dpsg-muenster.de": 150,
+        "bundesweites-pflegenetzwerk.de": 209,
+        "kieler-allgemeine.de": 33,
+        "thibbunnabawi.info": 56,
+        "pspweb.ir": 54,
+        "vs-uer.de": 95,
+        "precimod.com": 134,
+        "redvoo.com": 119,
+        "diebasis-rp.de": 22
+      },
+      "outputs": {
+        "_sentences.tsv": "536c5878b109dd2f05cec3c65d0f4d757e615aa07eea50aa1ed670b7333fe464",
+        "_holdout.tsv": "6d5fca68dd3c25a5d365018b38fd88ff2ce4ae790639df6a7b0fc22b232ea244",
+        ".eligible.txt": "9f4450ada0462eaa69d7ae80144278fbbc70c087b0dc2d2e059114e62a2269c7",
+        ".txt": "ec5645bc8e7e507aaf362a028a7e63fe1d29292422f3c7df084953333770be42"
+      }
+    }
+  ]
+}

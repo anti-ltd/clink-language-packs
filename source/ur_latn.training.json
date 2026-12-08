@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "code": "ur_latn",
+  "modelVersion": "multilingual-v3",
+  "sentenceCount": 36147,
+  "corpusSHA256": "1650c0938d3d1afc4965cebfbba052d25b2cec4a530d23cbb21db5879337f398",
+  "vocabularySHA256": "915db78437ddf52f9dbf39bf8a0af7e3a9f872ff63836cebf853e8c923a7fb83",
+  "weightsSHA256": "c0820ac35d13b9a285d07d175dae29c8dfc3bcebcfef7272f0f532d1b7a6df30",
+  "graphSHA256": "40ed040f223a36bd911e41a19a841496fb256d115fad0b06d2dbf30da6f2c633",
+  "portableSHA256": "69f3ff354b69d717ef6decf77ef60a3645740d0a8f798fd0baf87e9de8cfc1cb",
+  "training": {
+    "bpeMerges": 12000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sources": [
+    {
+      "url": "https://archive.ics.uci.edu/static/public/854/roman+urdu+sentiment+analysis+dataset+(rusad).zip",
+      "name": "Roman Urdu Sentiment Analysis Dataset (RUSAD)",
+      "author": "Khawar Mehmood, Daryl Essam, Muhammad Kamran Malik",
+      "license": "CC-BY-4.0",
+      "doi": "https://doi.org/10.24432/C59046",
+      "scope": "Original review text only; sentiment labels excluded.",
+      "sha256": "4fe3618d9353abe27fb94414f2741b8ed634a4467cec056be4a10732ec9a0be5",
+      "trainingRows": 17164,
+      "heldoutRows": 1882,
+      "excludedOriginalTraining": 1,
+      "split": "SHA256 source identity mod10=0 heldout; normalized duplicates and all exact original training sentences excluded",
+      "sourceGroups": 10999
+    },
+    {
+      "name": "Retained original pack training corpus",
+      "attribution": "Original source attribution and licenses remain in LICENSE.md and source files; the new corpus is blended with the bounded original sentence sample described in selection."
+    }
+  ],
+  "selection": "Source-group-held-out human-authored Romanized corpus training rows plus up to60000 original corpus rows, deduplicated and shuffled seed73; all new held-out rows excluded upstream.",
+  "preprocessing": "NFC and language-aware casing; Unicode letters/marks/internal joiners; corpus TSV final text field; original training recipe and source preprocessing versions retained in multilingual-models-v3. Later Unicode edge refinements do not retroactively change these frozen training inputs.",
+  "validation": "Independent held-out prediction/preservation/repair audits, CoreML/portable numerical agreement and physical Samsung inference. Platform activation checks are recorded in the final selection. This is not native-speaker certification."
+}

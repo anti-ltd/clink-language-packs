@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "code": "am",
+  "modelVersion": "multilingual-v3",
+  "sentenceCount": 60312,
+  "corpusSHA256": "237bfcf1dd13ef45ae5736a87ba95e7325134c74e2bbf52562641be434a98cdf",
+  "vocabularySHA256": "4eee1563ff6f3c48b53e2572e30989347eabf0d7fd6de21b71b21e2e7a24d747",
+  "weightsSHA256": "1f355c95dc8546ad05cc6b934adc044410a10e152a949a147487ca8537905d74",
+  "graphSHA256": "335e09618539d175427267f6fb56bffb614257508ff7b010b7836285eb1ace4f",
+  "portableSHA256": "b9a8212bc967e84ed665996b150dca067bbde0ba459eee53d7d539c670148b10",
+  "training": {
+    "bpeMerges": 12000,
+    "epochs": 6,
+    "batch": 512,
+    "seed": 0,
+    "window": 12,
+    "learningRateSchedule": [
+      {
+        "epochs": [
+          0,
+          1,
+          2
+        ],
+        "learningRate": 0.001
+      },
+      {
+        "epochs": [
+          3,
+          4,
+          5
+        ],
+        "learningRate": 0.0005
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://data.hplt-project.org/three/sorted/amh_Ethi/9_1.jsonl.zst",
+      "sha256": "15682b2ae2418ba8c8e9b9db2638a5bd32ed9429d584c5fa5629099ee2bc5a69",
+      "downloaded": {
+        "bytes": 16777216,
+        "complete": false
+      },
+      "packagingLicense": "CC0-1.0",
+      "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+      "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+    },
+    {
+      "url": "https://data.hplt-project.org/three/sorted/amh_Ethi/10_1.jsonl.zst",
+      "sha256": "e9e120a120d7ec8f3d3dae735aa8544533b6f7f68b17f569e8eb6176ae0e8071",
+      "downloaded": {
+        "bytes": 881021,
+        "complete": true
+      },
+      "packagingLicense": "CC0-1.0",
+      "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+      "selection": "HPLT 3 WDS bin 10, language probability >= .95; bounded per-domain contribution"
+    },
+    {
+      "url": "https://data.hplt-project.org/three/sorted/amh_Ethi/9_1.jsonl.zst",
+      "sha256": "d3513791ad9feb7feeaad8457d8e126593ee66a6c37c4b8f4f327378deeed15e",
+      "downloaded": {
+        "bytes": 67108864,
+        "complete": false
+      },
+      "packagingLicense": "CC0-1.0",
+      "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+      "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+    },
+    {
+      "name": "Retained original pack training corpus",
+      "attribution": "Original source attribution and licenses remain in LICENSE.md and source files; the new corpus is blended with the bounded original sentence sample described in selection."
+    }
+  ],
+  "selection": "Deduplicated normalized training-domain sentences from balanced and expanded corpora, seed71 first60000; up to5000 original sentences seed72, final deduplicated shuffle seed73. Domain-held-out rows excluded upstream. Continued for three additional epochs at learning rate0.0005; Adam restarted from frozen three-epoch weights; exact BPE token IDs reused.",
+  "preprocessing": "NFC and language-aware casing; Unicode letters/marks/internal joiners; corpus TSV final text field; original training recipe and source preprocessing versions retained in multilingual-models-v3. Later Unicode edge refinements do not retroactively change these frozen training inputs.",
+  "validation": "Independent held-out prediction/preservation/repair audits, CoreML/portable numerical agreement and physical Samsung inference. Platform activation checks are recorded in the final selection. This is not native-speaker certification."
+}

@@ -107,3 +107,38 @@ which takes precedence over the Clink-only terms above for this material.
 Changes: normalization and deduplication; removal of web/contact/numeric tokens;
 frequency filtering; compilation into word/next-word data and a trained subword
 model. No endorsement by the dataset author or UCI is implied.
+
+Additional Roman Urdu training and prediction evidence uses **Mehmood, K.,
+Essam, D., & Malik, M. (2018). Roman Urdu Sentiment Analysis Dataset (RUSAD)
+[Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C59046.**
+It is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Changes: label removal, Unicode normalization, deduplication, held-out evaluation
+splits, and compilation into prediction data and subword model weights.
+
+## Standard Moroccan Tamazight attribution
+
+The `zgh` vocabulary and training evidence include the corrected 2025
+[OLDI Seed Standard Moroccan Tamazight corpus](https://oldi.org/cards/seed/zgh_Tfng),
+revision `4bcdd99e91519487e98eef8efad17200959b8367`, under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+This license takes precedence over the Clink-only terms for this material.
+Credit: Alp Öktem, Mohamed Aymane Farhi, Brahim Essaidi, Naceur Jabouja and
+Farida Boudichat (2025), *Correcting the Tamazight Portions of FLORES+ and OLDI
+Seed Datasets*; the Awal initiative, Öktem and Boudichat (2025); and the original
+Seed dataset, Jean Maillard, Cynthia Gao, Elahe Kalbassi, Kaushik Ram Sadagopan,
+Vedanuj Goswami, Philipp Koehn, Angela Fan and Francisco Guzmán (2023).
+Changes: Unicode normalization, corpus filtering, disjoint training/development/
+confirmation splits, conservative vocabulary expansion, and subword training.
+No endorsement by the authors or OLDI is implied.
+
+## Multilingual web-corpus evidence
+
+Additional vocabulary and model training use bounded samples from
+[HPLT Monolingual Datasets 3.0](https://data.hplt-project.org/three/), produced by
+the HPLT project from Internet Archive and Common Crawl data. HPLT's collection
+and packaging are CC0; the underlying website content retains its original
+rights. This is not a claim that all source text is public domain.
+Changes include language/script filtering, Unicode normalization, deduplication,
+domain-disjoint evaluation, aggregate word/pair counts and subword training.
+Raw website sentences are not redistributed in the packs. Source URLs, hashes,
+selection recipes and asset hashes remain in the per-language source receipts.

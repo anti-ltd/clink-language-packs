@@ -1,0 +1,35 @@
+{
+  "code": "ur",
+  "preprocessingVersion": 2,
+  "source": {
+    "url": "https://data.hplt-project.org/three/sorted/urd_Arab/10_1.jsonl.zst",
+    "sha256": "6afc43e94f426e40bb5b9773c87707cfad870922874e0a85b564a9bf814ad783",
+    "downloaded": {
+      "bytes": 16019010,
+      "complete": true
+    },
+    "packagingLicense": "CC0-1.0",
+    "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+    "selection": "HPLT 3 WDS bin 10, language probability >= .95; bounded per-domain contribution"
+  },
+  "counts": {
+    "sentences": 100000,
+    "holdout": 10000,
+    "documents": 1103,
+    "eligibleWords": 12132,
+    "domains": 393
+  },
+  "admission": {
+    "minOccurrences": 8,
+    "minDocuments": 5,
+    "minDomains": 3,
+    "maxWordCodepoints": 32
+  },
+  "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+  "outputs": {
+    "_sentences.tsv": "4732cb6180660d64e1fb6b2062d8e18e98cc4c5541f6c604612c306d0313a9cc",
+    "_holdout.tsv": "02ec8208c919f34c56704ebf353493434fc454dac08069b2904c351490872ab8",
+    ".eligible.txt": "e85da44742701b7e4b6608ab7f14b1826bb551d08de4a15971e944d0126d8bbd",
+    ".txt": "eb6b0d2829a8a87f63e1c352f9274721378ac5af3b66520c2daa7d33af1a972b"
+  }
+}

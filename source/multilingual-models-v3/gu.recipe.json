@@ -1,0 +1,234 @@
+{
+  "recipe": {
+    "language": "gu",
+    "sources": [
+      {
+        "path": "balanced-corpus/gu_sentences.tsv",
+        "sha256": "1974b75a7a434238e4679b94fa2c1aeb75730783466edc39649c42c6402de5ac",
+        "receipt": "balanced-corpus/gu.sources.json"
+      },
+      {
+        "path": "expanded-corpus/gu_sentences.tsv",
+        "sha256": "a7f509e407070f44bace97dafdb7105610a62f42e188a7443df4689be9baa030",
+        "receipt": "expanded-corpus/gu.sources.json"
+      },
+      {
+        "path": "expanded-corpus-bin9/gu_sentences.tsv",
+        "sha256": "bc66691b4c027ed1e114aa609a6bc566f662c5b3dfe1ea6f78bf2c42cdd1e21c",
+        "receipt": "expanded-corpus-bin9/gu.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/gu_sentences.tsv",
+        "sha256": "a76a822c7320311a7e5012c9d75f0514e7d523cfbc8bfe28ce902181a5d3fd2a"
+      }
+    ],
+    "sentences": 60167,
+    "selection": "Deduplicated normalized training-domain sentences from balanced and expanded corpora, seed71 first60000; up to5000 original sentences seed72, final deduplicated shuffle seed73. Domain-held-out rows excluded upstream.",
+    "corpusSHA256": "e4005192ee6c6746b341e23620b3819f8749fe5ccf3f25cfbf5b131af170fadd",
+    "bpeMerges": 12000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "gu",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/guj_Gujr/9_1.jsonl.zst",
+        "sha256": "123d7bc5debd47bcda539bc48969b1337c8b5558afe6478724b900dff43f5303",
+        "downloaded": {
+          "bytes": 16777216,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 50000,
+        "holdout": 5000,
+        "documents": 428,
+        "eligibleWords": 9101,
+        "domains": 248
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "serdaro.com": 260,
+        "narendramodi.in": 500,
+        "sadhanaweekly.com": 500,
+        "janavaj.com": 146,
+        "smitatrivedi.in": 439,
+        "aksharnaad.com": 500,
+        "webgurjari.com": 184,
+        "gujjusfamily.com": 67,
+        "worldofgk.in": 48,
+        "smartclaps.com": 96,
+        "gujaratilekh.com": 20,
+        "news18.com": 387,
+        "varghesepaul.org": 57,
+        "gujarattimesusa.com": 295,
+        "glauk.org": 69,
+        "crimepatrolnews.com": 54,
+        "tax-definition.org": 195,
+        "werindia.com": 500,
+        "blogspot.in": 500,
+        "shreenathjiparebethakji.com": 106,
+        "gooddaygujaratnews.com": 77
+      },
+      "outputs": {
+        "_sentences.tsv": "1974b75a7a434238e4679b94fa2c1aeb75730783466edc39649c42c6402de5ac",
+        "_holdout.tsv": "43ff8e21b09218fa9645ca80de8c99ed518c92ac3ed11c6f8cfdebe928ee9a9e",
+        ".eligible.txt": "f8c0ac268f1a1f9155adf9abde07e255b847a1e6dc25864906bf8074b600ca22",
+        ".txt": "011a6c3c848076ea964970f0b7ff34d33af60a3f11427d2c01bc19d59947d4e5"
+      }
+    },
+    {
+      "code": "gu",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/guj_Gujr/10_1.jsonl.zst",
+        "sha256": "3ef7c6db88c3341ddea6b9bf5fc337678ad0bde3736a7fda17e77f39bdb2f7dc",
+        "downloaded": {
+          "bytes": 3764612,
+          "complete": true
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 10, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 48103,
+        "holdout": 7911,
+        "documents": 482,
+        "eligibleWords": 9076,
+        "domains": 172
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "dhrmgyan.com": 143,
+        "gujarattoday.in": 125,
+        "serdaro.com": 73,
+        "news18.com": 143,
+        "werindia.com": 2000,
+        "narendramodi.in": 2000,
+        "sadhanaweekly.com": 499,
+        "peace-ed-campaign.org": 51,
+        "ultratechcement.com": 60,
+        "turbomedia.io": 69,
+        "webgurjari.com": 251,
+        "janavaj.com": 283,
+        "blogspot.in": 689,
+        "aksharnaad.com": 367,
+        "gujjukathiyawadi.com": 747,
+        "pracharweekly.com": 96,
+        "medifraud.net": 81,
+        "gujarattimesusa.com": 165,
+        "dalitshakti.com": 69
+      },
+      "outputs": {
+        "_sentences.tsv": "a7f509e407070f44bace97dafdb7105610a62f42e188a7443df4689be9baa030",
+        "_holdout.tsv": "94aed8376d0f8047e0d29015c400251698b0ffe297f636bb477777f1adf47ac9",
+        ".eligible.txt": "c902ee38a54f20c4f0b30b9e7440badaa05dca804e55cccedbce34f1f5311822",
+        ".txt": "b5841d23a9f748b1b10581edc3aafa32a0ac07143b0ba7995e19f00ccb94b134"
+      }
+    },
+    {
+      "code": "gu",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/guj_Gujr/9_1.jsonl.zst",
+        "sha256": "fbdd7222addc2fd96cde0dada39a8efc4137c0c65bf5b97b1a1e086abaeb790a",
+        "downloaded": {
+          "bytes": 67108864,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 200000,
+        "holdout": 20000,
+        "documents": 1631,
+        "eligibleWords": 27339,
+        "domains": 383
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "serdaro.com": 347,
+        "narendramodi.in": 2000,
+        "sadhanaweekly.com": 2000,
+        "janavaj.com": 344,
+        "smitatrivedi.in": 439,
+        "aksharnaad.com": 1728,
+        "webgurjari.com": 2000,
+        "gujjusfamily.com": 67,
+        "worldofgk.in": 48,
+        "smartclaps.com": 96,
+        "gujaratilekh.com": 20,
+        "news18.com": 1203,
+        "varghesepaul.org": 57,
+        "gujarattimesusa.com": 405,
+        "glauk.org": 155,
+        "crimepatrolnews.com": 54,
+        "tax-definition.org": 195,
+        "werindia.com": 2000,
+        "blogspot.in": 1573,
+        "shreenathjiparebethakji.com": 106,
+        "gooddaygujaratnews.com": 86,
+        "actualidadecommerce.com": 146,
+        "tourgali.com": 106,
+        "gujarattoday.in": 1051,
+        "peace-ed-campaign.org": 570,
+        "khaskhabarrajkot.com": 1067,
+        "bet-gu.top": 154,
+        "sharechat.com": 46,
+        "dhrmgyan.com": 78,
+        "shiprocket.in": 265,
+        "ab2news.com": 167,
+        "hmtcmachinery.com": 142,
+        "guardasafe.com": 35,
+        "meragujarat.in": 138,
+        "outboard-boat-motor-repair.com": 284,
+        "themobilesnews.com": 53,
+        "pracharweekly.com": 31,
+        "alps-medical.com": 53,
+        "rakhewaldaily.com": 49,
+        "ccgb.net": 41,
+        "hydroponicgrow.com": 41,
+        "royalgujju.com": 70,
+        "saurashtrasamay.com": 139,
+        "parsi-times.com": 47,
+        "gujaratipost.in": 97,
+        "globalgujaratnews.com": 170,
+        "genesiswatertech.com": 37
+      },
+      "outputs": {
+        "_sentences.tsv": "bc66691b4c027ed1e114aa609a6bc566f662c5b3dfe1ea6f78bf2c42cdd1e21c",
+        "_holdout.tsv": "885d0aaed27da1e04347caad10496b6eeeb918b9aca4217a75d01d13e8eb2908",
+        ".eligible.txt": "0905809a44e99ddd7eadfc413e84708a258d07aa8a4a4acab78436fde2cfab1c",
+        ".txt": "7687e76f76464f1b95a1279c9384a44dbcb9ceafba3c268ba12ccdf13cbcc29f"
+      }
+    }
+  ]
+}

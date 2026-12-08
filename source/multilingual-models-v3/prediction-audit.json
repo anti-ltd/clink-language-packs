@@ -1,0 +1,3099 @@
+[
+  {
+    "language": "af",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1553,
+          "top1": 148,
+          "top3": 231,
+          "prefixRows": 5780,
+          "prefixTop3": 3233
+        },
+        "candidate": {
+          "n": 1553,
+          "top1": 216,
+          "top3": 345,
+          "prefixRows": 5780,
+          "prefixTop3": 3359
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1553,
+          "top1": 149,
+          "top3": 232,
+          "prefixRows": 5780,
+          "prefixTop3": 3234
+        },
+        "candidate": {
+          "n": 1553,
+          "top1": 215,
+          "top3": 344,
+          "prefixRows": 5780,
+          "prefixTop3": 3360
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "am",
+    "modelSelection": "continued",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1532,
+          "top1": 98,
+          "top3": 141,
+          "prefixRows": 4727,
+          "prefixTop3": 2402
+        },
+        "candidate": {
+          "n": 1532,
+          "top1": 141,
+          "top3": 213,
+          "prefixRows": 4727,
+          "prefixTop3": 2745
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1532,
+          "top1": 98,
+          "top3": 141,
+          "prefixRows": 4727,
+          "prefixTop3": 2402
+        },
+        "candidate": {
+          "n": 1532,
+          "top1": 139,
+          "top3": 213,
+          "prefixRows": 4727,
+          "prefixTop3": 2746
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "ar",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1593,
+          "top1": 68,
+          "top3": 132,
+          "prefixRows": 6079,
+          "prefixTop3": 2968
+        },
+        "candidate": {
+          "n": 1593,
+          "top1": 125,
+          "top3": 214,
+          "prefixRows": 6079,
+          "prefixTop3": 3197
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1593,
+          "top1": 68,
+          "top3": 132,
+          "prefixRows": 6079,
+          "prefixTop3": 2965
+        },
+        "candidate": {
+          "n": 1593,
+          "top1": 125,
+          "top3": 216,
+          "prefixRows": 6079,
+          "prefixTop3": 3197
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "az",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1634,
+          "top1": 61,
+          "top3": 98,
+          "prefixRows": 8936,
+          "prefixTop3": 3972
+        },
+        "candidate": {
+          "n": 1634,
+          "top1": 154,
+          "top3": 231,
+          "prefixRows": 8936,
+          "prefixTop3": 4198
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1634,
+          "top1": 61,
+          "top3": 98,
+          "prefixRows": 8936,
+          "prefixTop3": 3972
+        },
+        "candidate": {
+          "n": 1634,
+          "top1": 154,
+          "top3": 229,
+          "prefixRows": 8936,
+          "prefixTop3": 4198
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "be",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1615,
+          "top1": 58,
+          "top3": 113,
+          "prefixRows": 8536,
+          "prefixTop3": 3009
+        },
+        "candidate": {
+          "n": 1615,
+          "top1": 128,
+          "top3": 198,
+          "prefixRows": 8536,
+          "prefixTop3": 3468
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1615,
+          "top1": 58,
+          "top3": 113,
+          "prefixRows": 8536,
+          "prefixTop3": 3004
+        },
+        "candidate": {
+          "n": 1615,
+          "top1": 128,
+          "top3": 198,
+          "prefixRows": 8536,
+          "prefixTop3": 3466
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "bg",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1645,
+          "top1": 119,
+          "top3": 221,
+          "prefixRows": 6722,
+          "prefixTop3": 3221
+        },
+        "candidate": {
+          "n": 1645,
+          "top1": 208,
+          "top3": 318,
+          "prefixRows": 6722,
+          "prefixTop3": 3443
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1645,
+          "top1": 119,
+          "top3": 221,
+          "prefixRows": 6722,
+          "prefixTop3": 3221
+        },
+        "candidate": {
+          "n": 1645,
+          "top1": 208,
+          "top3": 319,
+          "prefixRows": 6722,
+          "prefixTop3": 3440
+        }
+      }
+    },
+    "reviewNotes": [
+      "Review retained-literal spelling tradeoffs in repair-v5-retained-word-differences.json; no hardcoded phrase exceptions. Contextual misses remain limitations."
+    ]
+  },
+  {
+    "language": "bn",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1525,
+          "top1": 56,
+          "top3": 97,
+          "prefixRows": 2724,
+          "prefixTop3": 1846
+        },
+        "candidate": {
+          "n": 1525,
+          "top1": 82,
+          "top3": 148,
+          "prefixRows": 2724,
+          "prefixTop3": 1902
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1525,
+          "top1": 56,
+          "top3": 95,
+          "prefixRows": 2724,
+          "prefixTop3": 1844
+        },
+        "candidate": {
+          "n": 1525,
+          "top1": 82,
+          "top3": 148,
+          "prefixRows": 2724,
+          "prefixTop3": 1903
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "bs",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1542,
+          "top1": 91,
+          "top3": 166,
+          "prefixRows": 6133,
+          "prefixTop3": 2067
+        },
+        "candidate": {
+          "n": 1542,
+          "top1": 164,
+          "top3": 269,
+          "prefixRows": 6133,
+          "prefixTop3": 2311
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1542,
+          "top1": 91,
+          "top3": 166,
+          "prefixRows": 6133,
+          "prefixTop3": 2069
+        },
+        "candidate": {
+          "n": 1542,
+          "top1": 165,
+          "top3": 270,
+          "prefixRows": 6133,
+          "prefixTop3": 2309
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "ca",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1674,
+          "top1": 169,
+          "top3": 312,
+          "prefixRows": 6279,
+          "prefixTop3": 3495
+        },
+        "candidate": {
+          "n": 1674,
+          "top1": 237,
+          "top3": 417,
+          "prefixRows": 6279,
+          "prefixTop3": 3596
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1674,
+          "top1": 169,
+          "top3": 312,
+          "prefixRows": 6279,
+          "prefixTop3": 3493
+        },
+        "candidate": {
+          "n": 1674,
+          "top1": 236,
+          "top3": 418,
+          "prefixRows": 6279,
+          "prefixTop3": 3596
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "cs",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1609,
+          "top1": 78,
+          "top3": 146,
+          "prefixRows": 7210,
+          "prefixTop3": 3037
+        },
+        "candidate": {
+          "n": 1609,
+          "top1": 110,
+          "top3": 197,
+          "prefixRows": 7210,
+          "prefixTop3": 3223
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1609,
+          "top1": 78,
+          "top3": 145,
+          "prefixRows": 7210,
+          "prefixTop3": 3030
+        },
+        "candidate": {
+          "n": 1609,
+          "top1": 110,
+          "top3": 196,
+          "prefixRows": 7210,
+          "prefixTop3": 3216
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "cy",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1668,
+          "top1": 147,
+          "top3": 244,
+          "prefixRows": 6624,
+          "prefixTop3": 3510
+        },
+        "candidate": {
+          "n": 1668,
+          "top1": 232,
+          "top3": 376,
+          "prefixRows": 6624,
+          "prefixTop3": 3644
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1668,
+          "top1": 146,
+          "top3": 244,
+          "prefixRows": 6624,
+          "prefixTop3": 3511
+        },
+        "candidate": {
+          "n": 1668,
+          "top1": 232,
+          "top3": 375,
+          "prefixRows": 6624,
+          "prefixTop3": 3648
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "da",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1687,
+          "top1": 151,
+          "top3": 262,
+          "prefixRows": 6606,
+          "prefixTop3": 3649
+        },
+        "candidate": {
+          "n": 1687,
+          "top1": 216,
+          "top3": 372,
+          "prefixRows": 6606,
+          "prefixTop3": 3702
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1687,
+          "top1": 152,
+          "top3": 261,
+          "prefixRows": 6606,
+          "prefixTop3": 3638
+        },
+        "candidate": {
+          "n": 1687,
+          "top1": 216,
+          "top3": 371,
+          "prefixRows": 6606,
+          "prefixTop3": 3699
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "de",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1693,
+          "top1": 126,
+          "top3": 242,
+          "prefixRows": 8069,
+          "prefixTop3": 4328
+        },
+        "candidate": {
+          "n": 1693,
+          "top1": 128,
+          "top3": 244,
+          "prefixRows": 8069,
+          "prefixTop3": 4613
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1693,
+          "top1": 126,
+          "top3": 242,
+          "prefixRows": 8069,
+          "prefixTop3": 4330
+        },
+        "candidate": {
+          "n": 1693,
+          "top1": 129,
+          "top3": 246,
+          "prefixRows": 8069,
+          "prefixTop3": 4615
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "el",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1564,
+          "top1": 107,
+          "top3": 207,
+          "prefixRows": 6602,
+          "prefixTop3": 3916
+        },
+        "candidate": {
+          "n": 1564,
+          "top1": 108,
+          "top3": 209,
+          "prefixRows": 6602,
+          "prefixTop3": 4121
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1564,
+          "top1": 107,
+          "top3": 204,
+          "prefixRows": 6602,
+          "prefixTop3": 3911
+        },
+        "candidate": {
+          "n": 1564,
+          "top1": 108,
+          "top3": 206,
+          "prefixRows": 6602,
+          "prefixTop3": 4116
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "en",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1707,
+          "top1": 192,
+          "top3": 352,
+          "prefixRows": 6561,
+          "prefixTop3": 4240
+        },
+        "candidate": {
+          "n": 1707,
+          "top1": 192,
+          "top3": 352,
+          "prefixRows": 6561,
+          "prefixTop3": 4240
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1707,
+          "top1": 193,
+          "top3": 352,
+          "prefixRows": 6561,
+          "prefixTop3": 4238
+        },
+        "candidate": {
+          "n": 1707,
+          "top1": 193,
+          "top3": 352,
+          "prefixRows": 6561,
+          "prefixTop3": 4238
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "es",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1711,
+          "top1": 223,
+          "top3": 399,
+          "prefixRows": 6585,
+          "prefixTop3": 4190
+        },
+        "candidate": {
+          "n": 1711,
+          "top1": 223,
+          "top3": 399,
+          "prefixRows": 6585,
+          "prefixTop3": 4190
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1711,
+          "top1": 223,
+          "top3": 399,
+          "prefixRows": 6585,
+          "prefixTop3": 4188
+        },
+        "candidate": {
+          "n": 1711,
+          "top1": 223,
+          "top3": 399,
+          "prefixRows": 6585,
+          "prefixTop3": 4188
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "es_mx",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1711,
+          "top1": 206,
+          "top3": 365,
+          "prefixRows": 6585,
+          "prefixTop3": 4120
+        },
+        "candidate": {
+          "n": 1711,
+          "top1": 206,
+          "top3": 365,
+          "prefixRows": 6585,
+          "prefixTop3": 4120
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1711,
+          "top1": 205,
+          "top3": 365,
+          "prefixRows": 6585,
+          "prefixTop3": 4120
+        },
+        "candidate": {
+          "n": 1711,
+          "top1": 205,
+          "top3": 365,
+          "prefixRows": 6585,
+          "prefixTop3": 4120
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "et",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1469,
+          "top1": 37,
+          "top3": 65,
+          "prefixRows": 8636,
+          "prefixTop3": 2988
+        },
+        "candidate": {
+          "n": 1469,
+          "top1": 104,
+          "top3": 179,
+          "prefixRows": 8636,
+          "prefixTop3": 3498
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1469,
+          "top1": 37,
+          "top3": 66,
+          "prefixRows": 8636,
+          "prefixTop3": 2997
+        },
+        "candidate": {
+          "n": 1469,
+          "top1": 104,
+          "top3": 179,
+          "prefixRows": 8636,
+          "prefixTop3": 3498
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "eu",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1619,
+          "top1": 78,
+          "top3": 137,
+          "prefixRows": 9007,
+          "prefixTop3": 4391
+        },
+        "candidate": {
+          "n": 1619,
+          "top1": 116,
+          "top3": 193,
+          "prefixRows": 9007,
+          "prefixTop3": 4561
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1619,
+          "top1": 78,
+          "top3": 137,
+          "prefixRows": 9007,
+          "prefixTop3": 4393
+        },
+        "candidate": {
+          "n": 1619,
+          "top1": 116,
+          "top3": 193,
+          "prefixRows": 9007,
+          "prefixTop3": 4560
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "fa",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1461,
+          "top1": 101,
+          "top3": 185,
+          "prefixRows": 4322,
+          "prefixTop3": 2318
+        },
+        "candidate": {
+          "n": 1461,
+          "top1": 180,
+          "top3": 292,
+          "prefixRows": 4322,
+          "prefixTop3": 2411
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1461,
+          "top1": 101,
+          "top3": 185,
+          "prefixRows": 4322,
+          "prefixTop3": 2318
+        },
+        "candidate": {
+          "n": 1461,
+          "top1": 180,
+          "top3": 293,
+          "prefixRows": 4322,
+          "prefixTop3": 2410
+        }
+      }
+    },
+    "reviewNotes": [
+      "Review retained-literal spelling tradeoffs in repair-v5-retained-word-differences.json; no hardcoded phrase exceptions. Contextual misses remain limitations."
+    ]
+  },
+  {
+    "language": "fi",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1621,
+          "top1": 67,
+          "top3": 131,
+          "prefixRows": 9226,
+          "prefixTop3": 3770
+        },
+        "candidate": {
+          "n": 1621,
+          "top1": 158,
+          "top3": 259,
+          "prefixRows": 9226,
+          "prefixTop3": 4332
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1621,
+          "top1": 67,
+          "top3": 132,
+          "prefixRows": 9226,
+          "prefixTop3": 3776
+        },
+        "candidate": {
+          "n": 1621,
+          "top1": 158,
+          "top3": 260,
+          "prefixRows": 9226,
+          "prefixTop3": 4336
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "fil",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1612,
+          "top1": 265,
+          "top3": 433,
+          "prefixRows": 5811,
+          "prefixTop3": 3515
+        },
+        "candidate": {
+          "n": 1612,
+          "top1": 397,
+          "top3": 621,
+          "prefixRows": 5811,
+          "prefixTop3": 3682
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1612,
+          "top1": 265,
+          "top3": 434,
+          "prefixRows": 5811,
+          "prefixTop3": 3511
+        },
+        "candidate": {
+          "n": 1612,
+          "top1": 397,
+          "top3": 620,
+          "prefixRows": 5811,
+          "prefixTop3": 3681
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "fr",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1743,
+          "top1": 199,
+          "top3": 341,
+          "prefixRows": 7052,
+          "prefixTop3": 4193
+        },
+        "candidate": {
+          "n": 1743,
+          "top1": 199,
+          "top3": 341,
+          "prefixRows": 7052,
+          "prefixTop3": 4308
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1743,
+          "top1": 199,
+          "top3": 340,
+          "prefixRows": 7052,
+          "prefixTop3": 4188
+        },
+        "candidate": {
+          "n": 1743,
+          "top1": 199,
+          "top3": 340,
+          "prefixRows": 7052,
+          "prefixTop3": 4304
+        }
+      }
+    },
+    "reviewNotes": [
+      "Retain original model and original next-word pairs remapped to the expanded dictionary. Both backend next-word scores match baseline; prefix top-three improves by115/116. Reject the extra next-word pairs that reduced held-out accuracy; no word-specific exception."
+    ]
+  },
+  {
+    "language": "gd",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1503,
+          "top1": 133,
+          "top3": 266,
+          "prefixRows": 5366,
+          "prefixTop3": 2951
+        },
+        "candidate": {
+          "n": 1503,
+          "top1": 271,
+          "top3": 466,
+          "prefixRows": 5366,
+          "prefixTop3": 3165
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1503,
+          "top1": 133,
+          "top3": 265,
+          "prefixRows": 5366,
+          "prefixTop3": 2951
+        },
+        "candidate": {
+          "n": 1503,
+          "top1": 270,
+          "top3": 466,
+          "prefixRows": 5366,
+          "prefixTop3": 3172
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "gl",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1653,
+          "top1": 95,
+          "top3": 224,
+          "prefixRows": 6735,
+          "prefixTop3": 3848
+        },
+        "candidate": {
+          "n": 1653,
+          "top1": 169,
+          "top3": 324,
+          "prefixRows": 6735,
+          "prefixTop3": 3996
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1653,
+          "top1": 95,
+          "top3": 224,
+          "prefixRows": 6735,
+          "prefixTop3": 3848
+        },
+        "candidate": {
+          "n": 1653,
+          "top1": 168,
+          "top3": 324,
+          "prefixRows": 6735,
+          "prefixTop3": 3997
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "gu",
+    "modelSelection": "refined",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1467,
+          "top1": 80,
+          "top3": 134,
+          "prefixRows": 2068,
+          "prefixTop3": 1111
+        },
+        "candidate": {
+          "n": 1467,
+          "top1": 132,
+          "top3": 217,
+          "prefixRows": 2068,
+          "prefixTop3": 1238
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1467,
+          "top1": 80,
+          "top3": 133,
+          "prefixRows": 2068,
+          "prefixTop3": 1111
+        },
+        "candidate": {
+          "n": 1467,
+          "top1": 132,
+          "top3": 217,
+          "prefixRows": 2068,
+          "prefixTop3": 1237
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "he",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1502,
+          "top1": 82,
+          "top3": 152,
+          "prefixRows": 5259,
+          "prefixTop3": 2907
+        },
+        "candidate": {
+          "n": 1502,
+          "top1": 86,
+          "top3": 155,
+          "prefixRows": 5259,
+          "prefixTop3": 2930
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1502,
+          "top1": 81,
+          "top3": 153,
+          "prefixRows": 5259,
+          "prefixTop3": 2910
+        },
+        "candidate": {
+          "n": 1502,
+          "top1": 86,
+          "top3": 156,
+          "prefixRows": 5259,
+          "prefixTop3": 2932
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "hi",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1706,
+          "top1": 151,
+          "top3": 271,
+          "prefixRows": 1329,
+          "prefixTop3": 909
+        },
+        "candidate": {
+          "n": 1706,
+          "top1": 202,
+          "top3": 358,
+          "prefixRows": 1329,
+          "prefixTop3": 995
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1706,
+          "top1": 151,
+          "top3": 271,
+          "prefixRows": 1329,
+          "prefixTop3": 909
+        },
+        "candidate": {
+          "n": 1706,
+          "top1": 202,
+          "top3": 358,
+          "prefixRows": 1329,
+          "prefixTop3": 995
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "hi_latn",
+    "modelSelection": "refined",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1327,
+          "top1": 93,
+          "top3": 156,
+          "prefixRows": 4538,
+          "prefixTop3": 2144
+        },
+        "candidate": {
+          "n": 1327,
+          "top1": 99,
+          "top3": 177,
+          "prefixRows": 4538,
+          "prefixTop3": 2172
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1327,
+          "top1": 93,
+          "top3": 156,
+          "prefixRows": 4538,
+          "prefixTop3": 2142
+        },
+        "candidate": {
+          "n": 1327,
+          "top1": 100,
+          "top3": 177,
+          "prefixRows": 4538,
+          "prefixTop3": 2171
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "hr",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1609,
+          "top1": 64,
+          "top3": 128,
+          "prefixRows": 7616,
+          "prefixTop3": 3015
+        },
+        "candidate": {
+          "n": 1609,
+          "top1": 150,
+          "top3": 265,
+          "prefixRows": 7616,
+          "prefixTop3": 3351
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1609,
+          "top1": 65,
+          "top3": 127,
+          "prefixRows": 7616,
+          "prefixTop3": 3012
+        },
+        "candidate": {
+          "n": 1609,
+          "top1": 150,
+          "top3": 266,
+          "prefixRows": 7616,
+          "prefixTop3": 3351
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "hu",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1616,
+          "top1": 151,
+          "top3": 261,
+          "prefixRows": 8565,
+          "prefixTop3": 3227
+        },
+        "candidate": {
+          "n": 1616,
+          "top1": 171,
+          "top3": 306,
+          "prefixRows": 8565,
+          "prefixTop3": 3588
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1616,
+          "top1": 151,
+          "top3": 261,
+          "prefixRows": 8565,
+          "prefixTop3": 3232
+        },
+        "candidate": {
+          "n": 1616,
+          "top1": 171,
+          "top3": 304,
+          "prefixRows": 8565,
+          "prefixTop3": 3587
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "hy",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1478,
+          "top1": 65,
+          "top3": 124,
+          "prefixRows": 8206,
+          "prefixTop3": 4028
+        },
+        "candidate": {
+          "n": 1478,
+          "top1": 117,
+          "top3": 206,
+          "prefixRows": 8206,
+          "prefixTop3": 4305
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1478,
+          "top1": 65,
+          "top3": 124,
+          "prefixRows": 8206,
+          "prefixTop3": 4038
+        },
+        "candidate": {
+          "n": 1478,
+          "top1": 118,
+          "top3": 206,
+          "prefixRows": 8206,
+          "prefixTop3": 4302
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "id",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1655,
+          "top1": 70,
+          "top3": 145,
+          "prefixRows": 8415,
+          "prefixTop3": 5749
+        },
+        "candidate": {
+          "n": 1655,
+          "top1": 126,
+          "top3": 226,
+          "prefixRows": 8415,
+          "prefixTop3": 5892
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1655,
+          "top1": 69,
+          "top3": 144,
+          "prefixRows": 8415,
+          "prefixTop3": 5745
+        },
+        "candidate": {
+          "n": 1655,
+          "top1": 125,
+          "top3": 225,
+          "prefixRows": 8415,
+          "prefixTop3": 5890
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "it",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1669,
+          "top1": 132,
+          "top3": 277,
+          "prefixRows": 7095,
+          "prefixTop3": 4004
+        },
+        "candidate": {
+          "n": 1669,
+          "top1": 165,
+          "top3": 291,
+          "prefixRows": 7095,
+          "prefixTop3": 4164
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1669,
+          "top1": 131,
+          "top3": 277,
+          "prefixRows": 7095,
+          "prefixTop3": 3996
+        },
+        "candidate": {
+          "n": 1669,
+          "top1": 165,
+          "top3": 292,
+          "prefixRows": 7095,
+          "prefixTop3": 4166
+        }
+      }
+    },
+    "reviewNotes": [
+      "Review retained-literal spelling tradeoffs in repair-v5-retained-word-differences.json; no hardcoded phrase exceptions. Contextual misses remain limitations."
+    ]
+  },
+  {
+    "language": "ja",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1461,
+          "top1": 160,
+          "top3": 304,
+          "prefixRows": 575,
+          "prefixTop3": 373
+        },
+        "candidate": {
+          "n": 1461,
+          "top1": 315,
+          "top3": 533,
+          "prefixRows": 575,
+          "prefixTop3": 439
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1461,
+          "top1": 160,
+          "top3": 304,
+          "prefixRows": 575,
+          "prefixTop3": 373
+        },
+        "candidate": {
+          "n": 1461,
+          "top1": 315,
+          "top3": 533,
+          "prefixRows": 575,
+          "prefixTop3": 439
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "ka",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1506,
+          "top1": 17,
+          "top3": 51,
+          "prefixRows": 9760,
+          "prefixTop3": 2845
+        },
+        "candidate": {
+          "n": 1506,
+          "top1": 109,
+          "top3": 155,
+          "prefixRows": 9760,
+          "prefixTop3": 4040
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1506,
+          "top1": 17,
+          "top3": 49,
+          "prefixRows": 9760,
+          "prefixTop3": 2838
+        },
+        "candidate": {
+          "n": 1506,
+          "top1": 109,
+          "top3": 155,
+          "prefixRows": 9760,
+          "prefixTop3": 4037
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "kk",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1474,
+          "top1": 31,
+          "top3": 58,
+          "prefixRows": 8266,
+          "prefixTop3": 3478
+        },
+        "candidate": {
+          "n": 1474,
+          "top1": 70,
+          "top3": 118,
+          "prefixRows": 8266,
+          "prefixTop3": 3889
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1474,
+          "top1": 31,
+          "top3": 58,
+          "prefixRows": 8266,
+          "prefixTop3": 3487
+        },
+        "candidate": {
+          "n": 1474,
+          "top1": 69,
+          "top3": 117,
+          "prefixRows": 8266,
+          "prefixTop3": 3885
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "km",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1454,
+          "top1": 146,
+          "top3": 228,
+          "prefixRows": 1953,
+          "prefixTop3": 1322
+        },
+        "candidate": {
+          "n": 1454,
+          "top1": 199,
+          "top3": 320,
+          "prefixRows": 1953,
+          "prefixTop3": 1383
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1454,
+          "top1": 146,
+          "top3": 228,
+          "prefixRows": 1953,
+          "prefixTop3": 1322
+        },
+        "candidate": {
+          "n": 1454,
+          "top1": 199,
+          "top3": 320,
+          "prefixRows": 1953,
+          "prefixTop3": 1383
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "kn",
+    "modelSelection": "continued",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1366,
+          "top1": 17,
+          "top3": 36,
+          "prefixRows": 4589,
+          "prefixTop3": 1864
+        },
+        "candidate": {
+          "n": 1366,
+          "top1": 34,
+          "top3": 58,
+          "prefixRows": 4589,
+          "prefixTop3": 2028
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1366,
+          "top1": 17,
+          "top3": 36,
+          "prefixRows": 4589,
+          "prefixTop3": 1858
+        },
+        "candidate": {
+          "n": 1366,
+          "top1": 34,
+          "top3": 58,
+          "prefixRows": 4589,
+          "prefixTop3": 2026
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "ko",
+    "modelSelection": "refined",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1572,
+          "top1": 43,
+          "top3": 71,
+          "prefixRows": 2866,
+          "prefixTop3": 1413
+        },
+        "candidate": {
+          "n": 1572,
+          "top1": 81,
+          "top3": 137,
+          "prefixRows": 2866,
+          "prefixTop3": 1515
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1572,
+          "top1": 43,
+          "top3": 72,
+          "prefixRows": 2866,
+          "prefixTop3": 1414
+        },
+        "candidate": {
+          "n": 1572,
+          "top1": 81,
+          "top3": 138,
+          "prefixRows": 2866,
+          "prefixTop3": 1513
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "lb",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1633,
+          "top1": 118,
+          "top3": 230,
+          "prefixRows": 6995,
+          "prefixTop3": 4131
+        },
+        "candidate": {
+          "n": 1633,
+          "top1": 146,
+          "top3": 273,
+          "prefixRows": 6995,
+          "prefixTop3": 4353
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1633,
+          "top1": 118,
+          "top3": 229,
+          "prefixRows": 6995,
+          "prefixTop3": 4128
+        },
+        "candidate": {
+          "n": 1633,
+          "top1": 146,
+          "top3": 272,
+          "prefixRows": 6995,
+          "prefixTop3": 4350
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "lo",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1406,
+          "top1": 155,
+          "top3": 278,
+          "prefixRows": 2975,
+          "prefixTop3": 2177
+        },
+        "candidate": {
+          "n": 1406,
+          "top1": 228,
+          "top3": 355,
+          "prefixRows": 2975,
+          "prefixTop3": 2222
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1406,
+          "top1": 155,
+          "top3": 278,
+          "prefixRows": 2975,
+          "prefixTop3": 2177
+        },
+        "candidate": {
+          "n": 1406,
+          "top1": 228,
+          "top3": 354,
+          "prefixRows": 2975,
+          "prefixTop3": 2223
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "lt",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1512,
+          "top1": 68,
+          "top3": 106,
+          "prefixRows": 8551,
+          "prefixTop3": 3590
+        },
+        "candidate": {
+          "n": 1512,
+          "top1": 102,
+          "top3": 161,
+          "prefixRows": 8551,
+          "prefixTop3": 3945
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1512,
+          "top1": 69,
+          "top3": 107,
+          "prefixRows": 8551,
+          "prefixTop3": 3576
+        },
+        "candidate": {
+          "n": 1512,
+          "top1": 103,
+          "top3": 162,
+          "prefixRows": 8551,
+          "prefixTop3": 3932
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "lv",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1437,
+          "top1": 65,
+          "top3": 102,
+          "prefixRows": 7631,
+          "prefixTop3": 3207
+        },
+        "candidate": {
+          "n": 1437,
+          "top1": 112,
+          "top3": 174,
+          "prefixRows": 7631,
+          "prefixTop3": 3461
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1437,
+          "top1": 65,
+          "top3": 101,
+          "prefixRows": 7631,
+          "prefixTop3": 3205
+        },
+        "candidate": {
+          "n": 1437,
+          "top1": 112,
+          "top3": 174,
+          "prefixRows": 7631,
+          "prefixTop3": 3464
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "mk",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1628,
+          "top1": 144,
+          "top3": 241,
+          "prefixRows": 6793,
+          "prefixTop3": 3409
+        },
+        "candidate": {
+          "n": 1628,
+          "top1": 223,
+          "top3": 365,
+          "prefixRows": 6793,
+          "prefixTop3": 3527
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1628,
+          "top1": 144,
+          "top3": 241,
+          "prefixRows": 6793,
+          "prefixTop3": 3399
+        },
+        "candidate": {
+          "n": 1628,
+          "top1": 223,
+          "top3": 365,
+          "prefixRows": 6793,
+          "prefixTop3": 3526
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "ml",
+    "modelSelection": "continued",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1360,
+          "top1": 13,
+          "top3": 28,
+          "prefixRows": 3948,
+          "prefixTop3": 1497
+        },
+        "candidate": {
+          "n": 1360,
+          "top1": 41,
+          "top3": 64,
+          "prefixRows": 3948,
+          "prefixTop3": 1723
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1360,
+          "top1": 12,
+          "top3": 28,
+          "prefixRows": 3948,
+          "prefixTop3": 1494
+        },
+        "candidate": {
+          "n": 1360,
+          "top1": 41,
+          "top3": 64,
+          "prefixRows": 3948,
+          "prefixTop3": 1720
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "mr",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1422,
+          "top1": 51,
+          "top3": 83,
+          "prefixRows": 2434,
+          "prefixTop3": 1324
+        },
+        "candidate": {
+          "n": 1422,
+          "top1": 67,
+          "top3": 118,
+          "prefixRows": 2434,
+          "prefixTop3": 1445
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1422,
+          "top1": 51,
+          "top3": 82,
+          "prefixRows": 2434,
+          "prefixTop3": 1322
+        },
+        "candidate": {
+          "n": 1422,
+          "top1": 67,
+          "top3": 117,
+          "prefixRows": 2434,
+          "prefixTop3": 1442
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "ms",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1568,
+          "top1": 57,
+          "top3": 116,
+          "prefixRows": 8006,
+          "prefixTop3": 5473
+        },
+        "candidate": {
+          "n": 1568,
+          "top1": 133,
+          "top3": 258,
+          "prefixRows": 8006,
+          "prefixTop3": 5524
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1568,
+          "top1": 56,
+          "top3": 117,
+          "prefixRows": 8006,
+          "prefixTop3": 5478
+        },
+        "candidate": {
+          "n": 1568,
+          "top1": 133,
+          "top3": 258,
+          "prefixRows": 8006,
+          "prefixTop3": 5526
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "mt",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1438,
+          "top1": 134,
+          "top3": 229,
+          "prefixRows": 4998,
+          "prefixTop3": 3668
+        },
+        "candidate": {
+          "n": 1438,
+          "top1": 146,
+          "top3": 249,
+          "prefixRows": 4998,
+          "prefixTop3": 3678
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1438,
+          "top1": 135,
+          "top3": 228,
+          "prefixRows": 4998,
+          "prefixTop3": 3669
+        },
+        "candidate": {
+          "n": 1438,
+          "top1": 147,
+          "top3": 249,
+          "prefixRows": 4998,
+          "prefixTop3": 3679
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "my",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1615,
+          "top1": 196,
+          "top3": 338,
+          "prefixRows": 1101,
+          "prefixTop3": 740
+        },
+        "candidate": {
+          "n": 1615,
+          "top1": 338,
+          "top3": 507,
+          "prefixRows": 1101,
+          "prefixTop3": 818
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1615,
+          "top1": 196,
+          "top3": 338,
+          "prefixRows": 1101,
+          "prefixTop3": 740
+        },
+        "candidate": {
+          "n": 1615,
+          "top1": 337,
+          "top3": 508,
+          "prefixRows": 1101,
+          "prefixTop3": 817
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "nb",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1599,
+          "top1": 124,
+          "top3": 215,
+          "prefixRows": 6013,
+          "prefixTop3": 3262
+        },
+        "candidate": {
+          "n": 1599,
+          "top1": 182,
+          "top3": 301,
+          "prefixRows": 6013,
+          "prefixTop3": 3306
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1599,
+          "top1": 122,
+          "top3": 216,
+          "prefixRows": 6013,
+          "prefixTop3": 3260
+        },
+        "candidate": {
+          "n": 1599,
+          "top1": 183,
+          "top3": 301,
+          "prefixRows": 6013,
+          "prefixTop3": 3307
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "ne",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1448,
+          "top1": 43,
+          "top3": 69,
+          "prefixRows": 2489,
+          "prefixTop3": 1381
+        },
+        "candidate": {
+          "n": 1448,
+          "top1": 66,
+          "top3": 124,
+          "prefixRows": 2489,
+          "prefixTop3": 1464
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1448,
+          "top1": 43,
+          "top3": 70,
+          "prefixRows": 2489,
+          "prefixTop3": 1381
+        },
+        "candidate": {
+          "n": 1448,
+          "top1": 66,
+          "top3": 123,
+          "prefixRows": 2489,
+          "prefixTop3": 1464
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "nl",
+    "modelSelection": "refined",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1581,
+          "top1": 143,
+          "top3": 276,
+          "prefixRows": 5831,
+          "prefixTop3": 3716
+        },
+        "candidate": {
+          "n": 1581,
+          "top1": 197,
+          "top3": 362,
+          "prefixRows": 5831,
+          "prefixTop3": 3757
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1581,
+          "top1": 143,
+          "top3": 275,
+          "prefixRows": 5831,
+          "prefixTop3": 3711
+        },
+        "candidate": {
+          "n": 1581,
+          "top1": 197,
+          "top3": 359,
+          "prefixRows": 5831,
+          "prefixTop3": 3758
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "nn",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1634,
+          "top1": 71,
+          "top3": 139,
+          "prefixRows": 5936,
+          "prefixTop3": 2479
+        },
+        "candidate": {
+          "n": 1634,
+          "top1": 156,
+          "top3": 298,
+          "prefixRows": 5936,
+          "prefixTop3": 2888
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1634,
+          "top1": 69,
+          "top3": 139,
+          "prefixRows": 5936,
+          "prefixTop3": 2480
+        },
+        "candidate": {
+          "n": 1634,
+          "top1": 155,
+          "top3": 298,
+          "prefixRows": 5936,
+          "prefixTop3": 2890
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "pa",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1678,
+          "top1": 109,
+          "top3": 165,
+          "prefixRows": 1757,
+          "prefixTop3": 1168
+        },
+        "candidate": {
+          "n": 1678,
+          "top1": 218,
+          "top3": 353,
+          "prefixRows": 1757,
+          "prefixTop3": 1244
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1678,
+          "top1": 109,
+          "top3": 165,
+          "prefixRows": 1757,
+          "prefixTop3": 1168
+        },
+        "candidate": {
+          "n": 1678,
+          "top1": 217,
+          "top3": 351,
+          "prefixRows": 1757,
+          "prefixTop3": 1242
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "pap",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1671,
+          "top1": 211,
+          "top3": 354,
+          "prefixRows": 5156,
+          "prefixTop3": 3104
+        },
+        "candidate": {
+          "n": 1671,
+          "top1": 256,
+          "top3": 421,
+          "prefixRows": 5156,
+          "prefixTop3": 3345
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1671,
+          "top1": 211,
+          "top3": 354,
+          "prefixRows": 5156,
+          "prefixTop3": 3100
+        },
+        "candidate": {
+          "n": 1671,
+          "top1": 256,
+          "top3": 422,
+          "prefixRows": 5156,
+          "prefixTop3": 3341
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "pl",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1571,
+          "top1": 77,
+          "top3": 150,
+          "prefixRows": 8007,
+          "prefixTop3": 3419
+        },
+        "candidate": {
+          "n": 1571,
+          "top1": 122,
+          "top3": 208,
+          "prefixRows": 8007,
+          "prefixTop3": 3770
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1571,
+          "top1": 77,
+          "top3": 148,
+          "prefixRows": 8007,
+          "prefixTop3": 3417
+        },
+        "candidate": {
+          "n": 1571,
+          "top1": 121,
+          "top3": 206,
+          "prefixRows": 8007,
+          "prefixTop3": 3767
+        }
+      }
+    },
+    "reviewNotes": [
+      "Review retained-literal spelling tradeoffs in repair-v5-retained-word-differences.json; no hardcoded phrase exceptions. Contextual misses remain limitations."
+    ]
+  },
+  {
+    "language": "pt",
+    "modelSelection": "refined",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1639,
+          "top1": 140,
+          "top3": 262,
+          "prefixRows": 7251,
+          "prefixTop3": 3816
+        },
+        "candidate": {
+          "n": 1639,
+          "top1": 185,
+          "top3": 325,
+          "prefixRows": 7251,
+          "prefixTop3": 4157
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1639,
+          "top1": 140,
+          "top3": 262,
+          "prefixRows": 7251,
+          "prefixTop3": 3811
+        },
+        "candidate": {
+          "n": 1639,
+          "top1": 185,
+          "top3": 324,
+          "prefixRows": 7251,
+          "prefixTop3": 4159
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "pt_br",
+    "modelSelection": "refined",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1889,
+          "top1": 115,
+          "top3": 216,
+          "prefixRows": 8282,
+          "prefixTop3": 4454
+        },
+        "candidate": {
+          "n": 1889,
+          "top1": 198,
+          "top3": 360,
+          "prefixRows": 8282,
+          "prefixTop3": 4862
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1889,
+          "top1": 116,
+          "top3": 215,
+          "prefixRows": 8282,
+          "prefixTop3": 4451
+        },
+        "candidate": {
+          "n": 1889,
+          "top1": 201,
+          "top3": 362,
+          "prefixRows": 8282,
+          "prefixTop3": 4866
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "ro",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1635,
+          "top1": 111,
+          "top3": 211,
+          "prefixRows": 6507,
+          "prefixTop3": 3140
+        },
+        "candidate": {
+          "n": 1635,
+          "top1": 190,
+          "top3": 329,
+          "prefixRows": 6507,
+          "prefixTop3": 3439
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1635,
+          "top1": 111,
+          "top3": 211,
+          "prefixRows": 6507,
+          "prefixTop3": 3150
+        },
+        "candidate": {
+          "n": 1635,
+          "top1": 189,
+          "top3": 331,
+          "prefixRows": 6507,
+          "prefixTop3": 3440
+        }
+      }
+    },
+    "reviewNotes": [
+      "Review retained-literal spelling tradeoffs in repair-v5-retained-word-differences.json; no hardcoded phrase exceptions. Contextual misses remain limitations."
+    ]
+  },
+  {
+    "language": "ru",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1568,
+          "top1": 89,
+          "top3": 161,
+          "prefixRows": 8416,
+          "prefixTop3": 3181
+        },
+        "candidate": {
+          "n": 1568,
+          "top1": 89,
+          "top3": 162,
+          "prefixRows": 8416,
+          "prefixTop3": 3467
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1568,
+          "top1": 89,
+          "top3": 161,
+          "prefixRows": 8416,
+          "prefixTop3": 3179
+        },
+        "candidate": {
+          "n": 1568,
+          "top1": 89,
+          "top3": 162,
+          "prefixRows": 8416,
+          "prefixTop3": 3465
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "si",
+    "modelSelection": "continued",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1520,
+          "top1": 69,
+          "top3": 123,
+          "prefixRows": 3467,
+          "prefixTop3": 1905
+        },
+        "candidate": {
+          "n": 1520,
+          "top1": 94,
+          "top3": 169,
+          "prefixRows": 3467,
+          "prefixTop3": 2036
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1520,
+          "top1": 69,
+          "top3": 123,
+          "prefixRows": 3467,
+          "prefixTop3": 1912
+        },
+        "candidate": {
+          "n": 1520,
+          "top1": 94,
+          "top3": 171,
+          "prefixRows": 3467,
+          "prefixTop3": 2034
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "sk",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1693,
+          "top1": 81,
+          "top3": 142,
+          "prefixRows": 8122,
+          "prefixTop3": 3388
+        },
+        "candidate": {
+          "n": 1693,
+          "top1": 135,
+          "top3": 218,
+          "prefixRows": 8122,
+          "prefixTop3": 3649
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1693,
+          "top1": 79,
+          "top3": 138,
+          "prefixRows": 8122,
+          "prefixTop3": 3368
+        },
+        "candidate": {
+          "n": 1693,
+          "top1": 134,
+          "top3": 216,
+          "prefixRows": 8122,
+          "prefixTop3": 3635
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "sl",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1653,
+          "top1": 65,
+          "top3": 138,
+          "prefixRows": 6998,
+          "prefixTop3": 2883
+        },
+        "candidate": {
+          "n": 1653,
+          "top1": 139,
+          "top3": 245,
+          "prefixRows": 6998,
+          "prefixTop3": 3027
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1653,
+          "top1": 65,
+          "top3": 138,
+          "prefixRows": 6998,
+          "prefixTop3": 2881
+        },
+        "candidate": {
+          "n": 1653,
+          "top1": 139,
+          "top3": 245,
+          "prefixRows": 6998,
+          "prefixTop3": 3028
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "sq",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1606,
+          "top1": 107,
+          "top3": 249,
+          "prefixRows": 5695,
+          "prefixTop3": 2868
+        },
+        "candidate": {
+          "n": 1606,
+          "top1": 230,
+          "top3": 395,
+          "prefixRows": 5695,
+          "prefixTop3": 3004
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1606,
+          "top1": 106,
+          "top3": 248,
+          "prefixRows": 5695,
+          "prefixTop3": 2870
+        },
+        "candidate": {
+          "n": 1606,
+          "top1": 232,
+          "top3": 396,
+          "prefixRows": 5695,
+          "prefixTop3": 3003
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "sr",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1556,
+          "top1": 92,
+          "top3": 177,
+          "prefixRows": 6832,
+          "prefixTop3": 2719
+        },
+        "candidate": {
+          "n": 1556,
+          "top1": 92,
+          "top3": 177,
+          "prefixRows": 6832,
+          "prefixTop3": 2719
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1556,
+          "top1": 92,
+          "top3": 176,
+          "prefixRows": 6832,
+          "prefixTop3": 2710
+        },
+        "candidate": {
+          "n": 1556,
+          "top1": 92,
+          "top3": 176,
+          "prefixRows": 6832,
+          "prefixTop3": 2710
+        }
+      }
+    },
+    "reviewNotes": [
+      "Retain original model/dictionary and omit the proposed CPP1 context table because it reduced portable first-choice accuracy. All three aggregate prediction metrics now equal baseline on both backends."
+    ]
+  },
+  {
+    "language": "sv",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1580,
+          "top1": 103,
+          "top3": 197,
+          "prefixRows": 6080,
+          "prefixTop3": 3444
+        },
+        "candidate": {
+          "n": 1580,
+          "top1": 134,
+          "top3": 244,
+          "prefixRows": 6080,
+          "prefixTop3": 3495
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1580,
+          "top1": 102,
+          "top3": 196,
+          "prefixRows": 6080,
+          "prefixTop3": 3429
+        },
+        "candidate": {
+          "n": 1580,
+          "top1": 133,
+          "top3": 244,
+          "prefixRows": 6080,
+          "prefixTop3": 3480
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "sw",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1543,
+          "top1": 164,
+          "top3": 262,
+          "prefixRows": 6535,
+          "prefixTop3": 3846
+        },
+        "candidate": {
+          "n": 1543,
+          "top1": 221,
+          "top3": 356,
+          "prefixRows": 6535,
+          "prefixTop3": 4078
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1543,
+          "top1": 163,
+          "top3": 262,
+          "prefixRows": 6535,
+          "prefixTop3": 3843
+        },
+        "candidate": {
+          "n": 1543,
+          "top1": 221,
+          "top3": 356,
+          "prefixRows": 6535,
+          "prefixTop3": 4078
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "ta",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1398,
+          "top1": 23,
+          "top3": 39,
+          "prefixRows": 4930,
+          "prefixTop3": 2004
+        },
+        "candidate": {
+          "n": 1398,
+          "top1": 46,
+          "top3": 101,
+          "prefixRows": 4930,
+          "prefixTop3": 2411
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1398,
+          "top1": 23,
+          "top3": 38,
+          "prefixRows": 4930,
+          "prefixTop3": 2003
+        },
+        "candidate": {
+          "n": 1398,
+          "top1": 46,
+          "top3": 100,
+          "prefixRows": 4930,
+          "prefixTop3": 2412
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "te",
+    "modelSelection": "continued",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1347,
+          "top1": 18,
+          "top3": 24,
+          "prefixRows": 2890,
+          "prefixTop3": 1503
+        },
+        "candidate": {
+          "n": 1347,
+          "top1": 55,
+          "top3": 90,
+          "prefixRows": 2890,
+          "prefixTop3": 1679
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1347,
+          "top1": 18,
+          "top3": 24,
+          "prefixRows": 2890,
+          "prefixTop3": 1502
+        },
+        "candidate": {
+          "n": 1347,
+          "top1": 54,
+          "top3": 90,
+          "prefixRows": 2890,
+          "prefixTop3": 1674
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "th",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1555,
+          "top1": 0,
+          "top3": 19,
+          "prefixRows": 2257,
+          "prefixTop3": 1337
+        },
+        "candidate": {
+          "n": 1555,
+          "top1": 247,
+          "top3": 435,
+          "prefixRows": 2257,
+          "prefixTop3": 1641
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1555,
+          "top1": 0,
+          "top3": 19,
+          "prefixRows": 2257,
+          "prefixTop3": 1337
+        },
+        "candidate": {
+          "n": 1555,
+          "top1": 247,
+          "top3": 434,
+          "prefixRows": 2257,
+          "prefixTop3": 1645
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "tl",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1618,
+          "top1": 290,
+          "top3": 457,
+          "prefixRows": 5995,
+          "prefixTop3": 3825
+        },
+        "candidate": {
+          "n": 1618,
+          "top1": 433,
+          "top3": 632,
+          "prefixRows": 5995,
+          "prefixTop3": 3893
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1618,
+          "top1": 290,
+          "top3": 457,
+          "prefixRows": 5995,
+          "prefixTop3": 3825
+        },
+        "candidate": {
+          "n": 1618,
+          "top1": 433,
+          "top3": 632,
+          "prefixRows": 5995,
+          "prefixTop3": 3893
+        }
+      }
+    },
+    "reviewNotes": [
+      "Review retained-literal spelling tradeoffs in repair-v5-retained-word-differences.json; no hardcoded phrase exceptions. Contextual misses remain limitations."
+    ]
+  },
+  {
+    "language": "tr",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1501,
+          "top1": 75,
+          "top3": 136,
+          "prefixRows": 8073,
+          "prefixTop3": 3464
+        },
+        "candidate": {
+          "n": 1501,
+          "top1": 75,
+          "top3": 136,
+          "prefixRows": 8073,
+          "prefixTop3": 3611
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1501,
+          "top1": 75,
+          "top3": 137,
+          "prefixRows": 8073,
+          "prefixTop3": 3463
+        },
+        "candidate": {
+          "n": 1501,
+          "top1": 75,
+          "top3": 137,
+          "prefixRows": 8073,
+          "prefixTop3": 3610
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "uk",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1587,
+          "top1": 52,
+          "top3": 100,
+          "prefixRows": 7872,
+          "prefixTop3": 3225
+        },
+        "candidate": {
+          "n": 1587,
+          "top1": 72,
+          "top3": 131,
+          "prefixRows": 7872,
+          "prefixTop3": 3487
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1587,
+          "top1": 53,
+          "top3": 99,
+          "prefixRows": 7872,
+          "prefixTop3": 3228
+        },
+        "candidate": {
+          "n": 1587,
+          "top1": 72,
+          "top3": 130,
+          "prefixRows": 7872,
+          "prefixTop3": 3483
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "ur",
+    "modelSelection": "initial",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1716,
+          "top1": 141,
+          "top3": 276,
+          "prefixRows": 3830,
+          "prefixTop3": 2280
+        },
+        "candidate": {
+          "n": 1716,
+          "top1": 213,
+          "top3": 399,
+          "prefixRows": 3830,
+          "prefixTop3": 2432
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1716,
+          "top1": 141,
+          "top3": 276,
+          "prefixRows": 3830,
+          "prefixTop3": 2280
+        },
+        "candidate": {
+          "n": 1716,
+          "top1": 213,
+          "top3": 399,
+          "prefixRows": 3830,
+          "prefixTop3": 2432
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "ur_latn",
+    "modelSelection": "refined",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1418,
+          "top1": 97,
+          "top3": 183,
+          "prefixRows": 3978,
+          "prefixTop3": 2297
+        },
+        "candidate": {
+          "n": 1418,
+          "top1": 109,
+          "top3": 198,
+          "prefixRows": 3978,
+          "prefixTop3": 2324
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1418,
+          "top1": 97,
+          "top3": 183,
+          "prefixRows": 3978,
+          "prefixTop3": 2297
+        },
+        "candidate": {
+          "n": 1418,
+          "top1": 110,
+          "top3": 197,
+          "prefixRows": 3978,
+          "prefixTop3": 2324
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "vi",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1658,
+          "top1": 208,
+          "top3": 336,
+          "prefixRows": 3767,
+          "prefixTop3": 2922
+        },
+        "candidate": {
+          "n": 1658,
+          "top1": 209,
+          "top3": 342,
+          "prefixRows": 3767,
+          "prefixTop3": 2922
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1658,
+          "top1": 208,
+          "top3": 337,
+          "prefixRows": 3767,
+          "prefixTop3": 2918
+        },
+        "candidate": {
+          "n": 1658,
+          "top1": 209,
+          "top3": 343,
+          "prefixRows": 3767,
+          "prefixTop3": 2918
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "zgh",
+    "modelSelection": "remaining",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 2271,
+          "top1": 124,
+          "top3": 235,
+          "prefixRows": 7629,
+          "prefixTop3": 2998
+        },
+        "candidate": {
+          "n": 2271,
+          "top1": 263,
+          "top3": 444,
+          "prefixRows": 7629,
+          "prefixTop3": 3235
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 2271,
+          "top1": 124,
+          "top3": 236,
+          "prefixRows": 7629,
+          "prefixTop3": 2998
+        },
+        "candidate": {
+          "n": 2271,
+          "top1": 263,
+          "top3": 444,
+          "prefixRows": 7629,
+          "prefixTop3": 3234
+        }
+      }
+    },
+    "reviewNotes": []
+  },
+  {
+    "language": "zh",
+    "modelSelection": "baseline",
+    "prediction": {
+      "CoreML": {
+        "baseline": {
+          "n": 1290,
+          "top1": 73,
+          "top3": 120,
+          "prefixRows": 39,
+          "prefixTop3": 28
+        },
+        "candidate": {
+          "n": 1290,
+          "top1": 136,
+          "top3": 203,
+          "prefixRows": 39,
+          "prefixTop3": 35
+        }
+      },
+      "portable": {
+        "baseline": {
+          "n": 1290,
+          "top1": 73,
+          "top3": 120,
+          "prefixRows": 39,
+          "prefixTop3": 28
+        },
+        "candidate": {
+          "n": 1290,
+          "top1": 136,
+          "top3": 203,
+          "prefixRows": 39,
+          "prefixTop3": 35
+        }
+      }
+    },
+    "reviewNotes": []
+  }
+]

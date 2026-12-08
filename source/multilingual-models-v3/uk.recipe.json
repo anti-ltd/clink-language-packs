@@ -1,0 +1,132 @@
+{
+  "recipe": {
+    "language": "uk",
+    "sources": [
+      {
+        "path": "extended-corpus/uk_sentences.tsv",
+        "sha256": "5579ed3fb8efea6e313027fde52d7e05af125b2d7f9fa8aac4ac18b603d0e2cc",
+        "receipt": "extended-corpus/uk.sources.json"
+      },
+      {
+        "path": "Tools/wordlists/uk_sentences.tsv",
+        "sha256": "044dc2a9289d5fb62ee7a9579b2e72fb0b8fad9549f07cb64af29defaabf60fa"
+      }
+    ],
+    "sentences": 29998,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+    "corpusSHA256": "bf210379944dd017a401c5055ba5f9ee1103914e82ec7ae55717451e0c21ab31",
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "uk",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/ukr_Cyrl/9_1.jsonl.zst",
+        "sha256": "861db1718c5b00040419ff1094c2a9d282247094299f5a4b39a0b571d848bb42",
+        "downloaded": {
+          "bytes": 33554432,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 100000,
+        "holdout": 10000,
+        "documents": 1375,
+        "eligibleWords": 21305,
+        "domains": 486
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "org.ua": 1000,
+        "managerhelp.org": 708,
+        "liga.net": 230,
+        "edu.ua": 1000,
+        "h-x.technology": 22,
+        "h24.ua": 63,
+        "ukrsadprom.org": 52,
+        "ugcc.ua": 165,
+        "upopuqubi.ru": 79,
+        "pogliad.ua": 106,
+        "pingvin.pro": 67,
+        "uz.ua": 104,
+        "bemer.ua": 75,
+        "nethunt.ua": 33,
+        "gazeta1.com": 152,
+        "undp.org": 18,
+        "nasze-slowo.pl": 165,
+        "rivnefish.com": 210,
+        "schools-for-democracy.org": 57,
+        "at.ua": 202,
+        "isusdoludstwa.net": 43,
+        "og.ua": 60,
+        "dsnews.ua": 398,
+        "radiosvoboda.org": 61,
+        "protocol.ua": 47,
+        "boryspil.city": 55,
+        "slovoidilo.ua": 154,
+        "site.ua": 45,
+        "grandkerama.ua": 62,
+        "uahistory.co": 84,
+        "rada5.com": 43,
+        "trkmart.tv": 51,
+        "podarki-dlya-muzhchin.com": 64,
+        "val-center.com": 82,
+        "myiqua.com": 99,
+        "mylviv.city": 72,
+        "fenixslovo.com": 54,
+        "cosmohit.ua": 50,
+        "cv.ua": 435,
+        "poloskun.ua": 56,
+        "xram58.ru": 88,
+        "gengigel.ua": 58,
+        "dnaop.com": 74,
+        "nashkray.org": 54,
+        "zbruc.eu": 289,
+        "vseznayko.com": 83,
+        "xn--80aaapxehxtc.xn--j1amh": 27,
+        "olegponomar.com": 57,
+        "buduemo.com": 67,
+        "tdmuv.com": 186,
+        "e-reading.life": 1000,
+        "medicalplaza.ua": 67,
+        "whattalking.com": 109,
+        "cybercalm.org": 15,
+        "berlin-chemie.ua": 229,
+        "testsoch.info": 61,
+        "lektsia.info": 157,
+        "delo.ua": 32,
+        "legalway.org": 31,
+        "foreignukraines.com": 67,
+        "agroportal.ua": 129,
+        "solar-electro.com": 44,
+        "leto.ua": 118,
+        "ukrslovo.net": 65,
+        "v4asno.com": 140,
+        "24tv.ua": 35,
+        "yurincom.com": 17,
+        "giftsua.com": 52,
+        "golosznadbugu.com": 126
+      },
+      "outputs": {
+        "_sentences.tsv": "5579ed3fb8efea6e313027fde52d7e05af125b2d7f9fa8aac4ac18b603d0e2cc",
+        "_holdout.tsv": "1425b857d026515f925492d0c52fb274585ed5df60870e6f5e871a673a4a62cb",
+        ".eligible.txt": "b664035b94a30cc592c7e88538b4ff8e281bd6b63431d4e161a612dc41ee6e4a",
+        ".txt": "0989ee772a53783cf99fab26cdf8549abc7261e9c3cdf8cc5b2d0470cf91d416"
+      }
+    }
+  ]
+}

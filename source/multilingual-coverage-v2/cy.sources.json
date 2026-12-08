@@ -1,0 +1,35 @@
+{
+  "code": "cy",
+  "preprocessingVersion": 2,
+  "source": {
+    "url": "https://data.hplt-project.org/three/sorted/cym_Latn/9_1.jsonl.zst",
+    "sha256": "a82cdf2c04c380bb3cb5b00eafec005e2d53b99168c4823fdac18ba1dfd6c543",
+    "downloaded": {
+      "bytes": 67108864,
+      "complete": false
+    },
+    "packagingLicense": "CC0-1.0",
+    "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+    "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+  },
+  "counts": {
+    "sentences": 100000,
+    "holdout": 10000,
+    "documents": 1322,
+    "eligibleWords": 11513,
+    "domains": 355
+  },
+  "admission": {
+    "minOccurrences": 8,
+    "minDocuments": 5,
+    "minDomains": 3,
+    "maxWordCodepoints": 32
+  },
+  "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+  "outputs": {
+    "_sentences.tsv": "e6c2e30482cecb6319224d81a2717f95ee7e1d207850ed960997e1592251c0ae",
+    "_holdout.tsv": "aae503964ffb3027edd3f593eb551aaed4c1fc1acd24219f0e91c8b5a36aeb48",
+    ".eligible.txt": "131b1f72ac5cd04fcf7ac9bc7bf2223a4d2e387ff1ea942b360586c89243aa65",
+    ".txt": "07148661b18526869ddb7e080992b06dcd879c427342365d1ca188ad4ac525b8"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "code": "lo",
+  "preprocessingVersion": 2,
+  "source": {
+    "url": "https://data.hplt-project.org/three/sorted/lao_Laoo/6_1.jsonl.zst",
+    "sha256": "4705225b57a851d6abe04fe48b671a2967248157121e9a8a06e176d7719cd935",
+    "downloaded": {
+      "bytes": 19410707,
+      "complete": true
+    },
+    "packagingLicense": "CC0-1.0",
+    "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+    "selection": "HPLT 3 WDS bin 6, language probability >= .95; bounded per-domain contribution"
+  },
+  "counts": {
+    "sentences": 43701,
+    "holdout": 10000,
+    "documents": 5320,
+    "eligibleWords": 4485,
+    "domains": 738
+  },
+  "admission": {
+    "minOccurrences": 8,
+    "minDocuments": 5,
+    "minDomains": 3,
+    "maxWordCodepoints": 32
+  },
+  "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+  "outputs": {
+    "_sentences.tsv": "8e859c165067a128230db21b028ce71b1b061cc4b92eb81a583d6e99b4b0aa76",
+    "_holdout.tsv": "02a5517c38081f7c9d316ea7f0061480c62bb8e09738f1b53d72809ba5657ed6",
+    ".eligible.txt": "f1c4d014aa78ac32dd26b2dae96b8c59189ae33f9920b8e5371adb093004d6c0",
+    ".txt": "f795dcc7dd7eeeff602a69b6d6bcdc28db0f8dac421dd7f45c9f6c57458559a8"
+  }
+}

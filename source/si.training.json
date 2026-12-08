@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "code": "si",
+  "modelVersion": "multilingual-v3",
+  "sentenceCount": 50074,
+  "corpusSHA256": "158d4e9d8b929e965246756eec75f0e324b1db271724e7691cf40413d336e945",
+  "vocabularySHA256": "d39effdfa69166ca762dac7c36ba493cb04c224fb9a00d3704294bfae3befdae",
+  "weightsSHA256": "1819acc33955c2338d72b41bdcbd74e838ec37c9fda73de26d052c0c09003652",
+  "graphSHA256": "6f0e8b1c28e0fbb6d0f67245ff3f4c4346dd985f44f4c380e3dbfc1fb2bc8ff8",
+  "portableSHA256": "3807d37272f80e3ff351fe556521fb60d63061f51b445724388b56a59774868b",
+  "training": {
+    "bpeMerges": 12000,
+    "epochs": 6,
+    "batch": 512,
+    "seed": 0,
+    "window": 12,
+    "learningRateSchedule": [
+      {
+        "epochs": [
+          0,
+          1,
+          2
+        ],
+        "learningRate": 0.001
+      },
+      {
+        "epochs": [
+          3,
+          4,
+          5
+        ],
+        "learningRate": 0.0005
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://data.hplt-project.org/three/sorted/sin_Sinh/9_1.jsonl.zst",
+      "sha256": "39417f6bc96008a79fbb273ade2417de4ae4afa8fe27693f2d1cc849e8013b0f",
+      "downloaded": {
+        "bytes": 16777216,
+        "complete": false
+      },
+      "packagingLicense": "CC0-1.0",
+      "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+      "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+    },
+    {
+      "name": "Retained original pack training corpus",
+      "attribution": "Original source attribution and licenses remain in LICENSE.md and source files; the new corpus is blended with the bounded original sentence sample described in selection."
+    }
+  ],
+  "selection": "Deduplicated normalized training-domain sentences, seed181 first50000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream. Continued for three additional epochs at learning rate0.0005; Adam restarted from frozen three-epoch weights; exact BPE token IDs reused.",
+  "preprocessing": "NFC and language-aware casing; Unicode letters/marks/internal joiners; corpus TSV final text field; original training recipe and source preprocessing versions retained in multilingual-models-v3. Later Unicode edge refinements do not retroactively change these frozen training inputs.",
+  "validation": "Independent held-out prediction/preservation/repair audits, CoreML/portable numerical agreement and physical Samsung inference. Platform activation checks are recorded in the final selection. This is not native-speaker certification."
+}

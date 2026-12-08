@@ -1,6 +1,7 @@
 BPE1
-2325
+4061
 '
+-
 a
 b
 c
@@ -17,4602 +18,8047 @@ m
 n
 o
 p
+q
 r
 s
 t
 u
 v
+w
+x
 y
+z
 à
+á
+â
 ã
+ä
+ç
 è
 é
+ê
+ë
 ì
+í
+ï
+ñ
 ò
 ó
+ô
+ö
+ø
 ù
+ú
+ü
+ğ
+ı
+ń
+ş
+ż
+ʿ
+̇
+'s</w>
+-bhu
+-ch
+-d</w>
+-fhi
+-l
+-lìn</w>
+-pàir
+-pàirti
+-sh
+-t
+-tà</w>
 </w>
+a'
+a-
+a-mach</w>
+a-mh
+a-mhàin</w>
+a-muigh</w>
+a-n
+a-nis</w>
+a-ri
+a-riamh</w>
+a-rithist</w>
+a-rìribh</w>
+a-st
+a-staigh</w>
+a-steach</w>
 a</w>
-abair</w>
+ab
 abh
-abhainn</w>
+abh</w>
+abhail</w>
+abhal</w>
+abhann</w>
 ac
+ac</w>
 aca</w>
+acad
+acadh</w>
+ace</w>
 ach
 ach</w>
 achadh</w>
+achaidh</w>
+achaidhean</w>
 achaigh</w>
+achail</w>
+achais</w>
+achan</w>
+achas</w>
+achd
 achd</w>
-acras</w>
+achdach</w>
+achdail</w>
+achdan</w>
+acl
+aclan</w>
+acr
+acry
+acrylic</w>
 ad
+ad-
 ad</w>
-ada</w>
+adach</w>
+adaich</w>
+adail</w>
+adain</w>
+adair</w>
+adairean</w>
+adal</w>
+adan</w>
 adh
+adh-
 adh</w>
-adhann</w>
+adhaidh</w>
+adhair</w>
+adhan</w>
 adhar
-adharcan</w>
+adhar</w>
 adhart</w>
-afraga</w>
+adhartach</w>
+adhartachadh</w>
+adhartas</w>
+adhbh
+adhbhar</w>
+adhbharan</w>
+adhbhr
+adhbhrachadh</w>
+ado
+ae
+aero
+af
+afrag
 ag
 ag</w>
-aga
 agad</w>
 agaibh</w>
 againn</w>
 agam</w>
-agamsa</w>
+agan</w>
 agh
+agh</w>
+agha</w>
+aghadh</w>
 aghaidh</w>
+agram</w>
 agus</w>
+ah
+ah</w>
 ai
+ai</w>
+aibh
 aibh</w>
-aibhne</w>
 aic
 aic</w>
 aice</w>
+aiceann</w>
 aich
 aich</w>
+aiche</w>
+aichean
+aichean-
+aichean</w>
+aicheas</w>
+aichidh</w>
+aichte</w>
 aicinn</w>
+aid
 aid</w>
+aideach</w>
+aideachd</w>
+aidean</w>
 aidh
+aidh-
+aidh-leigheis</w>
 aidh</w>
+aidhe</w>
+aidheachd</w>
+aidhean</w>
+aidheil</w>
+aidi
 aig</w>
 aige</w>
+aigeach</w>
 aigh
 aigh</w>
+aighe</w>
+aighean</w>
+aighinn</w>
+aighsti
 ail
 ail</w>
-ailis</w>
-aimsir</w>
+aile</w>
+ailean</w>
+aill
+aill</w>
+aillse</w>
+ailt</w>
+ailte</w>
+ailteach</w>
+ailteachd</w>
+ailtean</w>
+ailti
+aim
+aim</w>
+aimsi
 ain
 ain</w>
+aindeoin</w>
+aine</w>
+ainean</w>
+aing
+aing</w>
+ainge</w>
+aingeachd</w>
+aingn
+aingneachadh</w>
+ainm
 ainm</w>
+ainmeachadh</w>
 ainmeil</w>
+ainn
 ainn</w>
+ainne</w>
+ainneach</w>
+ainnean</w>
+ains</w>
+aint</w>
+aintean</w>
 air
+air-
+air-l
+air-loidhne</w>
 air</w>
-airde</w>
+airc</w>
 aire</w>
+aireachd
+aireachd</w>
+aireachdan</w>
+airean</w>
+airg
 airgead</w>
+airgi
+airgid</w>
+airidh</w>
+airm</w>
 airson</w>
+airt
+airt-
 airt</w>
+airteach</w>
+airteachadh</w>
+airteachaidh</w>
+airtean</w>
 ais</w>
-aiseag</w>
+aise</w>
+aiseach</w>
+aisean</w>
 aisg</w>
+aisl
+aisling</w>
+aislingeach</w>
+aislingean</w>
+aist
+aist</w>
 aiste</w>
 aith
+aithe</w>
+aithead</w>
+aitheamh</w>
+aithghearr</w>
+aithi
+aithisg</w>
 aithne</w>
+aithneachadh</w>
+aithni
+aithnichte</w>
+aithris</w>
+ak
 al
 al</w>
 alach</w>
+alachd</w>
+aladh</w>
+alaichean</w>
+alaidh</w>
+alan</w>
 alba</w>
+ali
 all
 all</w>
-allaidh</w>
-allt</w>
+allach</w>
+allachd</w>
+allan</w>
+alle
+allo
+alta</w>
+altr
+alù
+alùman
+alùmanum</w>
+am
+am-
 am</w>
+ama</w>
+amach</w>
+amaid</w>
+amaidh</w>
+amal
+aman</w>
+amannan</w>
+amar</w>
+amas</w>
+amasan</w>
+amazon</w>
+ame
+amei
+ameireag
+amh
 amh</w>
-amhail</w>
+amhairc</w>
+amhar
+amharc</w>
 an
+an-
+an-aghaidh</w>
+an-asgaidh</w>
+an-còmhnaidh</w>
+an-diugh</w>
+an-dràsta</w>
+an-starra</w>
 an</w>
+ana</w>
 anach</w>
+anachd</w>
+anadh</w>
+anaidh</w>
+anaidhean</w>
+anail</w>
+anais</w>
+anan</w>
+anas</w>
+anasan</w>
+and</w>
+andr
+android</w>
 ang</w>
 ann
 ann</w>
-annad</w>
-annaibh</w>
-annainn</w>
-annam</w>
+annach</w>
 annan</w>
 anns</w>
+annsa</w>
+ant
+ant</w>
+anta</w>
+antachd</w>
+antan</w>
+anten
+anti
 ao
 aobh</w>
+aobhan</w>
+aod
+aodach</w>
+aogh
 aoi
+aoigheachd</w>
+aoighean</w>
+aoil</w>
+aoin
+aoin</w>
 aoine</w>
 aois</w>
+aol</w>
+aon
+aon-
 aon</w>
-aonar</w>
+aonad</w>
+aonaichte</w>
+aonais</w>
+aonta</w>
 aontachadh</w>
-aor</w>
+aotrom</w>
+ap
+aplac
+aplacaid</w>
+aplacaidean</w>
+app
+app</w>
+aqu
 ar
+ar-
 ar</w>
+ara</w>
+arach</w>
+arachadh</w>
+arachaidh</w>
+arail</w>
 aran</w>
+are</w>
+ari
+aries</w>
+arm
+armachd</w>
+arp
+arr
+arra</w>
+arrach</w>
 arrachd</w>
+ars
+art</w>
+artai
+artaigi
+artaigil</w>
+artasan</w>
 as
+as-
 as</w>
+asach</w>
+asachadh</w>
+asachd</w>
+asail</w>
 asan</w>
+asg
+asg</w>
+asgadh</w>
+asgaidh</w>
 ast
+ast</w>
 asta</w>
+astagan</w>
 astar</w>
+astrài
 astràilia</w>
+at
+at</w>
+ataidh</w>
+ate</w>
 ath
+ath-
+ath-aithris</w>
+ath-chu
+ath-chuairteachadh</w>
+ath-nuadh
+ath-nuadhachadh</w>
+ath-sgrùdadh</w>
 ath</w>
+athadh</w>
 athair</w>
-audi</w>
-b'
-b'fheàrr</w>
+athan</w>
+atharr
+atharrachaidhean</w>
+athr
+ati
+ation</w>
+atur
+au
+av
+ay
+az
+azon</w>
 b</w>
 ba</w>
+bac
+bacadh</w>
+bacteri
+bacteria</w>
+badh</w>
+bag
 bai
-baid</w>
+baidh
+baidh</w>
+baidhc</w>
+baidhsag
+baidhsagal</w>
+baidhsagalan</w>
 bail
-bailtean</w>
+baile</w>
+bailiù
 bainne</w>
 bair</w>
-bal
-balach</w>
+ball
 ball</w>
-ballach</w>
+balla</w>
+ballachan</w>
 ban
+ban</w>
 banca</w>
+bar
 barrachd</w>
+bat
+batar
+bath
+bathar-
+bathar-bog</w>
+bathar</w>
 be
 bea
+beachd
+beachd</w>
+beachdachadh</w>
 beachdan</w>
 beag</w>
+beaga</w>
 beagan</w>
-bean</w>
+beairteach</w>
+beann
+beath
 beatha</w>
-betty</w>
-beul</w>
+beathachaidh</w>
+beathaichean</w>
+ber</w>
+beu
 beurla</w>
+beò
 beò</w>
+beòth
+beòthail</w>
 bh
-bh'
-bh'ann</w>
+bh-
 bh</w>
 bha</w>
-bhai
-bhail</w>
+bhad</w>
+bhadh</w>
+bhaidh
+bhaidh</w>
+bhaidhc</w>
 bhaile</w>
 bhal
-bhalach</w>
-bhalaich</w>
+bhalbh
+bhan
+bhan</w>
 bharrachd</w>
+bhath
+bhe
 bhea
 bheachd</w>
+bheachdan</w>
 bheag</w>
 bhean</w>
 bheatha</w>
+bheathaichean</w>
 bhei
 bheil</w>
-bheilg</w>
 bheir</w>
-bheul</w>
+bheu
 bhi
 bhi</w>
-bhideo</w>
+bhiadh</w>
+bhideothan</w>
+bhidio</w>
 bhiodh</w>
 bhios</w>
 bhith</w>
-bhithinn</w>
+bhl
+bhla</w>
+bhlaichean</w>
+bhlan</w>
+bhliadh
 bhliadhna</w>
-bhlàth</w>
-bhne</w>
+bhliadhnaichean</w>
+bho
 bho</w>
-bhocsa</w>
+bhodhaig</w>
+bhog
+bhog</w>
+bhoirean
+bhoireannach</w>
+bhoireannaich</w>
 bhon</w>
-bhoston</w>
 bhr
-bhrathair</w>
-bhriste</w>
+bhrand</w>
+bhrei
+bhri
+bhriseadh</w>
+bhrosn
+bhrosnachadh</w>
+bhruadar</w>
 bhruidhinn</w>
-bhràthar</w>
-bhrèagha</w>
-bhse</w>
 bhu
-bhuail</w>
-bhuainn</w>
+bhuaidh</w>
+bhualadh</w>
 bhuann
-bhuannaich</w>
-bhuineas</w>
-bhàn</w>
-bhàs</w>
-bhàta</w>
-bhì
-bhìd</w>
-bhìoras</w>
-bhò</w>
-bhòi
-bhòidheach</w>
-bhòin</w>
+bhuannachd</w>
+bhuannachdan</w>
+bhuidh
+bhuidheann</w>
+bhuidhnean</w>
+bhà
+bhìo
 bhòrd</w>
-bhùird</w>
-bhùth</w>
 bi
 bi</w>
 biadh</w>
+biadhan</w>
 bidh</w>
+bileagan</w>
+bin
+binea
+bio
 biodh</w>
-bion</w>
 bith</w>
-bithidh</w>
-bladh</w>
-blasta</w>
-bliadhn</w>
+bl
+blas</w>
+bliadh
 bliadhna</w>
-blàsta</w>
+bliadhnaichean</w>
+blo
 blàth</w>
-bochd</w>
+bo
+bobhla</w>
+bobhlaichean</w>
+bodhaig</w>
+bog
+bog</w>
 bogsa</w>
-boirreanach</w>
-boston</w>
+bogsaichean</w>
+boir
+boirean
+boireann</w>
+boireannach</w>
+boireannaich</w>
+bol
+bonn</w>
+book</w>
+bor
+botail</w>
 br
-brathair</w>
-breac</w>
+bra</w>
+bran
+branda</w>
+brea
 breagha</w>
+brei
+breith
 breith</w>
-briste</w>
+breithneachadh</w>
+bri
+brio
+briseadh</w>
 bro
-broc</w>
-brogan</w>
+brosn
+brosnachadh</w>
+bruadar</w>
+brui
 bruidhinn</w>
-bruidhinnear</w>
-bràithair</w>
-bràthair</w>
 brèagha</w>
-brògan</w>
-brònach</w>
+brìgh</w>
+brò
 bu
 bu</w>
-buai
-buaine</w>
-buair
-buaireadh</w>
+buaidh</w>
+buaidhean</w>
+buailteach</w>
+bualadh</w>
+buann
+buannachd</w>
+buannachdail</w>
+buannachdan</w>
 bui
+buidh
+buidhe</w>
 buidheann</w>
-buidsear</w>
-buileach</w>
-buillean</w>
-bun</w>
-burj</w>
-bus</w>
+buidhne</w>
+buidhnean</w>
+buil
+buil</w>
+buill</w>
+bun
+bun-
+bunai
+bunaiteach</w>
+bunt
+buntainneach</w>
+bur
+by
+bà
 bàr
-bàrd</w>
-bàrdachd</w>
-bàrr</w>
+bàs</w>
 bàta</w>
+bì
 bìdh</w>
-bòidheach</w>
+bò
+bòidhchead</w>
 bòrd</w>
-bùrn</w>
+bùird</w>
 c</w>
 ca
 ca</w>
-cad
+cab
 cadal</w>
 cai
-cail
-caileag</w>
-caillteach</w>
-cair
-cairson</w>
-caisteal</w>
+caibinea
+caibineat</w>
+caibineatan</w>
+caichean</w>
+caid</w>
+cair</w>
+caitheamh</w>
 cal
+cali
 california</w>
-calum</w>
+call</w>
+cam
 can
 can</w>
-canada</w>
-canaidh</w>
-cangarù</w>
+canar</w>
 cao
-caomh</w>
-caoraich</w>
+cap
+capp
+cappado
+cappadocia</w>
 car
 car</w>
-caran</w>
-carbaid</w>
+carac
+caractar</w>
+caraidean</w>
+carb
 carson</w>
-carthannachd</w>
+cas
+cas</w>
 casan</w>
-cat</w>
-cathair</w>
-cea
+casg</w>
+casino</w>
+cat
+cation</w>
+ce
+ce</w>
+cead
 cead</w>
+ceal
+cean
+cean</w>
+ceangail</w>
+ceangailte</w>
+ceangal</w>
+ceanglaichean</w>
 ceann
+ceann-
 ceann</w>
 ceannach</w>
-ceannaich
-ceannaichidh</w>
+cear
+cearcall</w>
 ceart</w>
 cei
+ceimi
+ceimigeach</w>
 ceist</w>
+ceistean</w>
+ceithi
 ceithir</w>
-ceud</w>
+cen
+centrifu
+ceu
+ceud
+ceum</w>
+ceumannan</w>
+ceàr
 ceàrr</w>
+ceò
 ceòl</w>
 ch
 ch</w>
-cha
 cha</w>
 chadh</w>
 chai
 chaidh</w>
-chail
-chaileag</w>
-chaileig</w>
-chaill</w>
-chailleach</w>
-chaillich</w>
+chail</w>
 chainn</w>
-chainnt</w>
+chainnean</w>
+chair</w>
+chaitheamh</w>
 chall</w>
+chan
 chan</w>
 chao
-chaoch
 chaochail</w>
 char
-char</w>
 charaid</w>
-chasan</w>
+charaidean</w>
+chas</w>
 chat</w>
-chathair</w>
 chd
 chd</w>
 chdan</w>
+che
 che</w>
 chea
+chead
 chead</w>
+cheadh</w>
+cheall</w>
+chean
 chean</w>
-cheann
+cheangal</w>
 cheann</w>
 cheannach</w>
-cheannaich</w>
-cheud</w>
+chear
+cheart</w>
+cheas</w>
+chei
+cheu
+cheum</w>
 chi
-chi</w>
 chiad</w>
-chinnidh</w>
+chidh</w>
+chidsin</w>
 chionn</w>
-chiste</w>
 chl
-chladach</w>
 chlann</w>
+chleachd
+chleachdadh</w>
+chleachdas</w>
+chlo
+chloinn</w>
 chloinne</w>
-chluasan</w>
+chlu
+chlui
 chluich</w>
-chluinntinn</w>
-chnoc</w>
+chluichead
+chlàr
 cho
+cho-
+cho-roinn</w>
 cho</w>
 choi
-choille</w>
-choimheas</w>
+choileanadh</w>
+choimh
+choimhearsnachd</w>
 choinn
-choinn</w>
-choinneach</w>
-choinneachadh</w>
-choinnich</w>
-choinsias</w>
-choir</w>
-cholaiste</w>
-chomhairle</w>
-chor</w>
-choròna</w>
-chosg</w>
+choinnicheas</w>
+chol
+chom
+chom-pàirti
+chomas</w>
+chomhair
+chomharr
+chomharra</w>
+chomharrachadh</w>
+chomharradh</w>
+chomp
+chompanach</w>
+chompanaidh</w>
+chompanaidhean</w>
+chor
+chorp</w>
+chorporra</w>
+chosg
+chosnadh</w>
+chothro
 chr
-chreid</w>
-chridheil</w>
+chraiceann</w>
+chrei
+chri
+chro
+chru
+chruaidh</w>
+chruinneachadh</w>
+chruthachadh</w>
 chruthaich</w>
-chrìdhe</w>
+chrìo
+chrìoch
+chrìoch</w>
+chte</w>
 chu
-chual
-chuala</w>
+chudromach</w>
 chui
+chuid</w>
+chuidea
 chuideachadh</w>
-chuimhne</w>
-chuimrigh</w>
+chuideam</w>
+chuideigin</w>
+chuidi
+chuidicheas</w>
+chuimh
 chuir</w>
+chuireas</w>
+chult
+chum
+chumail</w>
+chumas</w>
+chumh
 chun</w>
 chunn
-chunna</w>
 chunnaic</w>
-chupa</w>
+chunntas</w>
 chur</w>
+chusp
+chuspair</w>
 chà
-chànain</w>
-chànanan</w>
-chàr</w>
-chàraid</w>
-chèi
+chàileachd</w>
+chàr
+chàradh</w>
 chèile</w>
-chèilidh</w>
-chèitean</w>
+chì
 chì</w>
-chòcaire</w>
+chò
 chòir</w>
-chòrd</w>
-chòrn</w>
+chòmh
+chòmhdach</w>
+chòrd
+chòrr</w>
+chù
 chù</w>
-chùd</w>
+chùis</w>
+chùisean</w>
+chùr
 ci
 cia</w>
-cial
+ciall
+ciall</w>
 ciallachadh</w>
 ciamar</w>
 cidsin</w>
+cinn
+cinneasachadh</w>
+cinneasachaidh</w>
 cinnteach</w>
-ciorstag</w>
-ciùin</w>
+cionn</w>
+city</w>
+ciùil</w>
+ck
+ck</w>
 cl
-claidh
-claidheamh</w>
 clann</w>
-clas</w>
+clas
+clasaigeach</w>
+cleachd
+cleachd</w>
 cleachdadh</w>
-cloinn</w>
+cleachdaidh</w>
+cleachdaidhean</w>
+cli
+clio
+clion
+clo
+cloinne</w>
+clown</w>
+clu
+clui
 cluich</w>
+cluiche</w>
+cluichead
+cluicheadair</w>
+cluicheadairean</w>
 cluinntinn</w>
-cnuic</w>
+clàr
+clàr-
+clàr</w>
+clàradh</w>
+clò
+clò-bhu
+clò-bhualadh</w>
+clò</w>
+cn
+cnap
+cnapan-starra</w>
+cnc</w>
 co
+co-
+co-chean
+co-cheangailte</w>
+co-chomhair
+co-chòrd
+co-dhiù</w>
+co-dhùnadh</w>
+co-dhùnaidhean</w>
+co-ion
+co-th
 co</w>
 cofaidh</w>
 coi
-coig</w>
-coille</w>
+coilean
+coileanadh</w>
+coileanta</w>
+coimeas</w>
+coimh
 coimhead</w>
-coimpiutair</w>
+coimhearsnachd</w>
+coin</w>
+coinn
 coinneachadh</w>
-coinneamh</w>
 coir
 coireach</w>
-coirèanaich</w>
+cois</w>
+coiseachd</w>
+coitcheann</w>
+col
 colt
 coltach</w>
 coltas</w>
-coma</w>
-cor</w>
+com
+com-pàir
+com-pàirti
+com-pàirtichean</w>
+comas</w>
+comasach</w>
+comasan</w>
+comh
+comhair
+comhairle</w>
+comharr
+comharra</w>
+comharrachadh</w>
+comharraidhean</w>
+comharran</w>
+comhfhurtail</w>
+comp
+companaidh</w>
+companaidhean</w>
+con
+conaltr
+conaltradh</w>
+conaltraidh</w>
+conn
+cop
+cor
+corp</w>
+corporra</w>
+cosg
+cosgais</w>
+cosgaisean</w>
+cothro
+cothrom</w>
+cothromach</w>
+cothromachadh</w>
+cothroman</w>
+cr
+craiceann</w>
+crathadh</w>
+crei
+creidea
+creideamh</w>
+creideas</w>
+creidei
+creideis</w>
+creidsinn</w>
+cri
+cridhe</w>
+cro
 cron</w>
-crìosd</w>
-cu</w>
+cronail</w>
+cru
+cruaidh</w>
+cruinn
+cruinn</w>
+cruinne</w>
+cruinneachadh</w>
+cruinneachaidh</w>
+cruth</w>
+cruthachadh</w>
+cruthachail</w>
+crì
+crìch</w>
+crìo
+crìoch
+crìoch</w>
+crìochn
+crìochnachadh</w>
+crìos
+cs</w>
+cu
+cuairt</w>
+cuairteachadh</w>
+cuairteachaidh</w>
+cudro
 cudromach</w>
+cudromaiche</w>
 cui
-cuide</w>
+cuibh
+cuid
+cuid</w>
 cuideachadh</w>
 cuideachd</w>
+cuideam</w>
+cuideigin</w>
+cuidh
+cuidhteas</w>
 cuidich</w>
-cuimhn</w>
+cuidichidh</w>
+cuim
+cuimh
 cuimhne</w>
-cuin</w>
-cuine</w>
+cuimhneachadh</w>
+cuimhnich</w>
+cuir
 cuir</w>
 cuireadh</w>
 cuiridh</w>
-cupannan</w>
+cult
+cultar</w>
+cum
+cumadh</w>
+cumaidh</w>
+cumaidhean</w>
+cumail</w>
+cumanta</w>
+cumh
+cumhachan</w>
+cumhachd</w>
+cumhachdach</w>
+cumhaichean</w>
+cun
+cunbh
+cunbhalach</w>
+cung
+cungaidh-leigheis</w>
+cungaidhean</w>
+cunn
+cunnar
+cunnart</w>
+cunnartach</w>
+cunnartan</w>
+cunntach
+cunntas</w>
+cunntasan</w>
+cur
+cur-
 cur</w>
 cus</w>
+cusp
+cuspair</w>
+cuspairean</w>
+cy
 cà
-cà</w>
-càch</w>
-cài
 càil</w>
-càirdean</w>
-càise</w>
-càit</w>
+càileachd</w>
+càir
+càirdeil</w>
 càite</w>
 cànan</w>
-cànanan</w>
+càr
 càr</w>
-càs</w>
-cèilidh</w>
+càradh</w>
+cèi
+cèill</w>
+cì
 cò
 cò</w>
-còcair
-còcaire</w>
-còcaireachd</w>
+còc
+còd</w>
+còi
 còig</w>
+còir</w>
+còmh
+còmhdach</w>
+còmhdhail</w>
 còmhla</w>
-còrdadh</w>
+còmhnaidh</w>
+còmhradh</w>
+còraichean</w>
+còrd
+còrr</w>
+cù
 cù</w>
+cùbhr
+cùi
+cùis</w>
 cùisean</w>
-cùrsa</w>
-d'
-d'ainm</w>
+cùl</w>
+cùm</w>
+cùmhn
+cùmhnant</w>
+cùr
+cùram</w>
 d</w>
 da
 da</w>
 dach</w>
+dachadh</w>
 dachaigh</w>
-dachd</w>
+dad</w>
+daich</w>
+daireachd</w>
+daithead</w>
 dan</w>
 dao
 daoine</w>
-daonnan</w>
-daor</w>
-dar</w>
-das</w>
-data</w>
+daon
+daonna</w>
+dath
 dath</w>
+dathan</w>
 de
 de</w>
 dea
 deach</w>
 deachadh</w>
-deachd</w>
-deag</w>
 deagh</w>
+deal
 dealain</w>
+dealanach</w>
+dealas</w>
+dealasach</w>
+dealbh
 dealbh</w>
+dealbhadh</w>
+dealbhaidh</w>
+dealbhan</w>
+dean</w>
+dear
+dearbh
 dearbh</w>
+dearbhadh</w>
 dearg</w>
+deas
+deas</w>
+deat
+deatamach</w>
 dei
-deich</w>
+deidh</w>
+deigin</w>
+deil</w>
 deireadh</w>
 deiseil</w>
-deo</w>
-deochannan</w>
+den</w>
+deo
+deoch</w>
+deoin</w>
+deothan</w>
+der
+der</w>
 deu
 deuchainn</w>
-deug</w>
-deànamh</w>
+deuchainnean</w>
+deònach</w>
 dh
 dh'
-dh'ain
-dh'ainde
-dh'aindeoin</w>
-dh'aith
-dh'aithghearr</w>
-dh'alba</w>
-dh'aois</w>
-dh'astràilia</w>
 dh'fh
-dh'fhao
+dh'fhaod
+dh'fhaodadh</w>
 dh'fhaodas</w>
-dh'fhosgail</w>
-dh'fhàg</w>
-dh'iarr</w>
-dh'innlich</w>
-dh'ionnsaich</w>
-dh'ithe</w>
-dh'obair</w>
-dh'uibhist</w>
-dh'èist</w>
-dh'òl</w>
+dh'fheumas</w>
 dh</w>
-dha
+dha-rìribh</w>
 dha</w>
-dhachaidh</w>
 dhachaigh</w>
+dhaibh
+dhaibh</w>
+dhaibhsan</w>
+dhaig</w>
+dhail</w>
 dhan</w>
 dhaoine</w>
+dhe
+dhe</w>
 dhea
-dheach</w>
-dheag</w>
+dheachd</w>
+dheadh</w>
 dheagh</w>
-dhealasaich</w>
-dhearc</w>
+dheal
+dhealbh
+dhealbhadh</w>
+dhealbhan</w>
+dhean</w>
+dhear
+dhearbhadh</w>
+dhei
 dheidhinn</w>
-dhen</w>
+dheil</w>
+dheireadh</w>
 dheth</w>
+dheu
 dhi
 dhi</w>
-dhia</w>
-dhibh</w>
 dhinn</w>
-dhiog</w>
+dhio
+dhiofar</w>
+dhiu
 dhiubh</w>
 dhiù</w>
+dhlac
+dhleastanas</w>
 dho
 dhol</w>
 dhomh</w>
-dhomhsa</w>
-dhorcha</w>
-dhui
-dhuibh</w>
+dhr
+dhreu
+dhro
+dhrogaichean</w>
+dhu
+dhubh</w>
+dhuil
+dhuilghead
+dhuilgheadas</w>
+dhuilgheadasan</w>
+dhuine</w>
 dhuinn</w>
 dhut</w>
-dhutsa</w>
 dhà</w>
+dhài
+dhèan
 dhèanamh</w>
-dhèidhinn</w>
-dhìochuimhneachadh</w>
+dhèanta</w>
+dhèi
+dhì
+dhìo
 dhìon</w>
+dhìreach</w>
 dhìth</w>
-dhùin</w>
+dhòi
+dhòigh</w>
+dhòighean</w>
+dhù
 dhùnadh</w>
+dhùnaidhean</w>
+dhùth
 di
 dia</w>
-diar
-diard
-diardaoi
-diardaoin</w>
-dich</w>
-didòmhnaich</w>
-dihaoine</w>
-diluain</w>
-dimàirt</w>
+dian</w>
+didseatach</w>
+die</w>
+dio
+dio</w>
 diofar</w>
-disathairne</w>
+dir</w>
 dithis</w>
 diugh</w>
+dleastanas</w>
+dlùth</w>
 do
+do-
 do</w>
-doir
-doirbh
-doirbh</w>
-doirbhe</w>
-doire</w>
+doer</w>
 dol</w>
-dolaran</w>
+domhainn</w>
 don</w>
 dona</w>
-donn</w>
+dor
 doras</w>
 dorcha</w>
 dotair</w>
 dr
-drag
+dragh
 dragh</w>
+draghail</w>
+draghan</w>
+draibh
+draoi
+drathair</w>
+dreach</w>
+dreu
+dreuchd</w>
+dreuchdan</w>
+dri
+dro
 droch</w>
+dromach</w>
 drà
-dràsda</w>
 dràsta</w>
-dsear</w>
+ds</w>
+dsea
+dseatach</w>
 dsin</w>
+dsinn</w>
 du
 duais</w>
+dual
+dubai
+dubai</w>
 dubh</w>
 dui
-duigh</w>
+duil
+duilghead
+duilgheadas</w>
+duilgheadasan</w>
 duilich</w>
-duin</w>
+duilleag</w>
+duilleagan</w>
 duine</w>
-duthaich</w>
-dvd</w>
+dy
+dy</w>
+dà
 dà</w>
 dài
-dàichead</w>
-dàil</w>
-dàmhair</w>
-dàn</w>
+dàimh</w>
+dàimhean</w>
+dàrna</w>
+dàta</w>
 dè</w>
+dèan
 dèan</w>
 dèanamh</w>
-dèanar</w>
 dèi
-dèideag</w>
+dèidea
+dèideagan</w>
 dèidh</w>
-dé
-dé</w>
-déan
-déanamh</w>
-déidh</w>
+dèidheil</w>
+dèili
+dèiligeadh</w>
+dèiligidh</w>
 dì
-dìnnear</w>
+dì-
+dìo
+dìochuimh
+dìomh
+dìomhair</w>
+dìon</w>
 dìreach</w>
 dìth</w>
 dò
-dòch
 dòcha</w>
 dòchas</w>
-dòigh
-dòigheal</w>
-dòigheil</w>
-dòmhnaich</w>
-dòras</w>
+dòi
+dòigh-
+dòigh-obrach</w>
+dòigh</w>
+dòighean</w>
+dòr
 dù
-dùi
+dùbhl
+dùbhlain</w>
+dùbhlan</w>
 dùil</w>
-dùin</w>
-dùsgadh</w>
+dùmh
+dùnadh</w>
+dùth
 dùthaich</w>
+dùthch
+dùthcha</w>
+dùthchannan</w>
+e-
 e</w>
 ea
-eac</w>
+ea</w>
+eac
+eacar
+eacarsaich</w>
+eacarsaichean</w>
+each
 each</w>
 eachadh</w>
+eachaidh</w>
+eachaidhean</w>
+eachail</w>
+eachan</w>
+eachas</w>
 eachd
 eachd</w>
+eachdadh</w>
+eachdail</w>
+eachdain</w>
+eachdan</w>
+eachdr
 eachdraidh</w>
+eachdraidheil</w>
+eacon
+eaconamach</w>
+ead
+ead</w>
+eadair</w>
+eadar-
+eadar-dheal
+eadar-dhealachadh</w>
+eadar-dhealaichte</w>
+eadar-lìn</w>
+eadar-nàiseanta</w>
 eadar</w>
+eadh
 eadh</w>
+eadhainn</w>
+eadhon</w>
 eag
 eagal</w>
-eagh
-eagha</w>
-eaghlach</w>
+eagallach</w>
+eagl
 eaglais</w>
+eagr
+eal
 eal</w>
-eamag</w>
+ealach</w>
+ealachd</w>
+ealain</w>
+eall
+eall</w>
+eallach</w>
+ealladh</w>
+ealta</w>
+eam
+eam</w>
+eama</w>
+eamannan</w>
 eamh</w>
 ean
+ean-
 ean</w>
+eanan</w>
+eanchainn</w>
+eann
 eann</w>
-eantadh</w>
+eannach</w>
+eannan</w>
 ear
 ear</w>
-earbh</w>
-earc</w>
-earg</w>
+earachd</w>
+earachdan</w>
+earan</w>
+earb
+earbsa</w>
+earbsach</w>
+earr
+earrann</w>
+ears
+earsn
+earsnachd</w>
+earsnachdan</w>
 eart</w>
+eas
+eas-
 eas</w>
-easgar</w>
+easach</w>
+easachadh</w>
+easachaidh</w>
+easadh</w>
+easan</w>
+easanta</w>
+easg
+eata</w>
+eataichean</w>
+ec
+ed
+ed</w>
+ee
 ei
-eid</w>
-eidhinn</w>
+eidi
+eidigeach</w>
+eigin</w>
+eil
 eil</w>
+eilbhei
+eilbheis</w>
 eile</w>
 eilea
+eileam
+eileamaid</w>
+eileamaidean</w>
 eilean</w>
-eileanan</w>
-eisimeileachd</w>
-eith</w>
+eilear</w>
+eim</w>
+ein
+einn
+einnsean</w>
+eir
+eir</w>
+eirbhei
+eirbheis</w>
+eireachdail</w>
+eis</w>
+eisi
+eisimeil
+eisimp
+eisimpleir</w>
+eisimpleirean</w>
+el
+el</w>
+ele
+elec
+electro
+en
 en</w>
-esan</w>
-eth</w>
+ent</w>
+er
+er</w>
+ers</w>
+es
+es</w>
+et
+et</w>
 eu
+eu-
 eud</w>
-eul</w>
-eurla</w>
+eur</w>
+euro
+euslain
+euslaintich</w>
+ex
+eàr
 eàrr</w>
-eòin</w>
+eò
 eòl
-eòl</w>
 eòlach</w>
+eòlaiche</w>
+eòlaichean</w>
+eòlais</w>
 eòlas</w>
+eòlasan</w>
+eònach</w>
+eòr
+eòrpa</w>
+eòth
+f</w>
+fa-n
+fa-near</w>
+fa</w>
 fac
-faca</w>
-faclair</w>
+facal</w>
+face
+faclan</w>
 fad
+fad-
+fad-ùine</w>
 fad</w>
 fada</w>
-fadal</w>
-fadalach</w>
+fai
+faic
 faic</w>
+faiceallach</w>
 faicinn</w>
+faidh
 faidh</w>
+faidhle</w>
 faigh
+faigh</w>
+faighinn</w>
 faighneachd</w>
+faire</w>
+faireachd
+faireachdainn</w>
+faireachdainnean</w>
 faisg</w>
 fal
+fala</w>
 falamh</w>
 falbh</w>
+fall
+fallain</w>
 falt</w>
-fan
-fanaidh</w>
 fao
+faochadh</w>
 faod
 faod</w>
+faodadh</w>
 faodaidh</w>
+faodar</w>
 far</w>
+farp
+farpais</w>
+fars
+farsaing</w>
+fast
+fau
+fauc
+faucet</w>
+fe
+fe</w>
+feachd
+feachd</w>
+feachdan</w>
+feadh</w>
+feadhainn</w>
 fear
 fear</w>
-fearann</w>
-fearg</w>
-feasgar</w>
+fearainn</w>
+feart</w>
+feartan</w>
 fei
+feise</w>
 feitheamh</w>
 feu
-feuch
 feuch</w>
-feuchaibh</w>
-feuchaidh</w>
+feuchainn</w>
+feum
 feum</w>
 feumaidh</w>
+feumail</w>
+feumal
+feumalachdan</w>
+feumar</w>
+feòil</w>
 fh
-fhaca</w>
+fhac
+fhactaraidh</w>
+fhad
+fhad</w>
 fhada</w>
 fhai
-fhaic</w>
 fhaicinn</w>
 fhaide</w>
 fhaighinn</w>
-fhaisg</w>
-fhao
-fhaod</w>
+fhaireachd
+fhaireachdainn</w>
+fhal
+fhalbh</w>
+fhall
+fhaod
+fhaodadh</w>
+fhars
+fharsaingeachd</w>
+fhas
+fhasa</w>
 fhath
-fhathas
 fhathast</w>
-fheasgar</w>
+fheadhainn</w>
+fhear
+fhear</w>
+fheartan</w>
 fheu
-fheuchainn</w>
-fheudar</w>
 fheum</w>
-fheur</w>
+fheumar</w>
+fheumas</w>
 fheàrr</w>
 fhi
 fhiach</w>
-fhiadh</w>
-fhian
-fhianais</w>
-fhichead</w>
+fhiaclan</w>
+fhil
+fhilm</w>
 fhios</w>
-fhliuch</w>
-fhraingis</w>
+fhiosrachadh</w>
+fho
+fhoill
+fhoillseachadh</w>
+fhor
+fhosg
+fhosgladh</w>
+fhr
+fhreag
 fhreagairt</w>
+fhreagras</w>
+fhri
+fhu
 fhuair</w>
-fhuar</w>
-fhuiling</w>
-fhurasta</w>
+fhuasg
+fhuasgladh</w>
+fhur
+fhurtachd</w>
+fhurtail</w>
+fhà
+fhàgail</w>
+fhàs</w>
 fhèin</w>
+fhìn</w>
+fhìo
+fhìor</w>
 fhìrinn</w>
 fi
-fiach</w>
 fiachan</w>
-fiadh</w>
-fichead</w>
-filea
-fileanta</w>
-fileantachd</w>
+fiacl
+fiaclaireachd</w>
+fiaclan</w>
+fil
+fil</w>
 film</w>
-fiodh</w>
+filmichean</w>
+fio
+fiodha</w>
+fionn
 fios</w>
+fiosr
 fiosrachadh</w>
+fiosrachaidh</w>
+fir
+fir</w>
+fisetin</w>
 fiù</w>
-fliuch</w>
+fl
+fle
+fli
+flo
+fo
+fo-
 fo</w>
+foghl
+foghlaim</w>
 foghlam</w>
+foi
+foighid
+foill
+foir
+foirfe</w>
+foirm
+fois</w>
+foll
+follaiseach</w>
 fon</w>
 for
+fornia</w>
 fortanach</w>
+fosg
+fosgailte</w>
+fosgladh</w>
 fr
 frag
-fraga</w>
-fraingis</w>
 fran
-frangais</w>
-fras</w>
+freag
+freagairt</w>
+freagarrach</w>
+freu
+fri
+fritheal
+frèam</w>
+ft</w>
+fu
 fuaim</w>
 fuar</w>
+fuarachaidh</w>
+fuasg
+fuasgladh</w>
+fuasglaidhean</w>
 fui
-fuil</w>
+fuil
+fuilt</w>
 fuireach</w>
-fuiri
 fuirich</w>
-fuirichi
-fuirichibh</w>
+fulan
+fulang</w>
+fun
+fur
+furasta</w>
+fà
 fàgail</w>
+fài
+fàil
+fàileadh</w>
 fàilte</w>
 fàs</w>
+fè
+fèi
+fèin-
+fèin-ghluasadach</w>
+fèithe</w>
+fèithean</w>
 fì
 fìo
-fìon</w>
-fìona</w>
+fìor-
 fìor</w>
-fìos</w>
-fìreach</w>
-fìrinn</w>
+fìr
+fò
+fòcas</w>
 fòn</w>
-fònaidh</w>
-fón</w>
 g</w>
-ga
 ga</w>
 gabh
 gabh</w>
-gabhai
-gabhaibh</w>
-gabhaidh</w>
 gabhail</w>
 gach</w>
+gachadh</w>
 gad</w>
 gadh</w>
-gais</w>
-gall</w>
+gai
+gaichean</w>
+gaid</w>
+gaidean</w>
+gaidh</w>
+gail</w>
+gailte</w>
+gain
+gainmhich</w>
+gairean</w>
+gairm</w>
+gal
+gal</w>
+galairean</w>
+galar</w>
+gam
 gam</w>
+gan
 gan</w>
-gao
 gaol</w>
-gaothach</w>
 gar
-garù</w>
+gar</w>
+garbh</w>
+gas</w>
+ge
+ge-tà</w>
 ge</w>
-gea
-gead</w>
+geach</w>
 geadh</w>
+geal
 geal</w>
-geala</w>
+geama</w>
+geamannan</w>
+gean</w>
 gear
-gearmailtis</w>
+gear</w>
+gearan</w>
+gearradh</w>
+gearraidh</w>
+geas</w>
+ged</w>
+geil</w>
+geir</w>
+geni
+ges</w>
+get
+getty
+geàr
+geàrr-
 gh
+gh-
 gh</w>
-gha
+gha</w>
 ghabh
 ghabh</w>
+ghabhail</w>
 ghabhas</w>
-ghaoi
-ghaoil</w>
+ghal
+ghan</w>
+ghd
 ghe</w>
-ghea
-gheall</w>
+gheachd</w>
+ghead
+gheama</w>
+gheamannan</w>
+ghean-
+ghean</w>
 ghear
+ghearna</w>
 ghearr</w>
-gheasaibh</w>
+ghearradh</w>
 ghei
+gheibh
 gheibh</w>
+gheibhear</w>
+ghi
+ghid
+ghin
 ghinn</w>
-ghlac</w>
-ghlaschu</w>
-ghoba</w>
-ghobhar</w>
-ghointe</w>
-ghrian</w>
-ghrèin</w>
-ghual</w>
+ghiùlan</w>
+ghl
+ghlacadh</w>
+ghlanadh</w>
+ghlas
+ghluas
+ghluasad</w>
+ghluasadach</w>
+ghn
+ghnàthachadh</w>
+ghnìomh
+ghnìomhach
+ghnìomhach</w>
+ghnìomhachas</w>
+ghnìomhachasan</w>
+ghnìomhachd</w>
+ghnìomhan</w>
+ghoi
+ghoireasan</w>
+ghoirid</w>
+ghr
 ghàidhlig</w>
-ghàrradh</w>
-ghùnan</w>
 gi
 gidh</w>
-gille</w>
+gilte</w>
+gin
+gin</w>
+gio
+giollachd</w>
+giull
+giùlan</w>
 gl
-glac</w>
-glai
+glaichean</w>
 glainne</w>
-glais</w>
 glan</w>
-glas</w>
-gle</w>
-gleamach</w>
+glanadh</w>
+glanaidh</w>
+glas
+glasraich</w>
 gleann</w>
+glu
+gluas
 gluasad</w>
-glàn</w>
+gluasadach</w>
+gluasadan</w>
 glè</w>
-glòir</w>
+glèi
+gn
+gni
+gnoth
+gnàth
+gnàthach</w>
+gnàthaichte</w>
+gnè</w>
+gnèith
+gnèitheasach</w>
+gnìomh
+gnìomh</w>
+gnìomhach
+gnìomhach</w>
+gnìomhachais</w>
+gnìomhachas</w>
+gnìomhachasan</w>
+gnìomhachd</w>
+gnìomhan</w>
+go
+go</w>
+goi
+goirea
+goireasan</w>
+goirid</w>
+google</w>
 gorm</w>
-grianach</w>
-grom</w>
+gr
+gra
+grafai
+gro
+gru
+grunn</w>
+grà
 gràdh</w>
-gràine</w>
-gsinn</w>
+grèi
+grèim</w>
+grèine</w>
+gs</w>
 gu
 gu</w>
-gual</w>
 gum</w>
 gun</w>
 gur</w>
-gura</w>
 gus</w>
-guth</w>
-gàidheal</w>
 gàidhlig</w>
 gàire</w>
-gò</w>
-gòl</w>
+gàr
+h-
+h-alba</w>
+h-amasan</w>
+h-eil</w>
+h-innealan</w>
+h-iomlan</w>
+h-uile</w>
+h-àiteachan</w>
+h-àrd</w>
+h-èifeachdach</w>
+h-ìosal</w>
+h-ìrean</w>
+h-ùine</w>
 h</w>
-hal
-halò</w>
-haoine</w>
-hea
-heather</w>
-hong</w>
+ham
+hamst
+hamstair</w>
+he
+her
+herpes</w>
+hi
+hip</w>
+ho
+hu
+hy
+hyp
+hypno
 i</w>
-ia
-iachan</w>
 iad</w>
-iain</w>
-iamar</w>
 iar
+iarainn</w>
+iarann</w>
+iarr
 iarr</w>
 iarraidh</w>
+iarrtas</w>
+iarrtasan</w>
 ias
-iasg</w>
-iasgan</w>
-ic
-icaoi
-icaoidh</w>
 ich</w>
+icheas</w>
+ichidh</w>
+ichte</w>
+id</w>
 idh</w>
-idi
 idir</w>
-ig</w>
+im
+imp
+in
+in-
+in</w>
+inbh
+inbhe</w>
+inbheach</w>
+inbhi
+inbhich</w>
+ine</w>
+ing
+ing</w>
+ingeach</w>
+ingeal
+ingealachadh</w>
+ingean</w>
+ini
 inn
 inn</w>
+inne</w>
+inneach</w>
+inneachadh</w>
+inneal
+inneal-
+inneal-glanaidh</w>
+inneal</w>
+innealachadh</w>
+innealachaidh</w>
+innealan</w>
+innean</w>
+inneas</w>
+inneil</w>
 inni
-innidh</w>
 innis</w>
-innisibh</w>
-innlich</w>
-innsibh</w>
-innsidh</w>
+innl
+innse</w>
+innt
 innte</w>
 innteach</w>
-innteanach</w>
-innti
-inntineach</w>
-inntinn
+inntinn</w>
 inntinneach</w>
-inntinni
-inntinniche</w>
+ino</w>
+inst
+instagram</w>
+insti
+institi
+inte
+inte</w>
 io
+iob
+iocas</w>
 iodh</w>
-iofar</w>
-iog</w>
+iom
+iom-fhi
+iom-fhillte</w>
+ioma-
+iomad
 iomadh</w>
+iomag
+iomagain</w>
+iomairt</w>
+iomairtean</w>
 iomchaidh</w>
-ion</w>
+iomlan</w>
+iomradh</w>
+ion
+ionad</w>
+ionadail</w>
+ionadan</w>
+iongan
+iongantach</w>
+iongn
 iongnadh</w>
+ionmh
+ionmhais</w>
 ionn
 ionn</w>
-ionnsa
+ionnd
+ionndadh</w>
+ionndaidh</w>
+ionns
 ionnsachadh</w>
 ionnsachaidh</w>
 ionnsaich</w>
-iorstag</w>
+ionnsaigh
+ionnsaigh</w>
+ionnsaigheach</w>
+ionnsg
+ior
 ios</w>
+iosa</w>
+iosr
 iosrachadh</w>
-iris</w>
-is
+iost
+iostam</w>
+iotagan</w>
+ir
 is</w>
-ise</w>
-ist</w>
+it
+iteal
 ith</w>
 ithe</w>
 iu
-iubh</w>
-iuch
-iuchair</w>
-iùdas</w>
-jac
-jack</w>
-jan
-jane
-janet</w>
-juliana</w>
+ius</w>
+ja
+jet</w>
+jo
 k</w>
-kh
-kha
-khalifa</w>
-kobe</w>
-kong</w>
-ky
-kyoto</w>
+ke
+ki
+kin
+ks</w>
+l-
 l</w>
 la
 la</w>
-lac</w>
+labh
+labhairt</w>
+lac
 lach</w>
 lachadh</w>
+lachd
 lachd</w>
-ladach</w>
+lachdmhor</w>
 ladh</w>
 lagh
-laghach</w>
-lai
-laimh</w>
+lagh</w>
+lagha</w>
+laghail</w>
+laghan</w>
+laibh</w>
+laid</w>
+laidh</w>
+laidhean</w>
 lain</w>
-lair</w>
-laiste</w>
-laith
-laithean</w>
+lam
+lan
+lan</w>
+lann
 lann</w>
-laran</w>
-lasaich</w>
-laschu</w>
-lasta</w>
+lar</w>
+las
+laser</w>
 latha</w>
-lbh</w>
-lc</w>
 le
 le</w>
 lea
-leab
 leabaidh</w>
 leabh
 leabhar</w>
+leabhr
 leabhraichean</w>
 leach</w>
-leachd
-leachdadh</w>
+leachadh</w>
 leadh</w>
 leag</w>
+leagan</w>
+leagh
 leam</w>
-leamach</w>
-leamsa</w>
+leamhn
+lean
 lean</w>
+leanab
+leanabh</w>
+leanadh</w>
+leanan</w>
+leanas</w>
 leann</w>
 leannan</w>
+leant
+leantainn</w>
+leantainneach</w>
+lear</w>
+learan</w>
+leas
 leas</w>
+leasachadh</w>
+leasachaidh</w>
+leasachaidhean</w>
+leasan</w>
+least
+leastanas</w>
+leastanasan</w>
 leat</w>
-leatha</w>
-leatsa</w>
+led</w>
 lei
-leibh</w>
 leig</w>
-leighea
+leigeas</w>
+leigeil</w>
+leigh
 leigheas</w>
+leighei
+leigheis</w>
+leigidh</w>
+leinn</w>
+leir
+leir</w>
+leirean</w>
 leis</w>
-leisceul</w>
-leisg</w>
-leisgeul</w>
+leithi
+leithid</w>
+len
+leo
+leo</w>
 leotha</w>
+ler</w>
+les</w>
+leth-
 leth</w>
 leu
+leudachadh</w>
 leugh
 leugh</w>
 leughadh</w>
 leum</w>
-leòmhainn</w>
+leò
+leòmhann</w>
+leòn
+leòn</w>
 leòr</w>
-lg</w>
 li
+lia</w>
 liadh
-liadhn</w>
-liadhna</w>
-lich
+lic</w>
 lich</w>
+lichean</w>
 lichte</w>
 lidh</w>
-lif
-lifa</w>
-lifor
-lifornia</w>
-linne</w>
-lionn</w>
+lidhean</w>
+lig</w>
+ligeadh</w>
+ligh
+lighe</w>
+lighi
+lin
+lin</w>
+linn</w>
+lio
+liost
+liosta</w>
+lip
+lipsti
+lipstick</w>
+liti
 litir</w>
-liuch</w>
+litr
+liù
 ll
 ll</w>
-llaig</w>
+lla</w>
+llachd</w>
 lle</w>
+lleadh</w>
 llean</w>
-lm</w>
+llte</w>
 lo
-loch</w>
-lodan</w>
+loid
+loidhne</w>
+lor
 lorg</w>
+lorgar</w>
+lorgas</w>
+losgadh</w>
 lt
+lt</w>
+ltainn</w>
+ltair</w>
 lte</w>
-lteach</w>
+ltean</w>
 lu
-luain</w>
-luasan</w>
+luach
+luach</w>
+luachmhor</w>
+luagh</w>
+luaithe</w>
+luas
+luath
 luath</w>
-luchd</w>
+luchd
+luchd-
+luchd-ceannach</w>
+luchd-cleachdaidh</w>
+luchd-dèiligidh</w>
+luchd-leantainn</w>
+luchd-obrach</w>
+luchd-reic</w>
+luchd-saothrachaidh</w>
+luchd-seilbh</w>
+luchd-tadhail</w>
+luchd-turais</w>
+luchd-èisteachd</w>
+luchdachadh</w>
 lugh
 lugha</w>
-lunnainn</w>
+lughdachadh</w>
+lui
+lus</w>
+lusan</w>
+ly
 là
-là</w>
 lài
-làith
+làidi
+làidir</w>
+làidire</w>
+làimh
+làimh</w>
+làimhe</w>
+làimhseachadh</w>
+làimhseachaidh</w>
 làithean</w>
 làitheil</w>
 làmh</w>
+làmhan</w>
+làn-
 làn</w>
+làr
 làr</w>
-làraidh</w>
-làsta</w>
+làrach
+làrach-lìn</w>
+làrach</w>
+làraich</w>
+làth
 làth</w>
+làthair</w>
+làthaireachd</w>
+lèi
+lèir
 lèir</w>
-lùib</w>
-lùnastal</w>
+lèirsinn</w>
+lèirsinneach</w>
+lì
+lìbhri
+lìbhrigeadh</w>
+lìn</w>
+lìo
+lìon</w>
+lìonadh</w>
+lìonr
+lìonra</w>
+lù
+lùth</w>
+lùtha</w>
+m-
 m</w>
 ma
 ma</w>
+mac
+mac-
+mac-meanm
 mac</w>
 mach</w>
+machadh</w>
 mad
-madadh</w>
-madainn</w>
-madei
-madeira</w>
-madh</w>
-mag</w>
-mai
-maidh</w>
-mail
-maille</w>
-mailtis</w>
-mais</w>
-maith</w>
-mall</w>
-mallaig</w>
+mad</w>
+mag
+magne
+maiche</w>
+maighsti
+mail</w>
+mair
+maireannach</w>
+mal
+malairt</w>
+malairteach</w>
+man
+man</w>
+mannan</w>
+maoin
 maoin</w>
-mapa</w>
+map
+mar
+mar-
+mar-thà</w>
 mar</w>
+mara</w>
+marbh</w>
+marg
+margaidh</w>
+margaidheachd</w>
+mari
+mas
 mas</w>
+mat
+matam
 math</w>
-mchaidh</w>
+mb
+me
+me</w>
 mea
+meacan
+meacanaigeach</w>
+meadh
 meadhan</w>
-meal</w>
-mear
-mearachd</w>
-meil</w>
+meadhanach</w>
+meadhanan</w>
+meall
+meallta</w>
+mean
+mean</w>
+meanm
+meas
+meas</w>
+measadh</w>
+measan</w>
+measg</w>
+measgachadh</w>
+meatailt</w>
+meidigeach</w>
+meil
+ment</w>
+meu
+meud</w>
+meudachadh</w>
+meòr
 mh
 mh</w>
-mhac
-mhac</w>
-mhad
-mhadainn</w>
-mhail</w>
-mhain</w>
+mha</w>
+mhach</w>
+mhachd</w>
+mhainn</w>
 mhair
-mhair</w>
-mhairle</w>
-mhaith
-mhaitheas</w>
 mhal
-mhallachd</w>
+mhan</w>
+mhann</w>
 mhar
-mharbh</w>
-mhath
+mhargaidh</w>
+mharr
 mhath</w>
-mhathar</w>
 mhea
-mhead</w>
 mheadh
-mheadhann</w>
+mheadhan</w>
+mheal
+mhealtainn</w>
+mhean</w>
 mheas</w>
-mheasas</w>
+mheasan</w>
+mheasgachadh</w>
+mheu
 mheud</w>
+mheudachadh</w>
 mhi
-mhi</w>
-mhiann</w>
-mhla</w>
-mhn</w>
-mhnaich</w>
-mhne</w>
-mhonadh</w>
-mhsa</w>
-mhuir</w>
-mhuire</w>
-mhài
-mhàin</w>
-mhàir</w>
-mhàiri</w>
+mhich</w>
+mhilleadh</w>
+mhion
+mhn
+mho
+mhod
+mhol
+mholadh</w>
+mholaidhean</w>
+mhor</w>
+mhothachadh</w>
 mhàthair</w>
-mhìos</w>
+mhì
+mhìneachadh</w>
+mhòr
+mhòr-
+mhòr-chuid</w>
 mhòr</w>
 mi
 mi</w>
 miann</w>
-mio
+michean</w>
+micro
+mil
+milleadh</w>
+millean</w>
+min
+mini
+mion
+mion-
+mion-fhiosrachadh</w>
+mion-sgrùdadh</w>
 mionaid</w>
-mis
-mis</w>
+mionaideach</w>
+miosa</w>
 mise</w>
 misneachd</w>
+mo
 mo</w>
-modhail</w>
+mod
+modail</w>
+modhan</w>
+moi
+mol
+moladh</w>
+molaidhean</w>
+molltair</w>
+mon
+mon</w>
+mor
+motair</w>
+motha</w>
+mothachadh</w>
+mothachail</w>
+mp
+mpiu
 mpiutair</w>
-mrigh</w>
-msa</w>
-msir</w>
+ms</w>
+msaa</w>
+mu
 mu</w>
+mui
+muigh</w>
+mull
+mullach</w>
 mun</w>
-mur</w>
-murt</w>
+mura</w>
+mus</w>
 mài
-màireach</w>
 màiri</w>
-màirt</w>
-mèirle</w>
-mì</w>
+màthair</w>
+mè
+mèinn
+mì
+mì-
+mì-ch
+mì-fhor
+mì-fhortanach</w>
+mìltean</w>
 mìneachadh</w>
 mìos</w>
+mìosan</w>
+mòr
+mòr-
+mòr-ch
+mòr-chòrdte</w>
 mòr</w>
 mòra</w>
 mòran</w>
-mùin</w>
+n-
 n</w>
+na
 na</w>
 nach</w>
+nachadh</w>
 nad</w>
 nadh</w>
+nai
 naich</w>
-naid</w>
+naichean</w>
 naidh
-naidheachd
+naidh</w>
 naidheachd</w>
-naidheachdan</w>
-nain</w>
-naire</w>
+naidhean</w>
+nail</w>
 nam</w>
-nan
+name
 nan</w>
-nanan</w>
 nao
 naoi
-naoi</w>
-naoidh
-naoidheamh</w>
-naomh
-naomhaich
-naomhaichear</w>
+nap
 nar
 nar</w>
-nara</w>
+nard</w>
 nas</w>
 ne
 ne</w>
+neach
+neach-
+neach-cleachdaidh</w>
+neach-dèanamh</w>
 neach</w>
+neachadh</w>
 neachd</w>
+nean</w>
+near
+neart</w>
+neartachadh</w>
+neo
+neo-
+neo-eisimeil
+neo-eisimeileach</w>
+neo-fh
 neo</w>
+net
 neònach</w>
-ng
-ng</w>
-ngnadh</w>
 ni
-ni</w>
 nia</w>
-nigh
+nich</w>
 nighe</w>
-nighea
 nighead
-nigheadair
 nigheadaireachd</w>
 nighean</w>
-nigheanan</w>
-nis</w>
-nist</w>
+nithean</w>
 nn
 nn</w>
-nnainn</w>
-nnan</w>
-nne</w>
-nnear</w>
-nnt</w>
+nna</w>
+nnd</w>
 no
 no</w>
-nobhail</w>
-noc</w>
+nobh
+nochd
 nochd</w>
-nog</w>
-nollaig</w>
-not</w>
-notaichen</w>
-nothaist</w>
-nta
-nta</w>
-ntachadh</w>
-ntachd</w>
+nochdadh</w>
+noll
+nr
+nraichte</w>
 nu
+nuadh
 nuair</w>
-nuas</w>
-nuic</w>
-null</w>
-nur</w>
-nàire</w>
-nèamh</w>
+nà
+nàd
+nàdar</w>
+nàdarra</w>
+nàdarrach</w>
+nàdurrach</w>
+nài
+nàiseanta</w>
+nàmh
 nì</w>
-nìos</w>
-nìthear</w>
+o-
 o</w>
 ob
-oba</w>
+obair-
 obair</w>
-obann</w>
-obe</w>
-obh
-obhar</w>
+oblach</w>
+obr
+obrach</w>
+obrachadh</w>
+obrachaidh</w>
 obraich</w>
-oc
-och
-ochannan</w>
-ochd</w>
-ocsa</w>
-odh
-odhail</w>
+obraichean</w>
+of</w>
 og
-ogh
-oghl
-oghlam</w>
-ogsa</w>
+og</w>
+ogail</w>
+ogle</w>
+ogy</w>
 oi
+oid
+oid</w>
 oidh
 oidhche</w>
+oidhir
+oidhirp</w>
+oidhirpean</w>
+oidhne</w>
+oidhni
+oidhnichean</w>
 oif
+oifi
+oifigeil</w>
 oifis</w>
-oil</w>
-oilea
-oileanach</w>
+oil
+oilean
 oileanaich</w>
-oin
+oill
+oilthi
+oilthigh</w>
+oimh
+oimhe</w>
 oin</w>
-oinn
-oinn</w>
 oinne</w>
-oinneachadh</w>
-oinneamh</w>
-oinsias</w>
-ointe</w>
 oir
 oir</w>
+oirbh
 oirbh</w>
-oirbhse</w>
+oire</w>
+oirean
 oirnn</w>
 oirre</w>
-oirreanach</w>
-olc</w>
+oirt</w>
+ok</w>
+ol
+ola</w>
+oll
+om</w>
 on
 on</w>
-onadh</w>
-onair</w>
-ong</w>
-onn</w>
+op
 or
-oras</w>
-orcha</w>
-org</w>
+or</w>
+ore</w>
+org
+ori
 orm</w>
-ormsa</w>
 orra</w>
 ort</w>
-oròna</w>
-osaka</w>
-osda</w>
-osgail</w>
-ost</w>
-oston</w>
-otha</w>
-oto</w>
-pa
+os</w>
+oth
+ou
+p</w>
 pa</w>
+pac
+pacadh</w>
+pacaidh</w>
+pan
+pan</w>
 par
-partaidhean</w>
-path
-pathadh</w>
-paulo</w>
+pasg
+pasgan</w>
+pat
 pe
-peantadh</w>
-pedr
-pedro</w>
+pe</w>
+pean
+pean</w>
+peant</w>
+pears
+pearsanta</w>
+peata</w>
+pes</w>
 ph
-pha
-phar
-phartaidh</w>
-phasgan</w>
-pheantadh</w>
-phiu
-phiuthar</w>
-phost</w>
+phears
+pheata</w>
+phi
+phlan
+pho
+phoi
+phr
+phrì
+phrìomh</w>
 phrìs</w>
-phàipear</w>
-phàirc</w>
+phrògr
+phròis
+phròiseac
+phròiseact</w>
+phròiseas</w>
+phu
+phài
+phàigh
+phàigheadh</w>
+phàir
+phàirt</w>
+phàirtean</w>
+phàiste</w>
 phàrantan</w>
+phàrtaidh</w>
 phò
-phòs</w>
-phòsadh</w>
 pi
 pian</w>
-piu
-piutair</w>
-poilea
-poileas</w>
-post</w>
-preasant</w>
+pin
+pl
+pla
+plan
+plana</w>
+planaichean</w>
+plann
+plast
+plastaig</w>
+po
+poblach</w>
+poi
+poileas
+pol
+poly
+por
+porra</w>
+portag
+portagal</w>
+post-d</w>
+pp
+pr
+prac
+practaigeach</w>
+pri
+prionns
+prionnsap
+pro
+proif
+proifeasanta</w>
+proifei
+proth
+proto
+prototyp
+prì
+prìobh
+prìobhaideach</w>
+prìomh
+prìomh</w>
+prìs</w>
+prìsean</w>
+prògr
 prògram</w>
-pàrtaidh</w>
-pòg</w>
+pròis
+pròiseac
+pròiseact</w>
+pròiseactan</w>
+pròiseas</w>
+pròiseasan</w>
+ps</w>
+pu
+pui
+puingean</w>
+pv
+pvc</w>
+pà
+pài
+pàigh
+pàigheadh</w>
+pàighidh</w>
+pàip
+pàir
+pàirt</w>
+pàirtean</w>
+pàisde</w>
+pàiste</w>
+pàrantan</w>
+pàtr
+pìos</w>
+pìosan</w>
+pò
+pòsaidh</w>
+pòsta</w>
+pùdar</w>
+qu
+r-
 r</w>
+ra
 ra</w>
-rach</w>
+rabh
+rabhadh</w>
+rac
+raca</w>
+rachadh</w>
 rachd</w>
+rad
 radh</w>
-rai
+radi
 raich</w>
 raichean</w>
-raid</w>
 raidh</w>
-raing
-raingis</w>
+raidhean</w>
+ram
 ram</w>
-raoi
-raoir</w>
+ramadan</w>
+ran
+ran</w>
+rann
+ranns
+rannsachadh</w>
+rannsachaidh</w>
+raoin
+raointean</w>
+raon</w>
 ras</w>
 rath
 rathad</w>
-rd
-rdadh</w>
-rdean</w>
+rathaid</w>
+ray</w>
+re
 re</w>
 rea
 reach</w>
+reachd</w>
+readh
 readh</w>
 reag
-reagairt</w>
-reanach</w>
-reasant</w>
-reul</w>
+reagr
+reagras</w>
+reas</w>
+reasan</w>
+reath</w>
+rei
+reic</w>
+reoth
+reu
+reusanta</w>
 ri
 ri</w>
-riamh</w>
-rian</w>
-rianach</w>
+riagh
+riaghailtean</w>
+riaghal
+riaghaltas</w>
+riaghladh</w>
+riaghlaidh</w>
+rianachd</w>
+riar
+riat
+riatanach</w>
+riatanasan</w>
 ribh</w>
-ricar
-ricardo</w>
-ridh
+rich</w>
+rid</w>
 ridh</w>
-ridheil</w>
 righ</w>
+rim</w>
+rin</w>
 rinn</w>
+rio
+riochd
+riochdachadh</w>
+rionn
+rionnag</w>
 ris</w>
-riste</w>
-rithist</w>
 riu
-rium</w>
-riumsa</w>
 riut</w>
+riutha</w>
 rla</w>
 ro
+ro-
+ro-innl
+ro-innleachd</w>
+ro-innse</w>
 ro</w>
 robh</w>
-roch</w>
-rom</w>
-romh
-romhad</w>
-romhaibh</w>
-ron</w>
-rothair</w>
-rstag</w>
+rogh
+roghainn</w>
+roghainnean</w>
+roghn
+roi
+roimhe</w>
+roinn
+roinn</w>
+roinnean</w>
+rol
+roman
+romansach</w>
+rosn
+rosnachadh</w>
+roth
+rothaireachd</w>
+rs</w>
+rsa</w>
 rt</w>
 ru
+ruad
+ruadar</w>
 rud</w>
 rudan</w>
-rudei
-rudeigi
 rudeigin</w>
 rugadh</w>
 rui
-ruig</w>
-ruigidh</w>
-ruit</w>
+ruig
+ruighinn</w>
+ruigsinneach</w>
+ruigsinneachd</w>
 ruith</w>
-run</w>
-ruthaich</w>
-rà
+rus</w>
+ruth</w>
 ràdh</w>
 rài
-ràili
-ràilia</w>
-ràine</w>
-ràini
-ràinig</w>
-ràthair</w>
-ràthar</w>
-rèin</w>
+rè</w>
+rèi
+rèidh</w>
 rèir</w>
+rèiteachadh</w>
 rì
-rìo
 rìogh
-rìoghachd</w>
-rìosd</w>
 rìribh</w>
-rìs</w>
-rògram</w>
-ròn</w>
+rò
+ròin</w>
+rù
+s-
 s</w>
 sa
 sa</w>
+saa</w>
+sab
+sabaid</w>
+sach</w>
+sachadh</w>
+sachd</w>
 sadh</w>
-sai
-saibh</w>
-saibhi
-saibhir</w>
+sag
 saich</w>
-sak
-saka</w>
+saichean</w>
+saidh
+saidh</w>
+saidhean
+saidheans</w>
+sail</w>
+sal
+sam
 sam</w>
 samh
-samhradh</w>
-samhraidh</w>
+samhail</w>
+samhlachadh</w>
 san
 san</w>
-sant</w>
+sanasachd</w>
+santa</w>
 sao
 saogh
 saoghal</w>
-saoi
-saoigh</w>
-saoil
-saoil</w>
-saoilidh</w>
-saoilsinn</w>
+saor-
+saor-làithean</w>
 saor</w>
-sas
-sas</w>
-sasainn</w>
-sasha</w>
-sathairne</w>
-sc
-sceul</w>
-sch
-schu</w>
-sd</w>
-sda</w>
+saorsa</w>
+saothr
+saothrachadh</w>
+saothrachaidh</w>
+sb
+sbaint</w>
+sbean
+scor
+scorpi
+scorpio</w>
+sde</w>
 se
 se</w>
 sea
 seach
-seachad
-seachadan</w>
+seach</w>
+seachad</w>
+seachadh</w>
+seachaidh</w>
 seachd
 seachd</w>
-seachdain</w>
-seag</w>
-sealbh</w>
-seall</w>
+seadh</w>
+seal
+sealbh
+sealladh</w>
+seallaidh</w>
+seallaidhean</w>
+sealltainn</w>
+sean
 sean</w>
+seanan</w>
+seann</w>
+seanta</w>
+seantaich</w>
+sear
 sear</w>
-seasa
-seasam
-seasamaid</w>
+searan</w>
+searbh
+seas
 seasamh</w>
+seasmhach</w>
+seasmhachd</w>
+seata</w>
 sei
+seil
 seil</w>
-sein</w>
-seinn</w>
+seilbh</w>
+seirbhei
+seirbheis</w>
+seirbheisean</w>
 seo</w>
+ser</w>
+setin</w>
 seu
-seumas</w>
+seudaireachd</w>
 seò
-seòl</w>
 seòm
-seòmair</w>
+seòmar-
 seòmar</w>
+seòmraichean</w>
+seòr
 seòrsa</w>
+seòrsaichean</w>
 sg
 sg</w>
+sgachadh</w>
 sgadh</w>
-sgail</w>
-sgan</w>
-sgar</w>
+sgaoi
+sgaoil</w>
+sgaoileadh</w>
+sgaoilidh</w>
+sgaoilte</w>
+sgar
+sgaradh</w>
+sge</w>
+sgead
+sgeadachadh</w>
+sgeadachaidh</w>
 sgeu
+sgeul
 sgeul</w>
 sgeulachd</w>
-sgia
-sgiathanach</w>
+sgeulachdan</w>
+sgi
+sgilean</w>
+sgiob
+sgioba</w>
+sgiobalta</w>
+sgo
+sgoi
 sgoil</w>
-sgoin
-sgoinei
-sgoineill</w>
-sgoinn
+sgoile</w>
+sgoiltean</w>
 sgoinneil</w>
+sgr
+sgri
+sgrio
+sgrion</w>
+sgrios</w>
+sgriu
+sgriubha</w>
 sgrìo
 sgrìobh
-sgrìobh</w>
 sgrìobhadh</w>
 sgrìobhaidh</w>
+sgrìobhainnean</w>
+sgrùd
+sgrùdadh</w>
+sgrùdaidh</w>
+sgrùdaidhean</w>
+sgte</w>
+sgu
+sgud
 sgudail</w>
-sguir</w>
-sgur</w>
+sgudal</w>
 sgàth</w>
+sgì
+sgìre</w>
+sgìrean</w>
 sgìth</w>
-sgòthach</w>
+sgò
+sgòthan</w>
 sh
-sha</w>
-shaoi
-shaoil</w>
-shaoileadh</w>
-shaor</w>
-shas
-shasainn</w>
-sheachd
-sheachdain</w>
-shean
-sheanmhair</w>
-shei
-sheid
-sheideadh</w>
-sheòl
-sheòl</w>
-sheòladh</w>
-shiu
-shiubhail</w>
-shnog</w>
-sho
-shoirbh</w>
-shounan</w>
-shuidh</w>
-shìde</w>
-shùil</w>
-shùilean</w>
+sh</w>
+shamh
+shao
+sheach
+sheachnadh</w>
+sheal
+shealladh</w>
+sheas
+sheirbhei
+sheirbheisean</w>
+sheòr
+sheòrsa</w>
+sheòrsaichean</w>
+shi
+shlighe</w>
+shlà
+shlàinte</w>
+shoil
+shol
+sholar
+shon</w>
+shu
+shuidh
+shuidheachadh</w>
+shuidheachaidhean</w>
+shàbh
+shàbhaladh</w>
+shì
+shìo
+shò
+shònraichte</w>
 si
-sia
 sia</w>
-siak
-siako
-siakok
-siakoku</w>
-sias</w>
+siab
+siabann</w>
 sibh</w>
-sibhse</w>
 sich</w>
 sidh</w>
-sim
-simeilea
-simeileachd</w>
+sil
+sili
+silico
+silicone</w>
+sin
 sin</w>
-sineach</w>
+sinc</w>
+sine</w>
+singilte</w>
+sinn
 sinn</w>
-sinne</w>
-sir</w>
+sinneach</w>
+sinneachd</w>
+siost
+siostam</w>
+siostaman</w>
+sis</w>
+siubh
+siubhail</w>
 siubhal</w>
-siuthad</w>
+siù
+siùcair</w>
 siùcar</w>
-sla
-slat</w>
+sk
+skype</w>
+sl
+slabh
+slabhraidh</w>
+slach</w>
+slain
+slaodach</w>
+sleamhn
+sleamhnagan</w>
 sli
 slighe</w>
-slài
+slighean</w>
+slio
+sliotan</w>
+slo
+slà
 slàin
 slàinte</w>
 sm
-sma
+sm</w>
+smachd</w>
 smaoin
 smaoineachadh</w>
-smaointinn</w>
-smòcadh</w>
-smùid</w>
+smaoineachaidh</w>
+smaoinich</w>
+smu
+smuaintean</w>
 sn
+sna</w>
+snadh</w>
+sneachail</w>
 sneachd</w>
 snog</w>
-snàmh</w>
 so
-sogh
-soghail</w>
-soirbh</w>
+so-
+socair</w>
+soi
+soil
+soilleir
+soilleir</w>
+soirbh
+soirbheachadh</w>
+soirbheachail</w>
+soirbheachas</w>
+soithichean</w>
 sol
+solais</w>
+solar
+solar</w>
+solaraiche</w>
+solaraichean</w>
 solas</w>
 son</w>
-sona</w>
 sp
-spànntis</w>
+spior
+spiorad</w>
+spioradail</w>
+spo
+spr
+spra
+spà
+spèis</w>
+spòr
 spòrs</w>
+spòrsail</w>
 sr
-srachadh</w>
+srea
+sreath</w>
 sru
 sruth</w>
-srà
-sràd
-sràdag</w>
-srài
-sràid</w>
+sruthadh</w>
+ss</w>
 st
+st-d</w>
 st</w>
-sta
 sta</w>
 stad</w>
-stag</w>
-staidh
-staidhre</w>
-staigh</w>
+staid</w>
+stains</w>
 stam
-stamp
-stampa</w>
-stampai
-stampaichean</w>
+staoin</w>
+starra</w>
+ste
 ste</w>
-steach</w>
-steachd</w>
-steal</w>
+stealladh</w>
+stean
+stean</w>
 sti
-stiùirche</w>
+stin
+stiùi
+stiùireadh</w>
+stiùiri
 stiùiriche</w>
-stoir
-stoirmeil</w>
-ston</w>
-stèisean</w>
-stòiridh</w>
+stiùiridh</w>
+sto
+stoc</w>
+stoidh
+stoidhle</w>
+str
+stru
+struc
+structar</w>
+structaran</w>
+strì</w>
+stu
+stuth</w>
+stuthan</w>
+stà
+stài
+stàilinn</w>
+stàit</w>
+stàite</w>
+stàitean</w>
+stàladh</w>
+stèi
+stèidh
+stèidheachadh</w>
+stèidhi
+stèidhichte</w>
+stòr
 stòr</w>
+stòradh</w>
+stòraidh</w>
+stòran</w>
 su
-suain</w>
+suaichean
+suaicheantas</w>
 suas</w>
-suidh</w>
+suathadh</w>
+sui
+suidh
+suidhe</w>
 suidheachadh</w>
-sunn
-sunndach</w>
-sàbaid</w>
+suidheachaidhean</w>
+suidhichte</w>
+sun
+sup
+susbaint</w>
+sw
+sy
+syn
+synthe
+sà
+sàbh
 sàbhailte</w>
-são</w>
-sèithear</w>
-sìde</w>
-sìneadh</w>
-sìod</w>
+sàbhailteachd</w>
+sàr
+sàr-
+sàr-mhath</w>
+sàs</w>
+sèid</w>
+sì
+sìmp
+sìmplidh</w>
+sìo
+sìol</w>
+sìona</w>
 sìos</w>
-sìth</w>
+sò
+sòisealta</w>
+sònr
+sònraichte</w>
+sù
+sùb
+sùbailte</w>
+sùbailteachd</w>
+sùgh</w>
+sùil</w>
 sùilean</w>
+t-
+t-aislingeach</w>
+t-s
+t-samh
+t-saogh
+t-saoghail</w>
+t-saoghal</w>
+t-seann</w>
+t-seirbheis</w>
+t-seòmar</w>
+t-seòrsa</w>
+t-siostam</w>
+t-slighe</w>
+t-suidh
+t-suidheachadh</w>
+t-àite</w>
+t-àm</w>
 t</w>
 ta
 ta</w>
-tabh
-tabhair</w>
-tac
+tab
+tabhann</w>
+taca</w>
 tach
+tach</w>
+tachadh</w>
 tachairt</w>
-tachraidh</w>
-tacs
-tacsaidh</w>
-tacsi</w>
+tachar
+tachartas</w>
+tachartasan</w>
+tachd</w>
 tadh
 tadh</w>
+tadhail</w>
 tadhal</w>
-taich
-taichen</w>
-taidh
-taidh</w>
-taidhean</w>
-taigh
+tag
+tagan</w>
+tagh</w>
+taghadh</w>
+tagradh</w>
+tagraidh</w>
+tagraidhean</w>
+tai
+taibh
+taibhse</w>
+taic</w>
+taich</w>
+taiche</w>
+taichean</w>
+taigeach</w>
+taigh-
+taigh-tasgaidh</w>
 taigh</w>
-taighean</w>
+taighe</w>
+taighean-
+tail</w>
+tailt</w>
 tain
+tain</w>
 taing</w>
-tair
+tainn</w>
 tair</w>
-tairb
-tairbei
-tairbeirt</w>
+tairean</w>
+tairg
+tairgse</w>
+tais</w>
+taisbean
+taisbeanadh</w>
+taisbeanaidh</w>
+taisbeanaidhean</w>
+taiseachd</w>
 tal
+tal</w>
 talamh</w>
+talmhainn</w>
+tam
+tamain</w>
+tan
+tan</w>
+tana</w>
 tanach</w>
 taobh</w>
 tap
-tapadh</w>
 tar
-tarbh</w>
-taro</w>
-tasg
+tar-
+tar</w>
+taraidh</w>
+taran</w>
+tarr
+tarrain
+tarraing</w>
+tarraingeach</w>
+tars
+tarsainn</w>
+tas</w>
+tasan</w>
+tasgadh</w>
 tasgaidh</w>
-tatoeba</w>
+tat
+tbh</w>
+tcheann</w>
 te
+te-
 te</w>
 tea
+teac
+teach
 teach</w>
+teachadh</w>
+teachas</w>
+teachd
+teachd</w>
+teachdaiche</w>
+teachdaichean</w>
+teachdaireachd</w>
+teachdaireachdan</w>
+teacsa</w>
 teag
 teagaisg</w>
+teagamh</w>
+teagasg</w>
+teaghl
 teaghlach</w>
+teaghlaich</w>
+teaghlaichean</w>
+tean
 tean</w>
-teanach</w>
+teann</w>
+teannachadh</w>
+teas</w>
 tei
+teicn
+teicneòlas</w>
+teil</w>
 teine</w>
+teir
+teistean
+teisteanas</w>
+teisteanasan</w>
 tele
-telebh
-telebhi
-telebhis
-telebhisean</w>
-telebhisei
-telebhisein</w>
+ten
+ten</w>
+ter
+ter</w>
+teri
 teth</w>
+teòth
+teòthachd</w>
 th
+th-
 th</w>
 tha</w>
+thabhann</w>
 thach
 thach</w>
+thachadh</w>
+thachaidh</w>
+thachail</w>
 thachair</w>
+thachras</w>
+thadh</w>
+thag
+thagh
+thaghadh</w>
+thaghas</w>
+thagraidhean</w>
 thai
 thaich</w>
-thaigh</w>
+thaichean</w>
 thair
-thair</w>
 thairis</w>
-thairne</w>
-thaist</w>
-thal
+thaisbean
+thaisbeanadh</w>
 thall</w>
-thalla</w>
-thanach</w>
-thann
-thannachd</w>
+than</w>
 thaobh</w>
-thar
 thar</w>
-tharo</w>
+tharr
+tharraing</w>
+thath
+thathar</w>
+thathas</w>
 the
 the</w>
+thea
+theach</w>
+theag
+theagasg</w>
+theaghl
 theaghlach</w>
+theal
 theamh</w>
+thean</w>
 thear</w>
-ther</w>
-theth</w>
+thei
+theidean</w>
+theil</w>
+ther
 thi
-thidh</w>
+thichean</w>
 thig</w>
-thigeadh</w>
 thighinn</w>
-thinn</w>
+thil
+thilgeil</w>
 thio
-thioram</w>
-thir</w>
+thionndadh</w>
 this</w>
 thist</w>
-thiugh</w>
 tho
-thogadh</w>
+thog
+thogail</w>
 thoi
-thoil</w>
-thoilichte</w>
 thoir</w>
+thoirt</w>
+thoiseach</w>
+thomh
+thomhas</w>
+thor
+thoradh</w>
+thoraidhean</w>
 thr
-thrang</w>
+thro
+thràth</w>
 thu
 thu</w>
-thuca</w>
+thug
 thug</w>
+thugad</w>
+thugainn</w>
 thui
-thuic
-thuice</w>
-thuig</w>
+thuig
 thuigsinn</w>
 thuirt</w>
-thuit</w>
-thusa</w>
+thur
+thuras</w>
 thà</w>
-thàini
 thàinig</w>
-thàining</w>
-thàmais</w>
 thèid</w>
 thìde</w>
-thò
+thòis
+thòiseachadh</w>
+thòisi
 thòisich</w>
-thòmais</w>
-thòmas</w>
 ti
-ticea
-ticeadan</w>
-tidsear</w>
-tig
-tigeadh</w>
+tic</w>
+tich</w>
+tid
+tig</w>
+tigeach</w>
 tighinn</w>
-tiginn</w>
 til
+tilgeadh</w>
 tilleadh</w>
-tilli
-tillidh</w>
-tillinn</w>
+tim
+timcheall</w>
+tin</w>
 tinn</w>
+tinneas</w>
 tio
+tiodhlac
 tion
-tionai
-tionailidh</w>
+tion</w>
+tionndadh</w>
+tionndaidh</w>
+tionnsg
+tionnsgain</w>
+tior
 tioram</w>
-tir</w>
+tiorm
 tis</w>
-tiugainn</w>
+tiugh</w>
+tive</w>
+tlachd</w>
 to
 to</w>
-toe
-toeba</w>
 tog
+togail</w>
 togalach</w>
+togalaichean</w>
 toi
-toigh</w>
-toighe</w>
+toil
 toil</w>
+toileachas</w>
 toilichte</w>
-toir
+toinnte</w>
 toir</w>
-toirmi
-toirmisg
-toirmisgte</w>
-toky
-tokyo</w>
-tom</w>
+toirt</w>
+toiseach</w>
+tomh
+tomhais</w>
+tomhas</w>
+ton
 tor
 toradh</w>
+toraidh</w>
+toraidhean</w>
+tour</w>
 tr
+tra
+trafaic</w>
+traidi
+traidiseanta</w>
 trang</w>
+trea
+treas</w>
 tri
-tri</w>
 tric</w>
-triu
-triubh
-triubhas</w>
-triùir</w>
+trice</w>
+trifu
+triob
 tro
 tro</w>
-trobh
-trobhad</w>
+troi
+troimh
+troimhe</w>
 trom</w>
 tron</w>
-truinnseir</w>
+tru
+truail
+truinn
+trài
 tràigh</w>
 tràth</w>
-trèan</w>
+trèan
+trèanadh</w>
+trèanaidh</w>
 trì</w>
-tsa</w>
-tty</w>
+ts</w>
 tu
 tu</w>
-tubai
+tuair
+tuath
+tuath</w>
+tub
 tubaist</w>
-tug</w>
 tui
-tuigidh</w>
+tuig
+tuigse</w>
 tuigsinn</w>
 tuil
 tuilleadh</w>
-tuirea
-tuiream</w>
+tuitea
+tuiteam</w>
 tur
 tur</w>
-turadh</w>
+turais</w>
 turas</w>
-tusa</w>
+turasachd</w>
+ty
 ty</w>
-tàmas</w>
+typ
+tà
+tàth
+tè</w>
+tèarain
+tèarainte</w>
+tèarainteachd</w>
 tèid</w>
+tì
 tì</w>
-tìorraidh</w>
 tò
-tòi
-tòiridh</w>
+tòcail</w>
+tòis
+tòiseachadh</w>
+tòiseachaidh</w>
 tòisich</w>
+tòisichidh</w>
 tòmas</w>
-tòr
-tòr</w>
 tòrr</w>
+tù
 tùr</w>
-tùras</w>
+tùsail</w>
 u</w>
-ua
 uabh
-uabhas
-uabhas</w>
-uabhasach</w>
-uai
-uaim</w>
+uachd
+uachdar</w>
+uaine</w>
 uair
 uair</w>
+uaireadair</w>
 uairean</w>
-ual</w>
-uar</w>
-uas
-uasa
-uasad</w>
-uasal</w>
+uaireannan</w>
+uairsin</w>
+uallach</w>
+uamh
+uamhasach</w>
 ubh
-ubhal</w>
-uch</w>
-ud
 ud</w>
-udail</w>
-udi</w>
-udro
-udromach</w>
-ug
-ugainn</w>
 ugh</w>
 ui
-uibh
-uibhist</w>
-uic</w>
-uich</w>
 uidh
-uidh</w>
-uidheachadh</w>
-uidheann</w>
-uidhinn
+uidheam
+uidheamachd</w>
 uidhinn</w>
-uidhinnear</w>
-uigh
-uighean</w>
-uilc</w>
+uig
+uil
+uile
 uile</w>
-uili
-uiling</w>
 uill</w>
-uin
-uineas</w>
+uimhi
+uimhir</w>
 uinn
-uinnei
-uinneig</w>
-uinnsei
-uinnseir</w>
-uinntinn</w>
-uir</w>
-uire</w>
-uiridh</w>
+uinnea
+uinneagan</w>
+uirea
+uiread</w>
 uisg
 uisge</w>
 ul
-uli
-ulia
-uliana</w>
-ulo</w>
+ull
+ullachadh</w>
 um</w>
-un</w>
-unan</w>
-up
-upannan</w>
+umha</w>
+un
 ur
 ur</w>
-urasta</w>
-urj
-urj</w>
-urrai
-urrain</w>
+ura</w>
+urr
+urra</w>
+urrach</w>
+urrainn
 urrainn</w>
-urt</w>
+urrainnear</w>
+urram</w>
 us</w>
-ut</w>
-uth
-uthad</w>
-utsa</w>
-vd</w>
+uèi
+v</w>
+van
+ve
+ve</w>
+ven
+ver
+ver</w>
+vi
+vir
+w</w>
+wat
+wh
+wi
+win
+windo
+windows</w>
+wn</w>
+wo
+woo
+wor
+ws</w>
+x</w>
+xi
 y</w>
+you
+youtub
+youtube</w>
+yp
+ype</w>
+z</w>
+zo
 à</w>
-àbaid</w>
-àbhai
-àbhailte</w>
+àbh
+àbhaist
 àbhaist</w>
-àg
-àg</w>
-àgail</w>
+àbhaisteach</w>
+àdh</w>
 ài
+àich
+àicheil</w>
 àidh
-àidheal</w>
-àidhli
+àidheal
+àidhealtachd</w>
 àidhlig</w>
-àigh</w>
-àilte</w>
+àil
+àil</w>
+àileachd</w>
+àilinn</w>
+àin
+àin</w>
 àini
-àip
-àipear</w>
+àinig</w>
 àir
-àirc</w>
 àirde</w>
+àirdean</w>
 àire</w>
+àirea
+àireamh</w>
+àireamhan</w>
+àirn
+àirneis</w>
+àite-
 àite</w>
-àithair</w>
-àl
-àlainn</w>
+àiteach
+àiteachan</w>
+àith
+àladh</w>
 àm</w>
-àmais</w>
-àmas</w>
-àmh</w>
-àmhair</w>
 àn
-àn</w>
-ànamh</w>
-ànn
-ànntis</w>
+ànain</w>
 àr
-àraidh</w>
+àr</w>
+àrainn
+àrainneachd</w>
 àran
-àrant
+àrant</w>
 àrantan</w>
+àrd
+àrd-
+àrd-inbhe</w>
+àrd-ùrl
+àrd-ùrlar</w>
 àrd</w>
-àrr</w>
-àrradh</w>
+àrda</w>
+àrdachadh</w>
+àrna</w>
+àrt
 àrtaidh</w>
 às</w>
-àta</w>
+àth
 àth</w>
+àthachadh</w>
 àthair</w>
-ão</w>
 è</w>
-èagh
+èadhair</w>
+èadhar</w>
 èagha</w>
-èamh</w>
+èam</w>
 èan
 èan</w>
-èanaich</w>
 èanamh</w>
-èanar</w>
+èar
+èarain
 èi
-èibh
-èibhinn</w>
+èid
 èid</w>
-èidhinn</w>
-èilidh</w>
+èideadh</w>
+èifeachd
+èifeachdach</w>
+èifeachdaiche</w>
+èifeachdas</w>
+èig
+èiginn</w>
+èiginneach</w>
+èile</w>
 èin</w>
+èine</w>
 èir
-èir</w>
-èireann</w>
-èiri
-èiridh</w>
-èirisg
-èirisgeach</w>
-èirle</w>
-èisd</w>
-èisean</w>
+èirigh</w>
+èis</w>
 èisg</w>
-èist</w>
+èist
 èisteachd</w>
-èithear</w>
-èud</w>
-éi
-éigh</w>
-éisteachd</w>
+èith
 ì</w>
 ìde</w>
-ìdh
-ìdh</w>
-ìdhe</w>
-ìm</w>
-ìn
-ìneachadh</w>
-ìneadh</w>
+ìgh</w>
+ìn</w>
+ìnean</w>
 ìo
-ìochui
-ìochuimh
-ìochuimhn
-ìochuimhneachadh</w>
-ìod</w>
-ìon</w>
-ìor
-ìorraidh</w>
+ìobh
+ìogh
+ìomh
+ìomh</w>
+ìomhaigh</w>
+ìomhaighean</w>
+ìos
 ìos</w>
+ìosa</w>
+ìosal</w>
+ìosan</w>
+ìr
+ìre</w>
+ìreach</w>
+ìrean</w>
 ìrinn</w>
-ìth</w>
-ìthear</w>
+ìs
+ìsle</w>
 ò</w>
 òc
-òcadh</w>
-òcair
-òcaire</w>
-òg
+òcail</w>
+òcas</w>
 òg</w>
-ògan</w>
-ògram</w>
+òga</w>
+ògr
 òi
-òidheach</w>
-òigh
+òidh
+òidhchead</w>
+òifil</w>
+òige</w>
+òil</w>
 òin</w>
+òir
 òir</w>
+òirneart</w>
+òis
+òisealta</w>
+òisi
 òisich</w>
-òl
+òisichidh</w>
 òl</w>
-òlach</w>
-òlaidh</w>
-òmh
-òmhainn</w>
-òn
 òn</w>
-òna</w>
-ònach</w>
-ònaidh</w>
 òr
 òr</w>
-òra</w>
-òran</w>
-òras</w>
+òraichean</w>
+òrd
 òrd</w>
-òrn</w>
-òrs</w>
-òrsa</w>
+òrdachadh</w>
+òrdte</w>
+òrdu
+òrdugh</w>
+òrdughan</w>
+òrr</w>
 òsta</w>
-òthach</w>
-ón</w>
 ù</w>
-ùbh
-ùbhl
-ùbhlan</w>
-ùcar</w>
-ùd</w>
-ùdas</w>
+ùd
+ùdar</w>
+ùghd
+ùghdarr
+ùghdarras</w>
+ùghdarrasan</w>
 ùi
-ùib</w>
 ùid</w>
+ùidh</w>
 ùil</w>
 ùilean</w>
 ùin</w>
 ùine</w>
 ùir
 ùir</w>
-ùirche</w>
 ùird</w>
-ùiri
-ùiriche</w>
+ùire</w>
 ùisean</w>
-ùn
-ùnadh</w>
-ùnan</w>
-ùnast
-ùnastal</w>
+ùisg</w>
+ùiteach</w>
+ùlain</w>
+ùlan</w>
+ùlt
 ùr
+ùr-
+ùr-ghn
+ùr-ghnàth
+ùr-ghnàthach</w>
+ùr-no
+ùr-nodha</w>
 ùr</w>
-ùras</w>
-ùrn</w>
-ùrsa</w>
+ùra</w>
+ùrachadh</w>
+ùraichean</w>
+ùrl
+ùrn
+ùrnaigh</w>
 ùth</w>
+ùthan</w>
 <unk>
 <bos>
 <eos>
-2290
-a </w>
+4000
 n </w>
 h </w>
 a i
-t h
-a n</w>
-s </w>
-c h
-r </w>
+a </w>
 e a
-e </w>
-th a</w>
-l </w>
-b h
-n n</w>
-i </w>
-m </w>
-c h</w>
+c h
+s </w>
+r </w>
 d h</w>
-g </w>
-e i
-d h
-d </w>
-u </w>
-u i
-o </w>
-ai r</w>
-m a
-t </w>
-m i</w>
-o i
-n n
-ei l</w>
-b h</w>
-a m</w>
-à i
-s i
-a nn</w>
-a g
-t h</w>
-l ea
-a ch</w>
-ma s</w>
-a dh</w>
-è </w>
-i s</w>
-g h
-t ò
-tò mas</w>
-bh eil</w>
-th u</w>
-m h
-g h</w>
-ai dh</w>
-l i
-f h
-ch an</w>
-e u
-r i
-n a</w>
-d è</w>
-s g
-i o
-g u</w>
-m h</w>
-bh a</w>
-ch a</w>
-s e
-a r
-a g</w>
-a d</w>
-o n</w>
-a l
-è i
-ea ch</w>
-a s</w>
-a nn
-a n
-s t
-se o</w>
-r i</w>
-r o
-i nn</w>
+a n</w>
+e </w>
+t h
 g u
-d o</w>
-ch d</w>
-a o
-a r</w>
-si n</w>
-n ach</w>
-d i
-ai g</w>
-l e</w>
-ann s</w>
-r ai
-o r
-m ài
-t e</w>
-n e</w>
-c ò
-t oi
-ro bh</w>
-à </w>
-ai gh</w>
-ch adh</w>
-ag am</w>
-t r
-o b
-l a
-ai ch</w>
-s a
-lea m</w>
-e an</w>
-ai r
-ò i
-s a</w>
-ma th</w>
-i s
-dh o
-si bh</w>
-ob air</w>
-g l
-u s</w>
-n g
-a c
-t i
-f eu
-ù i
-ò l</w>
-t aigh</w>
-d o
-ag us</w>
-l ei
-cò </w>
-r à
-oi r
-i nn
-ea r
-ai c
-ag ad</w>
-ò r
-mài ri</w>
-a mh</w>
-r each</w>
-m o</w>
-gu n</w>
-gl è</w>
-ea chd</w>
-dho mh</w>
-s h
-io s</w>
-do l</w>
-b r
-ì </w>
-à r
-u gh</w>
-si nn</w>
-rai ng
-raing is</w>
-n i
-la tha</w>
-d a</w>
-b i
-b </w>
-ò r</w>
-ì o
-s on</w>
-is e</w>
-ea r</w>
-di ugh</w>
-c ài
-u r</w>
-r aidh</w>
-p h
-ai nn</w>
-a s
-dh '
-d ui
-b u</w>
-ui sg
-uisg e</w>
-th air</w>
-r u
-lea bh
-i ad</w>
-dh an</w>
-c ui
-a oi
-a l</w>
-a dh
-èi d</w>
-ui dh
-u r
-l e
-d ò
-bh ai
-b ea
-è an
-ài dh
-s t</w>
-f raingis</w>
-ch ui
-c o
-an g</w>
-ai s</w>
-ac a</w>
-àidh li
-àidhli g</w>
-tr ang</w>
-r e</w>
-oi lea
-m ise</w>
-i ar
-dh ui
-d à</w>
-d rà
-c ar
-ai n
-a th</w>
-ù </w>
-ì th</w>
-èan amh</w>
-toi l</w>
-ri nn</w>
-n o
-li adh
-l a</w>
-io nn
-iar raidh</w>
-g àidhlig</w>
-f ui
-f al
-ea chadh</w>
-ch ea
-ai bh</w>
-òr an</w>
-à mas</w>
-uidh inn</w>
-u t</w>
-th i
-t àmas</w>
-mài reach</w>
-ma r</w>
-liadh na</w>
-lei s</w>
-leabh ar</w>
-ionn sa
-ch o</w>
-ch aidh</w>
-bi dh</w>
-bh i
-ai l
-a bh
-th ui
-s da</w>
-or t</w>
-or m</w>
-ionnsa chadh</w>
-gu m</w>
-gh inn</w>
-f ear</w>
-dui ne</w>
-d e</w>
-cài te</w>
-ch u
-c </w>
-a ch
-àr r</w>
-ur rai
-sg ìth</w>
-ni gh
-m aidh</w>
-li ch
-lich te</w>
-l u
-i a
-feu maidh</w>
-dhui nn</w>
-bh òi
-b i</w>
-ain m</w>
-urrai nn</w>
-toi lichte</w>
-t u</w>
-st a</w>
-s g</w>
-r ài
-n an</w>
-n aich</w>
-ear g</w>
-e àrr</w>
-drà sda</w>
-c l
-al ach</w>
-air son</w>
-ai dh
-ag h
-a on</w>
-a d
-ìo s</w>
-à s</w>
-tr ì</w>
-ti ghinn</w>
-th u
-th aich</w>
-t a
-s an</w>
-ri u
-r t</w>
-oilea naich</w>
-oi nn
-oi l</w>
-n as</w>
-n adh</w>
-m sa</w>
-m ais</w>
-m a</w>
-lea t</w>
-le òr</w>
-l eu
-g e</w>
-g a
-feu m</w>
-f ao
-ea dh</w>
-dh ut</w>
-d ùi
-chea nn
-car son</w>
-ar an</w>
-aic </w>
-ai n</w>
-ai ge</w>
-ai d</w>
-ag aibh</w>
-toi gh</w>
-t èid</w>
-t each</w>
-s ea
-oir re</w>
-l à
-is t</w>
-g ao
-fh eàrr</w>
-f ios</w>
-f i
-ea gh
-dh èanamh</w>
-d ea
-chui r</w>
-br uidhinn</w>
-bea g</w>
-b liadhna</w>
-aic inn</w>
-ai l</w>
-a thair</w>
-a st
-a da</w>
-ui le</w>
-u air</w>
-u abh
-thu g</w>
-th ò
-th èid</w>
-si ch</w>
-s n
-riu m</w>
-nn e</w>
-nigh ean</w>
-m òran</w>
-leu gh
-leugh adh</w>
-l l</w>
-l ach</w>
-inn teach</w>
-gao l</w>
-fui reach</w>
-fh ios</w>
-fal bh</w>
-f earg</w>
-eu l</w>
-ea nn</w>
-ea l</w>
-dò cha</w>
-dò ch
-dòch as</w>
-dh a</w>
-d ei
-chu nn
-c ù</w>
-c à
-c innteach</w>
-ao r</w>
-ai th
-ai sg</w>
-a chd</w>
-ù r</w>
-òi sich</w>
-òi r</w>
-ò </w>
-èi n</w>
-ài ni
-uabh as
-uabhas ach</w>
-thò mais</w>
-thi g</w>
-th òisich</w>
-th àini
-th e</w>
-t o
-rà dh</w>
-ri dh</w>
-r la</w>
-r is</w>
-ph ò
-oi n
-ng nadh</w>
-n am</w>
-mh ath</w>
-io ngnadh</w>
-i the</w>
-gu r</w>
-ga bh</w>
-fh aicinn</w>
-eu rla</w>
-ear t</w>
-ea g
-e òl</w>
-chunn aic</w>
-cheann aich</w>
-ch o
-ch d
-c eart</w>
-b eurla</w>
-al l</w>
-òr d</w>
-è an</w>
-à bhai
-u d</w>
-u ar</w>
-thui rt</w>
-th ist</w>
-t ri
-t e
-se an</w>
-rài li
-ràili a</w>
-ri thist</w>
-r ìo
-r as</w>
-oi r</w>
-mh ne</w>
-ma ch</w>
-li dh</w>
-li ch</w>
-lea msa</w>
-l ean</w>
-io nn</w>
-ia mar</w>
-i u
-i di
-idi r</w>
-g i
-g an</w>
-g adh</w>
-fh eu
-f ì
-f on</w>
-f aca</w>
-dho l</w>
-dh each</w>
-d é
-co ma</w>
-ch òir</w>
-ch r
-ch ionn</w>
-c iamar</w>
-c eòl</w>
-bhòi n</w>
-bh r
-bh i</w>
-ast ràilia</w>
-ail is</w>
-aic e</w>
-a th
-a chadh</w>
-ùi r</w>
-ì de</w>
-àbhai st</w>
-à thair</w>
-ui nn
-ti r</w>
-thàini g</w>
-th air
-th ach
-thach air</w>
-ta p
-tap adh</w>
-t u
-t inn</w>
-st eachd</w>
-s ei
-s adh</w>
-phò sadh</w>
-oir bh</w>
-o chd</w>
-n o</w>
-n e
-mh òr</w>
-mh àthair</w>
-mh ài
-mh ea
-m òr</w>
-li tir</w>
-lei bh</w>
-lea nn</w>
-l à</w>
-l te</w>
-g a</w>
-fui ri
-fh èin</w>
-fh raingis</w>
-fao d</w>
-fal t</w>
-f aidh</w>
-f ada</w>
-ei d</w>
-eagh lach</w>
-ea mh</w>
-dùi l</w>
-d ù
-d èanamh</w>
-d u
-d r
-d e
-co faidh</w>
-chr eid</w>
-ch ì</w>
-ch à
-ch l
-ch ean</w>
-ch e</w>
-c ur</w>
-c ei
-bhòi dheach</w>
-bhai le</w>
-bh ios</w>
-b ai
-b a</w>
-agh aidh</w>
-ach aigh</w>
-èi steachd</w>
-è agh
-èagh a</w>
-ài lte</w>
-à th</w>
-à mh</w>
-u d
-tri ùir</w>
-th is</w>
-th inn</w>
-t ui
-t a</w>
-st e</w>
-sn àmh</w>
-sg rìo
-sg eul</w>
-s ma
-sma oin
-rai chean</w>
-r adh</w>
-r a</w>
-or as</w>
-oilea nach</w>
-no chd</w>
-n g</w>
-n each</w>
-n aidh
-mh la</w>
-lu ath</w>
-leabh raichean</w>
-io dh</w>
-h al
-hal ò</w>
-gh ea
-g sinn</w>
-g ràdh</w>
-g eadh</w>
-fì on</w>
-fuiri ch</w>
-fao d
-faod aidh</w>
-f àilte</w>
-ea chd
-dùi n</w>
-dù thaich</w>
-dé </w>
-dui lich</w>
-drà sta</w>
-di this</w>
-dh' fh
-dea gh</w>
-d èan</w>
-d eu
-d eachadh</w>
-cò mhla</w>
-cho r</w>
-ch èi
-ch ar
-char aid</w>
-cei st</w>
-c oi
-c ea
-c an
-c a
-bhr uidhinn</w>
-bhi thinn</w>
-bhi th</w>
-bh òrd</w>
-bh o</w>
-bh liadhna</w>
-bea gan</w>
-bai nne</w>
-b alach</w>
-aoi s</w>
-aoi ne</w>
-an ach</w>
-aith ne</w>
-ac ras</w>
-ù r
-òi gh
-ò nach</w>
-ò l
-èi r
-ài te</w>
-ài r
-uinn tinn</w>
-ui ridh</w>
-tu sa</w>
-to m</w>
-thair is</w>
-th oil</w>
-te th</w>
-t io
-st aidh
-staidh re</w>
-sn eachd</w>
-smaoin eachadh</w>
-sgrìo bh
-sg oil</w>
-sg ar</w>
-sei nn</w>
-se ò
-sa oi
-sa mh
-s ìos</w>
-s u
-s d</w>
-s aor</w>
-s ao
-sao gh
-saogh al</w>
-ru thaich</w>
-ru gadh</w>
-ru dei
-rudei gi
-rudeigi n</w>
-ri ut</w>
-ri amh</w>
-r ì
-r ui
-r d
-r am</w>
-p a</w>
-oir nn</w>
-oinn eachadh</w>
-no t</w>
-naidh eachd</w>
-n ì</w>
-n is</w>
-n an
-nan an</w>
-n ad</w>
-mh ad
-mhad ainn</w>
-m u</w>
-là th</w>
-lea ch</w>
-la chd</w>
-l o
-l m</w>
-l bh</w>
-k y
-inn ti
-i dh</w>
-i as
-ias g</w>
-fi lm</w>
-fh i
-fh aca</w>
-feu ch</w>
-f uar</w>
-f ar</w>
-f ad
-eu d</w>
-ei lean</w>
-eagh a</w>
-eag al</w>
-ea sgar</w>
-ea n
-dr ag
-drag h</w>
-di a</w>
-dhui bh</w>
-dh i
-dh ea
-deu g</w>
-d òigh
-d oras</w>
-d ar</w>
-d ach</w>
-cài t</w>
-cui mhne</w>
-ch ruthaich</w>
-ch ail
-ca t</w>
-c o</w>
-c i
-c eann</w>
-c ao
-c air
-br èagha</w>
-br eagha</w>
-bi th</w>
-bi adh</w>
-bhai l</w>
-bh on</w>
-bh ei
-bh ea
-b ui
-b u
-b aid</w>
-as an</w>
-ao bh</w>
-al ba</w>
-ùr sa</w>
-ùi n</w>
-ò sta</w>
-ò n</w>
-èir eann</w>
-èi sd</w>
-èi ri
-èiri sg
-èirisg each</w>
-àr radh</w>
-à ta</w>
-à n</w>
-à mais</w>
-à g</w>
-ui r</w>
-ui dh</w>
-ui ch</w>
-u ch</w>
-u bh
-ubh al</w>
-tr on</w>
-ti l
-ti geadh</w>
-thui gsinn</w>
-th àmais</w>
-th o
-tho gadh</w>
-th eaghlach</w>
-th ar</w>
-th all</w>
-te le
-t ur
-t sa</w>
-t o</w>
-t eaghlach</w>
-t eag
-teag aisg</w>
-t ar
-t adh</w>
-t ac
-tac s
-st on</w>
-st aigh</w>
-st ad</w>
-st a
-sta m
-si dh</w>
-sh aor</w>
-sgrìobh adh</w>
-sg àth</w>
-sea ll</w>
-sa oil</w>
-sa k
-sak a</w>
-s ìde</w>
-s ru
-sru th</w>
-s o
-s eu
-seu mas</w>
-s e</w>
-s am</w>
-rì s</w>
-ru d</w>
-ro mh
-rai ch</w>
-r eadh</w>
-r ea
-r aoi
-raoi r</w>
-r achd</w>
-oi n</w>
-oi dh
-oidh che</w>
-o to</w>
-o ston</w>
-o st</w>
-o saka</w>
-nn an</w>
-nigh ea
-ne ònach</w>
-ne o</w>
-n ur</w>
-n eachd</w>
-n ar</w>
-mhài ri</w>
-mh al
-mhal lachd</w>
-ma d
-lu gh
-lugh a</w>
-lo ch</w>
-li uch</w>
-lea g</w>
-lea dh</w>
-lea b
-leab aidh</w>
-le th</w>
-l ài
-l t
-l le</w>
-ky oto</w>
-innti nn
-inn te</w>
-inn sidh</w>
-ia chan</w>
-i g</w>
-gh àrradh</w>
-gh e</w>
-gh a
-gha bh</w>
-fheu m</w>
-fh uar</w>
-fh easgar</w>
-fh ath
-fhath as
-fhathas t</w>
-fh aisg</w>
-fh ai
-fh ada</w>
-fad alach</w>
-f ìo
-f or
-f iachan</w>
-f aisg</w>
-ei le</w>
-ean tadh</w>
-e th</w>
-dòigh eal</w>
-du bh</w>
-dh'fh àg</w>
-dh' astràilia</w>
-dh inn</w>
-dh achaigh</w>
-d ì
-d èi
-d on</w>
-d oirbh</w>
-d oir
-d earg</w>
-d an</w>
-d achaigh</w>
-cò ig</w>
-cò cair
-cà nanan</w>
-cà nan</w>
-cui r</w>
-co lt
-cl uinntinn</w>
-cl as</w>
-chèi le</w>
-chui mhne</w>
-chui deachadh</w>
-chu n</w>
-cheann ach</w>
-chea d</w>
-ch ur</w>
-ch oir</w>
-ch oi
-ch all</w>
-ch ai
-cea nn
-cao mh</w>
-c ùrsa</w>
-c à</w>
-c ar</w>
-c an</w>
-c ai
-c ad
-cad al</w>
-bhei r</w>
-bhea tha</w>
-bh u
-bh alach</w>
-bh al
-bhal aich</w>
-bea tha</w>
-b àr
-b ochd</w>
-b làth</w>
-b e
-ar rachd</w>
-ann am</w>
-al l
-ai gh
-ai ch
-ag ainn</w>
-ùi r
-ùi lean</w>
-ù th</w>
-ù n
-ùn ast
-ùnast al</w>
-òl aidh</w>
-ò g</w>
-ì n
-é i
-èi st</w>
-èi r</w>
-è amh</w>
-ã o</w>
-àr aidh</w>
-àir de</w>
-àir c</w>
-ài re</w>
-à n
-àn amh</w>
-à m</w>
-à baid</w>
-y </w>
-uidh eann</w>
-ud ro
-udro mach</w>
-ud ail</w>
-u n</w>
-u li
-uli a
-ulia na</w>
-u l
-ul o</w>
-u air
-uair ean</w>
-tò i
-tur adh</w>
-tui gsinn</w>
-tri c</w>
-tr èan</w>
-tr àth</w>
-to e
-toe ba</w>
-tio ram</w>
-tio n
-tion ai
-tionai lidh</w>
-thàini ng</w>
-thui t</w>
-thi ghinn</w>
-thi geadh</w>
-thair ne</w>
-th à</w>
-th oir</w>
-th ear</w>
-th aobh</w>
-th ann
-thann achd</w>
-th anach</w>
-th al
-thal la</w>
-th ach</w>
-tele bhi
-telebhi sean</w>
-tar o</w>
-tacs aidh</w>
-ta toeba</w>
-t y</w>
-t ty</w>
-t ro
-t ri</w>
-t is</w>
-t ei
-tei ne</w>
-t ean</w>
-t aobh</w>
-t anach</w>
-t air</w>
-t air
-tair b
-tairb ei
-tairbei rt</w>
-t ain
-tain g</w>
-t aidh</w>
-t ach
-su nn
-sunn dach</w>
-stam pa</w>
-st i
-st each</w>
-si ubhal</w>
-si nne</w>
-si a</w>
-sh ìde</w>
-sh uidh</w>
-sh iu
-shiu bhail</w>
-sh eachd
-sheachd ain</w>
-sh as
-shas ainn</w>
-sh aoi
-sg udail</w>
-sg oinn
-sgoinn eil</w>
-sg ia
-sgia thanach</w>
-sg an</w>
-seò mar</w>
-seò m
-seòm air</w>
-sea sa
-sea lbh</w>
-saoi lidh</w>
-samh raidh</w>
-samh radh</w>
-sa thairne</w>
-sa s
-sas ainn</w>
-s ão</w>
-s àbaid</w>
-s p
-s m
-s li
-sli ghe</w>
-s la
-sla t</w>
-s eil</w>
-s ear</w>
-s eachd</w>
-s aich</w>
-rài ni
-ràini g</w>
-rài ne</w>
-romh aibh</w>
-ro thair</w>
-ro ch</w>
-ri ste</w>
-ri bh</w>
-ri an</w>
-rd ean</w>
-rd adh</w>
-r òn</w>
-r èin</w>
-r o</w>
-r ath
-rath ad</w>
-phò s</w>
-ph àirc</w>
-ph rìs</w>
-ph ost</w>
-ph iu
-phiu thar</w>
-ph eantadh</w>
-p e
-pe dr
-pedr o</w>
-p a
-pa ulo</w>
-or ra</w>
-or cha</w>
-oinn e</w>
-oi f
-oif is</w>
-ob raich</w>
-o sda</w>
-o ng</w>
-o nadh</w>
-o gh
-ogh l
-oghl am</w>
-o c
-oc sa</w>
-no g</w>
-nn ear</w>
-nighea d
-nighead air
-nigheadair eachd</w>
-n ìos</w>
-n èamh</w>
-n uair</w>
-n u
-n ta
-n i</w>
-n aoi
-naoi dh
-naoidh eamh</w>
-n ao
-n ain</w>
-mài rt</w>
-mhài n</w>
-mhea s</w>
-mhea d</w>
-mh ìos</w>
-mh uir</w>
-mh onadh</w>
-mh i</w>
-mh eud</w>
-mh ar
-mhar bh</w>
-mh air</w>
-mh ac
-mhac </w>
-mad ainn</w>
-ma oin</w>
-ma g</w>
-m ìos</w>
-m ì</w>
-m un</w>
-m i
-m eil</w>
-m eal</w>
-m ail
-lài th
-là n</w>
-là mh</w>
-lu ain</w>
-lei sgeul</w>
-lei ghea
-leighea s</w>
-lei g</w>
-lea tsa</w>
-lea tha</w>
-la dach</w>
-la c</w>
-l ùnastal</w>
-l àraidh</w>
-l l
-ll aig</w>
-l c</w>
-l air</w>
-l ai
-k </w>
-j uliana</w>
-j ac
-jac k</w>
-inntinn each</w>
-inn is</w>
-inn idh</w>
-i ris</w>
-h aoine</w>
+b h
+d </w>
+c h</w>
+d h
+a n
+a dh</w>
+e i
+ai r</w>
+i n
+l </w>
 gu s</w>
-gu ra</w>
-gi dh</w>
-ghea ll</w>
-gh rèin</w>
-gh rian</w>
-gh ear
-ghear r</w>
-gh abh
-ghabh as</w>
-ga bhai
-gabhai bh</w>
-g ràine</w>
-g eal</w>
-g ea
-g ar
-gar ù</w>
-g ach</w>
-g abh
-gabh aidh</w>
-fìo r</w>
-for tanach</w>
-fi lea
-fheu dar</w>
-fhai de</w>
-fh uair</w>
-feu chaidh</w>
-f r
-f oghlam</w>
-f o</w>
-f liuch</w>
-f aigh
-faigh neachd</w>
-f aicinn</w>
-f aic</w>
-f ad</w>
-f ac
-fac lair</w>
-ei lea
-ear bh</w>
-eachd raidh</w>
-ea s</w>
-ea mag</w>
-e òl
-e n</w>
-dì nnear</w>
-dèi dh</w>
-du thaich</w>
-doir e</w>
-do nn</w>
-di sathairne</w>
-di màirt</w>
-di luain</w>
-di haoine</w>
-dhi ù</w>
-dhea gh</w>
-dh' aith
-dh'aith ghearr</w>
-dh i</w>
-dh eth</w>
-dei seil</w>
-dea lbh</w>
-dea g</w>
-de ànamh</w>
-de o</w>
-d ài
-d sear</w>
-d roch</w>
-d earbh</w>
-d each</w>
-d ath</w>
-d as</w>
-d aor</w>
-d aoine</w>
-d ao
-dao nnan</w>
-d achd</w>
-còcair eachd</w>
-cò rdadh</w>
-cài rdean</w>
-cài l</w>
-cà r</w>
-cui ridh</w>
-cui readh</w>
-cui ne</w>
-cui deachadh</w>
-colt as</w>
-coi mhead</w>
-co r</w>
-cl ann</w>
-cl aidh
-claidh eamh</w>
-chà r</w>
-chà nain</w>
-chl uich</w>
-chl oinne</w>
-chea nn</w>
-chail leach</w>
-ch ù</w>
-ch oinneachadh</w>
-ch oinn
-ch ladach</w>
-ch innidh</w>
-ch i
-ch asan</w>
-ch ao
-chao ch
-chaoch ail</w>
-ch ainn</w>
-ceann ach</w>
-car thannachd</w>
-car baid</w>
-can garù</w>
-can aidh</w>
-cai leag</w>
-c udromach</w>
-c oir
-c oinneachadh</w>
-c eàrr</w>
-c athair</w>
-c a</w>
-bàr dachd</w>
-bui leach</w>
-bu ai
-buai ne</w>
-bhi deo</w>
-bh ùth</w>
-bh ì
-bh àta</w>
-bh se</w>
-bh ocsa</w>
-bh iodh</w>
-bh ean</w>
-bh eachd</w>
-bh arrachd</w>
-be tty</w>
-b uidheann</w>
-b ro
-b oston</w>
-b iodh</w>
-b al
-bal lach</w>
-b air</w>
-ao nar</w>
-ann an</w>
-ann ad</w>
-all t</w>
-air t</w>
-air e</w>
-ag a
-aga msa</w>
-adh ar
-a sta</w>
-a bair</w>
-ùr n</w>
-ùir d</w>
-ùir che</w>
-ùi sean</w>
-ùi ri
-ùiri che</w>
-ùi ne</w>
-ùi l</w>
-ùi d</w>
-ùi b</w>
-ù ras</w>
-ù nan</w>
-ù nadh</w>
-ù das</w>
-ù d</w>
-ù car</w>
-ù bh
-ùbh l
-ùbhl an</w>
-ó n</w>
-òr sa</w>
-òr s</w>
-òr n</w>
-òr as</w>
-òr a</w>
-òi n</w>
-òi dheach</w>
-ò thach</w>
-ò na</w>
-ò n
-òn aidh</w>
-ò mh
-òmh ainn</w>
-ò lach</w>
-ò gan</w>
-ò g
-òg ram</w>
-ò cair
-òcair e</w>
-ò c
-òc adh</w>
-ìo d</w>
-ìo chui
-ìochui mh
-ìochuimh n
-ìochuimhn eachadh</w>
-ìn eadh</w>
-ìn eachadh</w>
-ì thear</w>
-ì rinn</w>
-ì or
-ìor raidh</w>
-ì on</w>
-ì m</w>
-ì dh</w>
-ì dh
-ìdh e</w>
-éi steachd</w>
-éi gh</w>
-èir le</w>
-èi thear</w>
-èi sg</w>
-èi sean</w>
-èi ridh</w>
-èi lidh</w>
-èi dhinn</w>
-èi bh
-èibh inn</w>
-èan ar</w>
-èan aich</w>
-è ud</w>
-àr taidh</w>
-àr d</w>
-àr an
-àran t
-àrant an</w>
-àidh eal</w>
-ài thair</w>
-ài p
-àip ear</w>
-ài gh</w>
-àbhai lte</w>
-à nn
-ànn tis</w>
-à mhair</w>
-à l
-àl ainn</w>
-à g
-àg ail</w>
-v d</w>
-urrai n</w>
-ur t</w>
-ur j
-urj </w>
-ur asta</w>
-uinn sei
-uinnsei r</w>
-uinn ei
-uinnei g</w>
-uidh inn
-uidhinn ear</w>
-uidh eachadh</w>
-ui re</w>
-ui n
-uin eas</w>
-ui ll</w>
-ui li
-uili ng</w>
-ui lc</w>
-ui gh
-uigh ean</w>
-ui c</w>
-ui bh
-uibh ist</w>
-ud i</w>
-uabh as</w>
-u tsa</w>
-u th
-uth ad</w>
-u p
-up annan</w>
-u nan</w>
-u m</w>
-u g
-ug ainn</w>
-u as
-uas ad</w>
-u al</w>
-u ai
-uai m</w>
-u a
-ua sa
-uasa l</w>
-tòi sich</w>
-tòi ridh</w>
-tò r</w>
-tò r
-tòr r</w>
-tur as</w>
-tui rea
-tuirea m</w>
-tui l
-tuil leadh</w>
-tui gidh</w>
-tu g</w>
-tu bai
-tubai st</w>
-tro m</w>
-tro bh
-trobh ad</w>
-tr àigh</w>
-tr uinnseir</w>
-tr o</w>
-toi r</w>
-toi r
-toir mi
-toirmi sg
-toirmisg te</w>
-toi ghe</w>
-to ky
-toky o</w>
-to g
-tog alach</w>
-til lidh</w>
-til li
-tilli nn</w>
-til leadh</w>
-ti ugainn</w>
-ti g
-tig inn</w>
-ti dsear</w>
-ti cea
-ticea dan</w>
-thò mas</w>
-thui g</w>
-thui c
-thuic e</w>
-thu sa</w>
-thu ca</w>
-thi ugh</w>
-thi r</w>
-thi dh</w>
-th ìde</w>
-th r
-thr ang</w>
-th oi
-thoi lichte</w>
-th io
-thio ram</w>
-th eth</w>
-th eamh</w>
-th e
-the r</w>
-th ar
-thar o</w>
-th aigh</w>
-th ai
-thai st</w>
-tele bh
-telebh is
-telebhis ei
-telebhisei n</w>
-tar bh</w>
-tacs i</w>
-tach raidh</w>
-tach airt</w>
-ta sg
-tasg aidh</w>
-t ùras</w>
-t ùr</w>
-t ìorraidh</w>
-t ì</w>
-t ur</w>
-t riu
-triu bh
-triubh as</w>
-t or
-tor adh</w>
-t ea
-tea nach</w>
-t al
-tal amh</w>
-t aigh
-taigh ean</w>
-t aidh
-taidh ean</w>
-t aich
-taich en</w>
-t adh
-tadh al</w>
-t abh
-tabh air</w>
-su as</w>
-su ain</w>
-sti ùiriche</w>
-sti ùirche</w>
-stam p
-stamp ai
-stampai chean</w>
-st èisean</w>
-st oir
-stoir meil</w>
-st eal</w>
-st ag</w>
-sp òrs</w>
-sp ànntis</w>
-so na</w>
-so l
-sol as</w>
-so gh
-sogh ail</w>
-smaoin tinn</w>
-sm ùid</w>
-sm òcadh</w>
-si ùcar</w>
-si uthad</w>
-si r</w>
-si neach</w>
-si m
-sim eilea
-simeilea chd</w>
-si bhse</w>
-si as</w>
-si a
-sia k
-siak o
-siako k
-siakok u</w>
-shaoi leadh</w>
-shaoi l</w>
-sh ùilean</w>
-sh ùil</w>
-sh oirbh</w>
-sh o
-sho unan</w>
-sh nog</w>
-sh eòl</w>
-sh eòl
-sheòl adh</w>
-sh ei
-shei d
-sheid eadh</w>
-sh ean
-shean mhair</w>
-sh a</w>
-sgrìobh aidh</w>
-sgrìo bh</w>
-sg òthach</w>
-sg ur</w>
-sg uir</w>
-sg oin
-sgoin ei
-sgoinei ll</w>
-sg eu
-sgeu lachd</w>
-sg ail</w>
-sg adh</w>
-sei n</w>
-seasa mh</w>
-seasa m
-seasam aid</w>
-sea g</w>
-sea chd
-seachd ain</w>
-sea ch
-seach ad
-seachad an</w>
-se òrsa</w>
-se òl</w>
-saoi l
-saoil sinn</w>
-saoi gh</w>
-sa sha</w>
-s ùilean</w>
-s ìth</w>
-s ìod</w>
-s ìneadh</w>
-s èithear</w>
-s àbhailte</w>
-s uidheachadh</w>
-s uidh</w>
-s tòr</w>
-s tòiridh</w>
-s rài
-srài d</w>
-s rà
-srà d
-sràd ag</w>
-s r
-sr achadh</w>
-s oirbh</w>
-s nog</w>
-s lài
-slài n
-slàin te</w>
-s ch
-sch u</w>
-s c
-sc eul</w>
-s as</w>
-s an
-san t</w>
-s aibh</w>
-s ai
-sai bhi
-saibhi r</w>
-rìo sd</w>
-rìo gh
-rìogh achd</w>
-rì ribh</w>
-rà thar</w>
-rà thair</w>
-rui th</w>
-rui t</w>
-rui gidh</w>
-rui g</w>
-ru n</w>
-ru dan</w>
-romh ad</w>
-ro m</w>
-riu msa</w>
-ri gh</w>
-ri dh
-ridh eil</w>
-ri car
-ricar do</w>
-ri anach</w>
-rea sant</w>
-rea nach</w>
-rai d</w>
-r ògram</w>
-r èir</w>
-r stag</w>
-r on</w>
-r eul</w>
-r eag
-reag airt</w>
-r ach</w>
-ph àrantan</w>
-ph àipear</w>
-ph ar
-phar taidh</w>
-ph a
-pha sgan</w>
-p òg</w>
-p àrtaidh</w>
-p rògram</w>
-p reasant</w>
-p ost</w>
-p oilea
-poilea s</w>
-p iu
-piu tair</w>
-p i
-pi an</w>
-p eantadh</w>
-p ath
-path adh</w>
-p ar
-par taidhean</w>
-or òna</w>
-or msa</w>
-or g</w>
-oir reanach</w>
-oir bhse</w>
-oinn eamh</w>
-oin te</w>
-oin sias</w>
-oi nn</w>
-ob e</w>
-ob ann</w>
-ob a</w>
-o tha</w>
-o sgail</w>
-o nn</w>
-o n
-on air</w>
-o lc</w>
-o g
-og sa</w>
-o dh
-odh ail</w>
-o ch
-och annan</w>
-o bh
-obh ar</w>
-nu ll</w>
-nu as</w>
-nta chd</w>
-nta chadh</w>
-no thaist</w>
-no taichen</w>
-no llaig</w>
-no c</w>
-no bhail</w>
-nn t</w>
-nn ainn</w>
-nighea nan</w>
-nigh e</w>
-ni a</w>
-nao mh
-naomh aich
-naomhaich ear</w>
-nao i</w>
-naidh eachd
-naidheachd an</w>
-n ìthear</w>
-n àire</w>
-n uic</w>
-n ta</w>
-n ist</w>
-n ar
-nar a</w>
-n aire</w>
-n aid</w>
-mi ann</w>
-mhài r</w>
-mhea sas</w>
-mhea dh
-mheadh ann</w>
-mh uire</w>
-mh sa</w>
-mh naich</w>
-mh n</w>
-mh i
-mhi ann</w>
-mh ath
-mhath ar</w>
-mh aith
-mhaith eas</w>
-mh air
-mhair le</w>
-mh ain</w>
-mh ail</w>
-mail tis</w>
-mail le</w>
-mad adh</w>
-ma pa</w>
-ma llaig</w>
-ma ll</w>
-ma dh</w>
-ma dei
-madei ra</w>
-ma c</w>
-m ùin</w>
-m òra</w>
-m ìneachadh</w>
-m èirle</w>
-m urt</w>
-m ur</w>
-m sir</w>
-m righ</w>
-m piutair</w>
-m odhail</w>
-m is</w>
-m is
-mis neachd</w>
-m io
-mio naid</w>
-m ear
-mear achd</w>
-m ea
-mea dhan</w>
-m chaidh</w>
-m ai
-mai th</w>
-làith eil</w>
-làith ean</w>
-là sta</w>
-là r</w>
-lu nnainn</w>
-lu chd</w>
-lu asan</w>
-lo dan</w>
-liadh n</w>
-li onn</w>
-li nne</w>
-li for
-lifor nia</w>
-li f
-lif a</w>
-leu m</w>
-leu gh</w>
-lei sg</w>
-lei sceul</w>
-lea s</w>
-lea nnan</w>
-lea mach</w>
-lea chd
-leachd adh</w>
-le òmhainn</w>
-le otha</w>
-lai ste</w>
-lai mh</w>
-la sta</w>
-la schu</w>
-la saich</w>
-la chadh</w>
-l ùib</w>
-l èir</w>
-l teach</w>
-l org</w>
-l lean</w>
-l g</w>
-l aran</w>
-l ann</w>
-l aith
-laith ean</w>
-l ain</w>
-l agh
-lagh ach</w>
-l adh</w>
-k ong</w>
-k obe</w>
-k h
-kh a
-kha lifa</w>
-j an
-jan e
-jane t</w>
-iu ch
-iuch air</w>
-iu bh</w>
-ionnsa chaidh</w>
-ionn saich</w>
-io srachadh</w>
-io rstag</w>
-io n</w>
-io mchaidh</w>
-io madh</w>
-io g</w>
-io far</w>
-inntinn i
-inntinni che</w>
-innti neach</w>
-inn teanach</w>
-inn sibh</w>
-inn lich</w>
-inn i
-inni sibh</w>
-iar r</w>
-ia sgan</w>
-i ùdas</w>
+th a</w>
+a ch
+ea ch
+o </w>
+u i
+a gus</w>
+a ch</w>
+ea n</w>
+g h
+a m
+t h</w>
+o i
+n a</w>
+ai dh</w>
+a s</w>
+a r
+m h
+g </w>
+ai r
+a r</w>
+o n</w>
+s t
+i o
+t </w>
+r i
+l e</w>
+gu </w>
+f h
+ai n
+a o
+a d</w>
+à i
+an n</w>
+u </w>
 i th</w>
-i ch</w>
-i c
-ic aoi
-icaoi dh</w>
-i ain</w>
-h ong</w>
-h ea
-hea ther</w>
-gu th</w>
-gu al</w>
-gl òir</w>
-gl àn</w>
-gl uasad</w>
-gl as</w>
-gl an</w>
-gl ais</w>
-gl ai
-glai nne</w>
-gi lle</w>
-ghea saibh</w>
-gh ùnan</w>
-gh àidhlig</w>
-gh ual</w>
-gh ointe</w>
-gh obhar</w>
-gh oba</w>
-gh laschu</w>
-gh lac</w>
-gh ei
-ghei bh</w>
-gh aoi
-ghaoi l</w>
-gea la</w>
-gea d</w>
-gao thach</w>
-ga bhail</w>
-g òl</w>
-g ò</w>
-g àire</w>
-g àidheal</w>
-g rom</w>
-g rianach</w>
-g orm</w>
-g leann</w>
-g leamach</w>
-g le</w>
-g lac</w>
-g ear
-gear mailtis</w>
-g am</w>
-g all</w>
-g ais</w>
-g ad</w>
-fìo na</w>
-fì rinn</w>
-fì reach</w>
-fuiri chi
-fuirichi bh</w>
-fui l</w>
-fr an
-fran gais</w>
-fr ag
-frag a</w>
-filea ntachd</w>
-filea nta</w>
-fi ù</w>
-fi chead</w>
-fi adh</w>
-fi ach</w>
-fhi chead</w>
-fhi an
-fhian ais</w>
-fhi adh</w>
-fhi ach</w>
-fheu r</w>
-fheu chainn</w>
-fhai ghinn</w>
-fh ìrinn</w>
-fh urasta</w>
-fh uiling</w>
-fh reagairt</w>
-fh liuch</w>
-fh ao
-fhao d</w>
-fh aic</w>
-feu ch
-feuch aibh</w>
-fal amh</w>
-fad al</w>
-f ón</w>
-f ònaidh</w>
-f òn</w>
-f ìos</w>
-f às</w>
-f àgail</w>
-f uaim</w>
-f ras</w>
-f iosrachadh</w>
-f iodh</w>
-f ei
-fei theamh</w>
-f easgar</w>
-f ear
-fear ann</w>
-f an
-fan aidh</w>
+ea ch</w>
+in n</w>
+ei l</w>
+ea n
+ach adh</w>
+s g
+a l
+bh ith</w>
+am </w>
+s i
+a g
+c o
+m </w>
+ì o
+t e</w>
+è i
+e u
+ai ch
+r o
+s on</w>
+s e
+in n
+each d</w>
+air son</w>
+ai l</w>
+i s</w>
+c ui
+d e</w>
+ain n</w>
+r u
+a s
+ea l
+ach d</w>
+each d
+à r
+m ar</w>
+b h</w>
+b i
+r t</w>
+l i
+l u
+se o</w>
+a -
+si n</w>
+g h</w>
+ò i
+c u
+d o</w>
+ai dh
+ò r
+ar r
+l ei
+ao d
+o r
+a c
+bh eil</w>
+an n
+l ea
+each adh</w>
+th u</w>
+am h</w>
+a d
+n o</w>
+c </w>
+ai g</w>
+è an
+ea r
+u r
+c l
+cui d
+io n
+aidh ean</w>
+ri </w>
+èan amh</w>
+oi rt</w>
+a th
+f aod
+r ea
+bi dh</w>
+s inn</w>
+i ad</w>
+ag ad</w>
+h -
+n ach</w>
+a dh
+in e</w>
+ch d
+ch ui
+aich ean</w>
+t a</w>
+t i
+m h</w>
+s h
+m i
+ù i
+t r
+n as</w>
+e ò
+a g</w>
+ea d
+faod aidh</w>
+p h
+a l</w>
+t ai
+a th</w>
+s an</w>
+o b
+d i
+s a</w>
+aich te</w>
+f eu
+ì r
+t u</w>
+ai l
+ai gh
+g n
+ea s</w>
+o l
+ui dh
+m a</w>
+ch u
+ìo mh
+ai s</w>
+gu n</w>
+dh u
+a- st
+t -
+a on</w>
+ann s</w>
+cuid eachd</w>
+u air</w>
+lu chd
+p r
+dh èanamh</w>
+ai ch</w>
+a gh
+b ea
+ch an</w>
+à s</w>
+ea dh</w>
+io s</w>
+g i
+l ean
+ei le</w>
+ch a</w>
+th i
+eachd adh</w>
+luchd -
+ea s
+m u</w>
+d e
+m ach</w>
+b u
+è </w>
+l e
+a bh
+lei s</w>
+th oirt</w>
+t each</w>
+bh o</w>
+ri s</w>
+ch l
+as an</w>
+c oi
+e àr
+a st
+ur r
+c ò
+ch o
+a-st each</w>
+aigh inn</w>
+c r
+s l
+arr achd</w>
+ài r
+ai gh</w>
+g l
+n e</w>
+n uair</w>
+d ei
+m o
+l ài
+a t
+n an</w>
+oi r
+ach aidh</w>
+mi </w>
+ion n
+ui l
+eàr r</w>
+c i
+ac a</w>
+s u
+s p
+n i
+ea dh
+bh ei
+co m
+m ath</w>
+g an</w>
+ai n</w>
+l t
+io m
+an -
+t oirt</w>
+sg r
+bh a</w>
+n r
+gu m</w>
+fh eàrr</w>
+g e</w>
+y </w>
+o g
+l adh</w>
+dhu t</w>
+s ean</w>
+b r
+cò mh
+d an</w>
+òi s
+b ith</w>
+d u
+c ean
+ain n
+ui le</w>
+d r
+chui r</w>
+c ru
+ai d</w>
+s ò
+al l
+m òr
+a sg
+ù r
+urr ainn</w>
+ag ainn</w>
+c inn
+f i
+eò l
+ò r</w>
+co -
+à </w>
+l l
+d èanamh</w>
+feu m
+ar -
+nr aichte</w>
+t- s
+s achadh</w>
+t ean</w>
+s e</w>
+f ar</w>
+bi </w>
+n n
+dh a</w>
+ai d
+s n
+g r
+ea r</w>
+d o
+a oi
+m u
+sò nraichte</w>
+d on</w>
+d eal
+a p
+gn ìomh
+ài te</w>
+t ri
+gh l
+n e
+m p
+èi n</w>
+ao ine</w>
+bh ios</w>
+d è</w>
+ch aidh</w>
+à bh
+ob r
+t e
+ao bh</w>
+s each
+bh adh</w>
+s am</w>
+oi dh
+g e
+d òi
+d ro
+s m
+t or
+t an</w>
+d ò
+ai c
+ai th
+fh èin</w>
+cinn teach</w>
+m ail</w>
+s b
+f u
+ean n</w>
+a- mach</w>
+ob air</w>
+l à
+ìr e</w>
+b o
+air ean</w>
+bh arrachd</w>
+h- uile</w>
+ea d</w>
+oi r</w>
+c ar
+ru ad
+cl eachdadh</w>
+th an</w>
+de n</w>
+g each</w>
+rea dh</w>
+ruad ar</w>
+ù d
+d ea
+ìr each</w>
+n o
+aich e</w>
+chl eachdadh</w>
+d achadh</w>
+cui d</w>
+ìo mh</w>
+st i
+an ach</w>
+feum aidh</w>
+ì </w>
+g a</w>
+th achadh</w>
+l an</w>
+òi r</w>
+seach ad</w>
+l a
+b u</w>
+à m</w>
+d ìreach</w>
+t o
+bh r
+ù ine</w>
+f al
+ei r
+p </w>
+n n</w>
+in g</w>
+b ruadar</w>
+ail te</w>
+an ta</w>
+fh aod
+ch o</w>
+lea dh</w>
+g ach</w>
+dh i
+r èi
+n each
+air t</w>
+èi d</w>
+mòr an</w>
+fh aighinn</w>
+ea rt</w>
+dò cha</w>
+ai ge</w>
+st u
+air eachd
+as ach</w>
+t u
+m ar
+sgr ùd
+ann an</w>
+f aighinn</w>
+bh u
+l a</w>
+i </w>
+gh n
+al l</w>
+adh ar
+t ea
+ead ar-
+lu as
+gi n</w>
+ch òir</w>
+p ài
+r a</w>
+dh o
+mh arr
+ach dan</w>
+d ù
+f o
+dòi gh</w>
+fhaod adh</w>
+io st
+dh '
+ao n
+t as</w>
+ch te</w>
+e r
+s ean
 eòl as</w>
-eilea nan</w>
-ei th</w>
-ei simeileachd</w>
-ei dhinn</w>
-ear c</w>
-ea glais</w>
-ea dar</w>
-ea c</w>
-e òlach</w>
-e òin</w>
-e san</w>
-dù sgadh</w>
-dòigh eil</w>
-dò mhnaich</w>
-dì reach</w>
-dé idh</w>
-dé an
-déan amh</w>
-dèi deag</w>
-dài l</w>
-dài chead</w>
-dui n</w>
-dui gh</w>
-du ais</w>
-doir bh
-doirbh e</w>
-do tair</w>
-do na</w>
-do laran</w>
-di dòmhnaich</w>
-di ch</w>
-di ar
-diar d
-diard aoi
-diardaoi n</w>
-dho mhsa</w>
-dhi bh</w>
-dhi a</w>
-dhea lasaich</w>
-dhea g</w>
-dh'fh osgail</w>
-dh'fh ao
-dh'fhao das</w>
-dh' òl</w>
-dh' èist</w>
-dh' uibhist</w>
-dh' obair</w>
-dh' ithe</w>
-dh' ionnsaich</w>
-dh' innlich</w>
-dh' iarr</w>
-dh' aois</w>
-dh' alba</w>
-dh' ain
-dh'ain de
-dh'ainde oin</w>
-dh ùnadh</w>
-dh ùin</w>
-dh ìth</w>
-dh ìon</w>
-dh ìochuimhneachadh</w>
-dh èidhinn</w>
-dh à</w>
-dh utsa</w>
-dh orcha</w>
-dh iubh</w>
-dh iog</w>
-dh en</w>
-dh eidhinn</w>
-dh earc</w>
-dh aoine</w>
-dh a
-dha chaidh</w>
-deu chainn</w>
-dei readh</w>
-dei ch</w>
-dea lain</w>
-de ochannan</w>
-d òras</w>
-d ìth</w>
-d èanar</w>
-d àn</w>
-d àmhair</w>
-d vd</w>
-d sin</w>
-d orcha</w>
-d iofar</w>
-d eachd</w>
-d a
-da ta</w>
-d '
-d' ainm</w>
-còcair e</w>
-cài se</w>
-cà ch</w>
-cui n</w>
-cui mhn</w>
-cui dich</w>
-cui deachd</w>
-cui de</w>
-colt ach</w>
-coir èanaich</w>
-coir each</w>
-coi mpiutair</w>
-coi lle</w>
-coi g</w>
-cl uich</w>
-cl oinn</w>
-ci ùin</w>
-ci dsin</w>
-ci al
-cial lachadh</w>
-ci a</w>
-chèi tean</w>
-chèi lidh</w>
-chà raid</w>
-chà nanan</w>
-chunn a</w>
-chui mrigh</w>
-chu pa</w>
-chu al
-chual a</w>
-chr ìdhe</w>
-choinn ich</w>
-choinn each</w>
-choi nn</w>
-choi mheas</w>
-choi lle</w>
-cho sg</w>
-cho mhairle</w>
-cho laiste</w>
-chl uinntinn</w>
-chl ann</w>
-chi ste</w>
-chd an</w>
-chail lich</w>
-chail l</w>
-chai nnt</w>
-chai leig</w>
-chai leag</w>
-ch ùd</w>
-ch òrn</w>
-ch òrd</w>
-ch òcaire</w>
-ch ridheil</w>
-ch oròna</w>
-ch oinsias</w>
-ch noc</w>
-ch luasan</w>
-ch iad</w>
-ch i</w>
-ch eud</w>
-ch athair</w>
-ch ar</w>
-ch a
-cha t</w>
-cei thir</w>
-ceann aich
-ceannaich idh</w>
-cea d</w>
-car an</w>
-cao raich</w>
-can ada</w>
-cai steal</w>
-ca lifornia</w>
-c ùisean</w>
-c èilidh</w>
-c às</w>
-c us</w>
-c upannan</w>
-c u</w>
-c rìosd</w>
-c ron</w>
-c oinneamh</w>
-c nuic</w>
-c leachdadh</w>
-c iorstag</w>
-c eud</w>
-c asan</w>
-c al
-cal um</w>
-c airson</w>
-c ail
-cail lteach</w>
-bàr d</w>
-bui llean</w>
-bui dsear</w>
-bu n</w>
-bu air
-buair eadh</w>
-bro gan</w>
-bro c</w>
-br ònach</w>
-br ògan</w>
-br àithair</w>
-br uidhinnear</w>
-br eith</w>
-br eac</w>
-br athair</w>
-bi thidh</w>
-bhì oras</w>
-bhì d</w>
-bhu ann
-bhuann aich</w>
-bhu ainn</w>
-bhu ail</w>
-bhr èagha</w>
-bhr athair</w>
-bhei lg</w>
-bhea g</w>
-bh ùird</w>
-bh ò</w>
-bh às</w>
-bh àn</w>
-bh uineas</w>
-bh ràthar</w>
-bh riste</w>
-bh oston</w>
-bh ne</w>
-bh làth</w>
-bh eul</w>
-bh '
-bh' ann</w>
-bea chdan</w>
-be ò</w>
-b ùrn</w>
-b òrd</w>
-b òidheach</w>
-b ìdh</w>
-b àta</w>
-b àrr</w>
-b us</w>
-b urj</w>
-b ràthair</w>
-b riste</w>
-b oirreanach</w>
-b ogsa</w>
-b làsta</w>
-b liadhn</w>
-b lasta</w>
-b ladh</w>
-b ion</w>
-b eul</w>
-b ean</w>
+l ean</w>
+bea tha</w>
+dh eal
+s eal
+sb ean
+neach -
+l or
+s uidh
+m òr</w>
+gh ead
+ài l
+lei thi
+su as</w>
+am h
+ain g</w>
+leithi d</w>
+f ios</w>
+ai bh</w>
+inn eal
+s r
+ch ru
+bhei r</w>
+s ao
+g eadh</w>
+ainn ean</w>
+ùi l</w>
+ai st
+i arr
+a b
+s each</w>
+t ach</w>
+o -
+n each</w>
+e n
+cu dro
+th ro
+bh i
+t aobh</w>
+ai sl
+m ì
+d uil
+t oi
+ph r
+ui sg
+f aireachd
+ath -
+air eachd</w>
+d èi
+cui r</w>
+gh ean</w>
+r adh</w>
+ài dh
+li g</w>
+la tha</w>
+gnìomh ach
+u air
+abh ail</w>
+ea l</w>
+ch oi
+se òr
 b arrachd</w>
-b an
-ban ca</w>
-b all</w>
-b ail
-bail tean</w>
-b '
-b' fheàrr</w>
-ast ar</w>
-ao ntachadh</w>
-ann ainn</w>
-ann aibh</w>
-all aidh</w>
-air gead</w>
-air de</w>
-ain meil</w>
-ai ste</w>
-ai seag</w>
-ai msir</w>
-ai bhne</w>
+ui g
+ch ean
+bea gan</w>
+ro bh</w>
+inn t
+co lt
+à in
+àidh lig</w>
+d aoine</w>
+aid ean</w>
+t ag
+d io
+ro gh
+tai sbean
+n eachadh</w>
+dh ei
+rea g
+ch ainn</w>
+lea sachadh</w>
+or ra</w>
+l eu
+ao in
+sgrùd adh</w>
+li adh
+s ìo
+bh on</w>
+th ach
+co r
+io dh</w>
+bh ea
+ri agh
+lei r</w>
+ch e</w>
+sti ùi
+r ei
+aic inn</w>
+io sr
+c e</w>
+gh ei
+eir bhei
+l eò
+cu nn
+à th
+l o
+d ì
+d ear
+ch ean</w>
+c ù
+ri at
+cl eachd
+t ei
+s ol
+n am</w>
+àr d</w>
+n à
+ach d
+uisg e</w>
+ru d</w>
+tr o</w>
+ù r</w>
+k </w>
+m as</w>
+- l
+e s</w>
+d à</w>
+agh aidh</w>
+è an</w>
+g al</w>
+du ine</w>
+dei dh</w>
+cudro mach</w>
+m ea
+ast a</w>
+p àir
+d èan</w>
+chu mail</w>
+c n
+th r
+fh eu
+feu m</w>
+àr d
+ne o-
+g àidhlig</w>
+le th</w>
+cu m
+stu than</w>
+seòr sa</w>
+ghn ìomh
+ea m</w>
+cu r</w>
+as g</w>
+in g
+oi l
+f eachd
+à th</w>
+st </w>
+lor g</w>
+gh e</w>
+dhu inn</w>
+th èid</w>
+og ail</w>
+obr ach</w>
+fal bh</w>
+g ru
+f ur
+e r</w>
+st èi
+s o
+i dh</w>
+lean adh</w>
+f ìo
+tai c</w>
+n aidh</w>
+io r
+eadh on</w>
+n adh</w>
+faod ar</w>
+chui d</w>
+t eachd</w>
+co thro
+gh inn</w>
+p l
+ea m
+dio far</w>
+mh achd</w>
+ionn s
+rèi r</w>
+lu gh
+each aidh</w>
+com asach</w>
+coi mh
+g luas
+cuid eachadh</w>
+s eas
+fur asta</w>
+li c</w>
+io b
+ph ài
+mo tha</w>
+iarr aidh</w>
+lean t
+dh aoine</w>
+ac r
+èi feachd
+a bh</w>
+t ur
+n -
+cu mail</w>
+eal l</w>
+lài mh
+d eu
+co n
+ar an</w>
+gru nn</w>
+l ù
+ge d</w>
+còmh la</w>
+ar s
+sgr ìo
+s g</w>
+dho l</w>
+inn each</w>
+duil ghead
+p i
+ro sn
+còmh naidh</w>
+àbh aist
+eadh ainn</w>
+bu aidh</w>
+s àbh
+s eirbhei
+cuid eam</w>
+co mharr
+m ion
+no chd
+r aidh</w>
+oidh ne</w>
+f ear</w>
+ea mh</w>
+an aidh</w>
+s eachadh</w>
+acr y
+ù </w>
+sm achd</w>
+oir ean
+colt ach</w>
+th u
+acry lic</w>
+th ath
+dh aibh</w>
+air e</w>
+sean ta</w>
+r ui
+ro inn</w>
+f reag
+àrd -
+th ean</w>
+fìo r</w>
+b liadh
+a-st aigh</w>
+tri c</w>
+nà d
+mh òr</w>
+tri ce</w>
+dei gin</w>
+c eart</w>
+ei si
+òr r</w>
+s aichean</w>
+àil eachd</w>
+f ai
+deal bhadh</w>
+ti m
+fh i
+eachd an</w>
+asg aidh</w>
+p o
+faireachd ainn</w>
+di r</w>
+rei c</w>
+ionn sachadh</w>
+cleachd aidh</w>
+fh ad</w>
+cean nach</w>
+cr ei
+ad an</w>
+nochd adh</w>
+n ad</w>
+à dh</w>
+pr ìomh</w>
+b </w>
+tor aidhean</w>
+do l</w>
+t ro
+l ach</w>
+f r
+ru dan</w>
+pr òis
+iosr achadh</w>
+inn eal</w>
+d à
+th e</w>
+c an
+ìo s
+m o</w>
 adhar t</w>
-adhar can</w>
-adh ann</w>
-abh ainn</w>
-a udi</w>
-a mhail</w>
-a fraga</w>
+adh bh
+gu r</w>
+f o</w>
+eadar- dheal
+bu ann
+inn e</w>
+b uidh
+th aobh</w>
+s ì
+m e
+innt inn</w>
+inneal an</w>
+g eil</w>
+a- ri
+sg iob
+dea gh</w>
+àbhaist each</w>
+p orra</w>
+o rt</w>
+n ì</w>
+u gh</w>
+ch eall</w>
+ì n</w>
+ghei bh</w>
+ast </w>
+a- n
+cl ann</w>
+uair sin</w>
+ru deigin</w>
+lea s
+eu d</w>
+cu n
+sm aoin
+mh n
+s iost
+èi le</w>
+th air
+stiùi readh</w>
+al ach</w>
+- ch
+sìo s</w>
+m eas
+ag h</w>
+t ach
+sg oi
+inn eachadh</w>
+cl ui
+t each
+f ear
+coimh ead</w>
+r aon</w>
+ead ar</w>
+ag an</w>
+fh eadhainn</w>
+ao gh
+riat anach</w>
+m eadh
+leant ainn</w>
+c àileachd</w>
+an- còmhnaidh</w>
+v i
+l àr
+g ailte</w>
+fu asg
+c ei
+b eò
+tim cheall</w>
+ain m
+m ol
+fh ath
+fhath ast</w>
+aisl ing</w>
+f ad
+d eachadh</w>
+th or
+st a</w>
+oi mh
+l èi
+c asg</w>
+ear s
+r àdh</w>
+gn ìomh</w>
+ach as</w>
+abh ann</w>
+ài rea
+thair is</w>
+sl àin
+t-s aogh
+mh o
+lài dir</w>
+f ac
+mu n</w>
+ach an</w>
+thi g</w>
+se ò
+s ùil</w>
+leò r</w>
+gnìomhach ais</w>
+eisi mp
+cor porra</w>
+c eu
+b oirean
+agh adh</w>
+tea ghl
+am ach</w>
+s oil
+m an
+in -
+rogh ainn</w>
+thath as</w>
+sg aoi
+dh ù
+deal bh
+cothro m</w>
+chru thachadh</w>
+ch r
+bhea tha</w>
+àr dachadh</w>
+ài n</w>
+ea c
+dhei readh</w>
+chu n</w>
+àir de</w>
+r e</w>
+g aidh</w>
+eadar-dheal aichte</w>
+chu r</w>
+ag am</w>
+t arr
+r io
+lu ath</w>
+ei l
+d ài
+d or
+air g
+suidh eachadh</w>
+f ui
+òr d
+t achadh</w>
+l aidhean</w>
+dù th
+ch d</w>
+ach aigh</w>
+ùi sean</w>
+li dh</w>
+arr ach</w>
+t uig
+m ui
+g abhail</w>
+gh abhail</w>
+chui deachadh</w>
+cho mharr
+ur a</w>
+l an
+g ail</w>
+f aigh</w>
+dh òi
+aidh eachd</w>
+sp òr
+n ean</w>
+mh i
+thach ail</w>
+st òr
+gluas ad</w>
+gi dh</w>
+fh aicinn</w>
+th oir</w>
+làimh seachadh</w>
+g oi
+di ugh</w>
+deu chainn</w>
+ò c
+t asan</w>
+oi f
+n aich</w>
+l l</w>
+ch eas</w>
+ad ail</w>
+n ài
+mu s</w>
+ear b
+bliadh na</w>
+aid each</w>
+p u
+l ac
+ai m</w>
+m ura</w>
+lài mh</w>
+dèi li
+ath air</w>
+ach aidhean</w>
+s às</w>
+ci all
+an an</w>
+taisbean aidh</w>
+t air</w>
+sg i
+li ch</w>
+cui mh
+à r</w>
+u m</w>
+r e
+gh luas
+sg àth</w>
+rosn achadh</w>
+phr òis
+li ghe</w>
+eisimp leir</w>
+u achd
+lea t</w>
+s gu
+s ag
+rea s</w>
+luchd- cleachdaidh</w>
+cean n</w>
+c ùr
+al tr
+òi si
+t òis
+slàin te</w>
+l leadh</w>
+b e
+a- mh
+st e</w>
+pài rt</w>
+eal ta</w>
+e òr
+dh inn</w>
+bu n
+b iodh</w>
+al adh</w>
+t èid</w>
+r each</w>
+l aidh</w>
+ing ean</w>
+f è
+d sin</w>
+air t
+r aidhean</w>
+an asan</w>
+àr ainn
+x </w>
+r -
+mui gh</w>
+ei gin</w>
+dì on</w>
+dho mh</w>
+dh ì
+ìos al</w>
+uidh inn</w>
+tai gh</w>
+stèi dhi
+ro -
+g ear
+fo ghl
+cunn ar
+cho mp
+a-mh àin</w>
+a- muigh</w>
+p ears
+l achd</w>
+co mh
+ch èile</w>
+a-n is</w>
+mh ath</w>
+bh ri
+ad ach</w>
+obr achadh</w>
+f às</w>
+arr a</w>
+rio chd
+r inn</w>
+cum anta</w>
+cr ìo
+bh eachd</w>
+gh i
+f oir
+d ui
+seal ladh</w>
+com as</w>
+t ogail</w>
+s ach</w>
+gl è</w>
+f ars
+ch i
+t abhann</w>
+là n</w>
+beò </w>
+a ti
+òis ealta</w>
+p ro
+g al
+fh ai
+f à
+f aicinn</w>
+dui lich</w>
+ac adh</w>
+tr on</w>
+toi seach</w>
+pàir tean</w>
+an- diugh</w>
+èifeachd ach</w>
+s ea
+ol l
+am ar</w>
+adh bhr
+ion n</w>
+in bh
+b ri
+aod ach</w>
+ain m</w>
+tro m</w>
+stèidhi chte</w>
+uachd ar</w>
+dhei dhinn</w>
+ciall achadh</w>
+choi leanadh</w>
+adhbh ar</w>
+àr an
+t òrr</w>
+soil leir</w>
+g an
+fè in-
+bh iodh</w>
+al an</w>
+tor adh</w>
+t achd</w>
+mh ainn</w>
+bh o
+òr d</w>
+sg achadh</w>
+nài seanta</w>
+cu mhachd</w>
+cean gal</w>
+air tean</w>
+oimh e</w>
+leu gh
+an adh</w>
+uidh eam
+rogh ainnean</w>
+o u
+dà ta</w>
+u ll
+tor aidh</w>
+gh -
+ti ghinn</w>
+th ogail</w>
+s eachd</w>
+ri u
+oir bh
+meas g</w>
+m al
+b ath
+ad air</w>
+sao thr
+s òisealta</w>
+s ail</w>
+f iosrachadh</w>
+com p
+ài teach
+sgu d
+sg ìre</w>
+mh ach</w>
+fad a</w>
+f eadh</w>
+co- chean
+t uil
+t eachd
+lù th</w>
+iom lan</w>
+fars aing</w>
+duilghead asan</w>
+cho -
+ch ù
+am an</w>
+ùr a</w>
+ìr ean</w>
+th ui
+ei s</w>
+coi leanadh</w>
+bea g</w>
+dh ean</w>
+c ro
+air -l
+mì -
+lei geil</w>
+f e</w>
+ain t</w>
+l ìo
+c ùisean</w>
+stu th</w>
+s a
+ionn d
+each aidhean</w>
+co-chean gailte</w>
+ci amar</w>
+b aidh
+aith eamh</w>
+aigh ean</w>
+y p
+siost am</w>
+r ann
+lugh dachadh</w>
+luchd- ceannach</w>
+fo sg
+bh l
+àirea mh</w>
+s eu
+m eud</w>
+l ì
+d ìo
+cun bh
+each ail</w>
+ch ead
+b a</w>
+s oirbh
+pr oif
+o n
+smaoin eachadh</w>
+inn se</w>
+fh à
+an- asgaidh</w>
+sàbh ailte</w>
+sg eu
+s amh
+mh an</w>
+fheu m</w>
+c ai
+br uidhinn</w>
+b all
+àrainn eachd</w>
+sgrìo bh
+i u
+faireachd ainnean</w>
+ea ma</w>
+d eas</w>
+d ad</w>
+d achaigh</w>
+co sg
+pears anta</w>
+con altr
+ch idh</w>
+ch eann</w>
+b og
+am as</w>
+adhbhr achadh</w>
+seirbhei sean</w>
+lugh a</w>
+fh u
+ea car
+chu nn
+t adh
+riagh ladh</w>
+n aichean</w>
+f </w>
+t y</w>
+s eadh</w>
+pròis eas</w>
+freag arrach</w>
+f ao
+ao l</w>
+aisl ingean</w>
+ain g
+t al
+t aichean</w>
+seirbhei s</w>
+ri dh</w>
+g o
+fear tan</w>
+dèili geadh</w>
+thu g</w>
+t ar
+ri d</w>
+n achadh</w>
+mh òr
+i ch</w>
+gh oi
+ean -
+d ùil</w>
+cru aidh</w>
+c ap
+ti l
+r o</w>
+cuid eigin</w>
+ch as</w>
+b ì
+b l
+a u
+thi st</w>
+sb aint</w>
+f oi
+ath arr
+aic e</w>
+tu r</w>
+t ui
+t eas</w>
+sh uidh
+gnìomh an</w>
+duilghead as</w>
+de o
+d ach</w>
+cunbh alach</w>
+airg ead</w>
+tea g
+t ar</w>
+lei g</w>
+gnìomhach as</w>
+ath an</w>
+ai geach</w>
+mh ea
+l agh
+gn àth
+car son</w>
+all ach</w>
+air-l oidhne</w>
+è ar
+sì mp
+sgiob a</w>
+s ù
+ion gan
+ear sn
+e t</w>
+dh e</w>
+cru thachadh</w>
+ch ì</w>
+aich eas</w>
+àin i
+si li
+r ì
+lean abh</w>
+dài mh</w>
+dh aig</w>
+cu mh
+uidheam achd</w>
+th -
+tei cn
+eal ladh</w>
+t s</w>
+s ru
+mh ar
+ghnìomh achas</w>
+feum al
+feumal achdan</w>
+eachd ail</w>
+al ba</w>
+ail teachd</w>
+ai seach</w>
+s inneach</w>
+r oimhe</w>
+pr ì
+i r
+fai c</w>
+f ài
+ei lea
+dòi ghean</w>
+dhi ù</w>
+d ean</w>
+taisbean adh</w>
+mì neachadh</w>
+gl as
+bun ai
+bhu ann
+p ò
+mòr a</w>
+mhòr -
+h i
+feu chainn</w>
+dr agh</w>
+di o</w>
+co- dhiù</w>
+ch ar
+b uil
+a-ri thist</w>
+t ail</w>
+riochd achadh</w>
+lea mhn
+g abh</w>
+tòis eachadh</w>
+tuil leadh</w>
+phài rt</w>
+c a</w>
+bì dh</w>
+ar tai
+am annan</w>
+àiteach an</w>
+sol ar
+ro th
+mea sgachadh</w>
+fuasg ladh</w>
+fhai de</w>
+ear an</w>
+each as</w>
+ci dsin</w>
+can ar</w>
+ail teach</w>
+- pàir
+ìo san</w>
+èar ain
+thor adh</w>
+tarr aing</w>
+su sbaint</w>
+st o
+dr à
+d ath</w>
+d a</w>
+bi adh</w>
+ù lan</w>
+sili co
+s in
+ion ad</w>
+dh an</w>
+ati on</w>
+an as</w>
+òisi ch</w>
+t-saogh al</w>
+r eu
+gh ear
+eam annan</w>
+cl àr
+ch iad</w>
+sìmp lidh</w>
+riat anasan</w>
+p a</w>
+lea gan</w>
+inn l
+fh ur
+ach ail</w>
+a-ri amh</w>
+ùi r
+lei gh
+le o
+dea t
+b ai
+tr èan
+st oidh
+s eil</w>
+m an</w>
+l iost
+dhòi gh</w>
+deat amach</w>
+c air</w>
+bo g</w>
+a t</w>
+-l ìn</w>
+silico ne</w>
+ph àir
+lt ainn</w>
+iom adh</w>
+goi rea
+g as</w>
+ai bh
+tur as</w>
+til geadh</w>
+r uig
+or m</w>
+n eart</w>
+buann achdan</w>
+ain ne</w>
+àini g</w>
+teaghl ach</w>
+t adh</w>
+ionns aigh</w>
+f ad</w>
+e -
+dear bh</w>
+comharr an</w>
+ath adh</w>
+asg adh</w>
+st r
+ni ch</w>
+mo thachail</w>
+mhòr- chuid</w>
+mar g
+fui reach</w>
+feu ch</w>
+f èi
+eas achadh</w>
+cùr am</w>
+cl eachd</w>
+as achd</w>
+artai gi
+ai di
+ai ceann</w>
+adh air</w>
+t og
+spòr s</w>
+sp ior
+ni thean</w>
+mh ì
+h- eil</w>
+f or
+ear r
+c all</w>
+br ei
+ò gr
+ìo s</w>
+sgi lean</w>
+saothr achaidh</w>
+nàd arra</w>
+iongan tach</w>
+inbh e</w>
+chui reas</w>
+c ear
+baidh sag
+u inn
+st ru
+si ù
+lu ach</w>
+f oll
+dhi u
+dh ear
+co inneachadh</w>
+b in
+ad o
+t èarain
+t aghadh</w>
+stèi dh
+s pr
+s leamhn
+ro inn
+lèi r
+lea s</w>
+fao d</w>
+clui ch</w>
+c àr
+boirean nach</w>
+an t</w>
+an a</w>
+u n
+th ea
+pl ast
+o th
+leugh adh</w>
+leo tha</w>
+gh d
+ci a</w>
+c al
+bh liadh
+an d</w>
+t ru
+seas mhach</w>
+p oi
+o inne</w>
+gh abh
+fheu mas</w>
+dhiu bh</w>
+b eachd
+àir n
+tag radh</w>
+t asgaidh</w>
+phròis eas</w>
+k e
+foir fe</w>
+eas anta</w>
+conaltr adh</w>
+colt as</w>
+bh an</w>
+aith ris</w>
+ìomh aighean</w>
+st ad</w>
+phài ste</w>
+m ean</w>
+lea bh
+f all
+eòl ach</w>
+cru inn
+c ri
+b eachdan</w>
+ac lan</w>
+àran tan</w>
+s rea
+proif easanta</w>
+n u
+lèi r</w>
+choi mh
+al achd</w>
+ac </w>
+w </w>
+th aghadh</w>
+r è</w>
+pài gh
+ol a</w>
+iom chaidh</w>
+e l
+c aitheamh</w>
+boirean naich</w>
+bh uidh
+w i
+urr a</w>
+u bh
+tu b
+tr ì</w>
+stru c
+sg ead
+o s</w>
+ionnd adh</w>
+i chidh</w>
+foghl am</w>
+ei di
+eidi geach</w>
+chui di
+bea ga</w>
+òc as</w>
+v e</w>
+tuig se</w>
+lài thean</w>
+i the</w>
+f aic
+comh air
+cl ò
+ar m
+ap lac
+aoi s</w>
+ai sean</w>
+ù ghd
+tach ar
+t ò
+sh eòr
+mòr -ch
+m in
+dei seil</w>
+cu s</w>
+coi n</w>
+mho r</w>
+lì bhri
+inneal -
+ghluas adach</w>
+g ad</w>
+fi l
+f ri
+cò </w>
+chomp anaidh</w>
+bhi dio</w>
+ainm eil</w>
+à n
+t ior
+r as</w>
+mh ean</w>
+marg aidheachd</w>
+ea gal</w>
+dh eil</w>
+dh e
+ch ionn</w>
+bea th
+ainn each</w>
+ò n</w>
+àr na</w>
+t eann</w>
+oidh che</w>
+lt ean</w>
+g aol</w>
+fh iosrachadh</w>
+fh as
+eachd raidh</w>
+dr eu
+d àrna</w>
+cuid ichidh</w>
+aoi n</w>
+adhar tach</w>
+òr du
+è ine</w>
+toi l</w>
+to mh
+thui rt</w>
+t-saogh ail</w>
+t io
+rui th</w>
+og le</w>
+ll te</w>
+l te</w>
+gnìomh achd</w>
+ghabh as</w>
+feu mar</w>
+chui mh
+c k
+c as
+air teach</w>
+àil inn</w>
+st àilinn</w>
+seas mhachd</w>
+sao gh
+s aich</w>
+ri ch</w>
+làr ach
+fosg ailte</w>
+eal lach</w>
+ar i
+al ta</w>
+a z
+òrd te</w>
+ri m</w>
+ri bh</w>
+mòr-ch òrdte</w>
+mion -
+làrach -lìn</w>
+là th
+liost a</w>
+li chte</w>
+f òcas</w>
+earb sach</w>
+drà sta</w>
+- bhu
+saogh al</w>
+s li
+l oidhne</w>
+f io
+f a</w>
+eò th
+eal ain</w>
+ea ta</w>
+dh uil
+cum adh</w>
+c k</w>
+bh rosnachadh</w>
+b eu
+ast ar</w>
+èi st
+thor aidhean</w>
+sgaoi leadh</w>
+seas amh</w>
+plast aig</w>
+meadh anan</w>
+i ar
+fai sg</w>
+earsn achd</w>
+dor as</w>
+ch ead</w>
+ceu m</w>
+ad airean</w>
+ùr l
+àirn eis</w>
+th ai
+stèidh eachadh</w>
+m eidigeach</w>
+g eama</w>
+dh' fhaodadh</w>
+cunnar t</w>
+cru th</w>
+cho m
+b rosnachadh</w>
+èist eachd</w>
+tr ài
+t aran</w>
+stòr adh</w>
+stoidh le</w>
+st ài
+s an
+q u
+n ar</w>
+mol adh</w>
+m eas</w>
+go ogle</w>
+ch or
+c li
+artaigi l</w>
+ùr -
+ùi dh</w>
+à ladh</w>
+th ei
+si ubh
+rì ribh</w>
+mu ll
+mion aideach</w>
+m air
+lea st
+gl anaidh</w>
+foll aiseach</w>
+dro ch</w>
+dh ea
+d each</w>
+bunai teach</w>
+tai gh-
+t cheann</w>
+st ean</w>
+sh each
+phr ìomh</w>
+ob lach</w>
+mar gaidh</w>
+ion adail</w>
+dùth ch
+dhù nadh</w>
+dh à</w>
+chl ui
+an- dràsta</w>
+a- rìribh</w>
+òi dh
+ìomh aigh</w>
+s y
+oidh ir
+leigh eas</w>
+fhas a</w>
+dheal bhadh</w>
+dear bhadh</w>
+dealbh an</w>
+clui chead
+b à
+airt eachadh</w>
+-pàir ti
+tò mas</w>
+th àinig</w>
+r ài
+r aoin
+mh ol
+m ar-
+g ar</w>
+fh o
+f ei
+d s</w>
+cunn tas</w>
+ìo bh
+th ar</w>
+s al
+raoin tean</w>
+leu dachadh</w>
+l t</w>
+innt inneach</w>
+g eamannan</w>
+fèin- ghluasadach</w>
+freag airt</w>
+fh al
+dhì on</w>
+buidh nean</w>
+bhea g</w>
+àth air</w>
+th adh</w>
+siost aman</w>
+s eil
+r a
+mo thachadh</w>
+ghoi rid</w>
+g eal</w>
+fall ain</w>
+chuidi cheas</w>
+chomharr a</w>
+cap p
+òi n</w>
+ull achadh</w>
+thi ghinn</w>
+tai bh
+t eòth
+teòth achd</w>
+g ar
+fuasg laidhean</w>
+fh ars
+e l</w>
+dò chas</w>
+chù is</w>
+chean nach</w>
+capp ado
+cappado cia</w>
+beachd achadh</w>
+an aidhean</w>
+ìr inn</w>
+ài l</w>
+tuig sinn</w>
+suidh eachaidhean</w>
+sgoi l</w>
+sg ar
+seal ltainn</w>
+s lighe</w>
+s eann</w>
+là r</w>
+lei gidh</w>
+lea bhr
+k i
+dhea gh</w>
+cr aiceann</w>
+comp anaidh</w>
+ch eart</w>
+b ui
+b all</w>
+al ù
+v </w>
+t eachadh</w>
+s adh</w>
+oi fi
+luchd- obrach</w>
+li chean</w>
+eilea m
+dhe th</w>
+ainm eachadh</w>
+ail tean</w>
+ail l
+teicn eòlas</w>
+sa a</w>
+n ear
+l as
+gi ùlan</w>
+fhu asg
+f iosr
+cu lt
+bin ea
+bath ar</w>
+ar p
+tr aidi
+sgrìo bhadh</w>
+seò mar</w>
+r ath
+oi ll
+m saa</w>
+gh an</w>
+each an</w>
+ch ò
+c èi
+buann achd</w>
+b an
+alù man
+adhar tachadh</w>
+x i
+th uig
+th eil</w>
+tadh al</w>
+ph o
+m at
+lea m</w>
+i t
+fhà gail</w>
+dhear bhadh</w>
+còmh dach</w>
+cun g
+comharr achadh</w>
+adhbh aran</w>
+ùir d</w>
+àr t
+sàbh ailteachd</w>
+spòr sail</w>
+sol ais</w>
+sgud ail</w>
+s inn
+rann sachadh</w>
+phàir tean</w>
+o g</w>
+meadh an</w>
+iom radh</w>
+h er
+g adh</w>
+eacar saich</w>
+dù bhl
+dhuil ghead
+d athan</w>
+d aon
+b eachd</w>
+alùman um</w>
+ùghd arr
+toi lichte</w>
+tal amh</w>
+sgiob alta</w>
+s àr
+r aich</w>
+mo d
+m eu
+m annan</w>
+gl an</w>
+dèi dheil</w>
+dr athair</w>
+dh a-rìribh</w>
+cuimh ne</w>
+c e
+buidh eann</w>
+bh ad</w>
+ain s</w>
+ain e</w>
+èifeachd as</w>
+sgud al</w>
+riagh al
+pròis eac
+p oblach</w>
+mhar gaidh</w>
+lìbhri geadh</w>
+in te</w>
+gl anadh</w>
+ea gl
+dealbh aidh</w>
+cosg ais</w>
+c òrr</w>
+bu ailteach</w>
+ail l</w>
+ad al</w>
+sù b
+st ean
+st e
+soirbh eachail</w>
+so cair</w>
+sleamhn agan</w>
+r aichean</w>
+p e
+mull ach</w>
+mh eu
+m ag
+m achadh</w>
+lei r
+leabhr aichean</w>
+iarr tas</w>
+goirea san</w>
+foghl aim</w>
+eò nach</w>
+d eil</w>
+c an</w>
+sheach nadh</w>
+sh ol
+s de</w>
+ro- innl
+nàd ar</w>
+m or
+lea g</w>
+gr èine</w>
+g eas</w>
+f e
+f aidh
+ea con
+dùth aich</w>
+coi tcheann</w>
+ch all</w>
+c ar</w>
+b rosn
+ùr n
+òidh chead</w>
+ì s
+t-s lighe</w>
+t asgadh</w>
+t al</w>
+sgoi le</w>
+luchd achadh</w>
+l ìn</w>
+gh al
+fh uair</w>
+eal l
+dro mach</w>
+chu dromach</w>
+chr ìo
+cho thro
+bog sa</w>
+b òrd</w>
+aich ean
+ì gh</w>
+taisbean aidhean</w>
+spior adail</w>
+sg adh</w>
+s ei
+pr ògr
+mi lleadh</w>
+mal airt</w>
+gn è</w>
+g eal
+ea san</w>
+du bh</w>
+dhì th</w>
+cu sp
+co p
+cho inn
+ch àr
+cean gailte</w>
+c lu
+c eò
+aing eachd</w>
+tach airt</w>
+sao r</w>
+pr ìobh
+oi lean
+fhur tail</w>
+fh ad
+faic eallach</w>
+ean nan</w>
+cù is</w>
+clò -bhu
+chean gal</w>
+ap p</w>
+agh a</w>
+àrd- ùrl
+z </w>
+thea ghl
+th e
+th aich</w>
+tarr ain
+suidh e</w>
+sgrùd aidh</w>
+s aidh
+rui ghinn</w>
+m aiche</w>
+lei ghei
+leighei s</w>
+lean an</w>
+io sa</w>
+h o
+en t</w>
+cù </w>
+crei dei
+comhair le</w>
+chl ann</w>
+ch eu
+c àir
+baidhsag al</w>
+b ac
+a f
+- fhi
+th oi
+tei stean
+teaghl aich</w>
+t anach</w>
+seil bh</w>
+s -
+pi an</w>
+mhì neachadh</w>
+mh eadh
+mh a</w>
+m e</w>
+m a
+li ti
+g in
+eadar- nàiseanta</w>
+dhòi ghean</w>
+d aireachd</w>
+crìo ch</w>
+co l
+cai binea
+aon ais</w>
+air gi
+ai le</w>
+ùr achadh</w>
+tui tea
+trèan adh</w>
+tai s</w>
+t aing</w>
+sean an</w>
+rèi dh</w>
+riagh laidh</w>
+r abh
+gl ainne</w>
+ge t
+fiosr achaidh</w>
+f àil
+dèi dh</w>
+daon na</w>
+c àil</w>
+bho dhaig</w>
+bh òrd</w>
+bh eachdan</w>
+ao trom</w>
+aill se</w>
+' s</w>
+ùi lean</w>
+w o
+uinn ea
+u allach</w>
+t oir</w>
+stiùi ri
+s à
+ni ghead
+lài theil</w>
+là th</w>
+j o
+iom -fhi
+ghluas ad</w>
+fài leadh</w>
+dèi dea
+du al
+cleachd aidhean</w>
+ch rei
+cei thi
+aith neachadh</w>
+airgi d</w>
+ùi n</w>
+sh àbh
+sgeu lachd</w>
+l abh
+in o</w>
+h am
+ghl anadh</w>
+ei lean</w>
+e d</w>
+di a</w>
+cn c</w>
+chl oinne</w>
+b ag
+a v
+òi l</w>
+thr àth</w>
+thath ar</w>
+thai sbean
+t-s uidh
+t eir
+t ainn</w>
+sn eachd</w>
+si bh</w>
+sh là
+riu t</w>
+rann s
+pro to
+n ar
+lu s</w>
+ion adan</w>
+i chte</w>
+gr èi
+gh r
+fà gail</w>
+f arp
+cù m</w>
+crìo ch
+cri dhe</w>
+bh oirean
+ar achadh</w>
+aith ni
+ai </w>
+ìs le</w>
+èi s</w>
+su aichean
+sol as</w>
+p ac
+oidh ni
+mol aidhean</w>
+lìo nadh</w>
+l am
+l achadh</w>
+iom airt</w>
+inn eas</w>
+ing eal
+gnàth aichte</w>
+fhuasg ladh</w>
+feum ail</w>
+earb sa</w>
+cn ap
+chomharr achadh</w>
+c as</w>
+bhuidh eann</w>
+ùrn aigh</w>
+èi g
+u s</w>
+th is</w>
+th all</w>
+te r
+tai lt</w>
+siù car</w>
+sinn eachd</w>
+si a</w>
+seu daireachd</w>
+p àrantan</w>
+oi d</w>
+obr achaidh</w>
+lean as</w>
+g aichean</w>
+ei r</w>
+dreu chd</w>
+de r</w>
+cudro maiche</w>
+crei dea
+bath ar-
+am ei
+ai m
+achd ach</w>
+ì de</w>
+tur asachd</w>
+th arr
+st òr</w>
+sl ain
+shuidh eachadh</w>
+sh eas
+s earan</w>
+s ab
+r an</w>
+p or
+mar bh</w>
+h- alba</w>
+g ean</w>
+fh or
+fh ac
+fac lan</w>
+eu slain
+ean nach</w>
+c à
+a te</w>
+àrd- inbhe</w>
+tèarain teachd</w>
+t y
+sgrùd aidhean</w>
+s am
+pài p
+gal ar</w>
+fio dha</w>
+fh às</w>
+f on</w>
+ead air</w>
+do tair</w>
+chru inneachadh</w>
+bri seadh</w>
+bo dhaig</w>
+bhu aidh</w>
+b an</w>
+air m</w>
+a y
+uair eannan</w>
+u mha</w>
+u airean</w>
+ti ch</w>
+te th</w>
+t ù
+t lachd</w>
+struc tar</w>
+sh ò
+seal laidhean</w>
+s eachd
+s aidh</w>
+p ean
+p ar
+mh air
+lei nn</w>
+l aid</w>
+ionns achaidh</w>
+grèi m</w>
+foi s</w>
+fh ìrinn</w>
+fh reag
+eas ach</w>
+do mhainn</w>
+dh io
+cu airt</w>
+cor p</w>
+chl eachd
+bh ean</w>
+b òidhchead</w>
+ar ach</w>
+ai c</w>
+òc ail</w>
+y ou
+th òisich</w>
+th ur
+te n
+tai geach</w>
+tag raidhean</w>
+t òisich</w>
+sp èis</w>
+lu ach
+iost am</w>
+ion mh
+gi lte</w>
+fho sg
+eas achaidh</w>
+di this</w>
+dei readh</w>
+dear bh
+ch ao
+ceithi r</w>
+cei mi
+bhliadh na</w>
+bh lan</w>
+b às</w>
+az on</w>
+am azon</w>
+aithni chte</w>
+aith e</w>
+èi th
+è agha</w>
+àir e</w>
+traidi seanta</w>
+ti c</w>
+tharr aing</w>
+thaisbean adh</w>
+th ag
+te r</w>
+sru thadh</w>
+sgead achadh</w>
+roth aireachd</w>
+roinn ean</w>
+r ad
+oidhni chean</w>
+lìo nr
+leabh ar</w>
+lagh ail</w>
+ghnìomh ach
+fhal bh</w>
+fh ear
+eir eachdail</w>
+eacar saichean</w>
+dùbhl ain</w>
+dr agh
+dh achaigh</w>
+coi lean
+cas ino</w>
+c s</w>
+bui l</w>
+aich idh</w>
+òrdu gh</w>
+tuitea m</w>
+thuig sinn</w>
+tadh ail</w>
+t òcail</w>
+spr a
+sin gilte</w>
+s ear
+ri gh</w>
+r òin</w>
+pài sde</w>
+prì sean</w>
+oir nn</w>
+ni a</w>
+mi l
+mh eas</w>
+leant ainneach</w>
+cru inne</w>
+chò mh
+chi dsin</w>
+ch ainnean</w>
+ceu mannan</w>
+c en
+bu n-
+br ìgh</w>
+bh aidh
+aon aichte</w>
+ann sa</w>
+am asan</w>
+aith ne</w>
+aist </w>
+air -
+ùi re</w>
+ì nean</w>
+tòis eachaidh</w>
+tachar tasan</w>
+suidh ichte</w>
+st àladh</w>
+r ù
+r an
+pàigh eadh</w>
+nighead aireachd</w>
+làimh e</w>
+li p
+ionn sg
+iom-fhi llte</w>
+h e
+glas raich</w>
+ghnìomh achd</w>
+fu ar</w>
+fal a</w>
+f au
+deal bh</w>
+d ìomh
+d sea
+cèi ll</w>
+co- dhùnadh</w>
+car b
+c òi
+c ead
+bh la</w>
+bh aile</w>
+an t
+adh an</w>
+t yp
+t ionnsg
+t ionndadh</w>
+solar aiche</w>
+sgaoi l</w>
+s ear</w>
+luach mhor</w>
+lei geas</w>
+inn eil</w>
+h- àrd</w>
+fh ear</w>
+fh aireachd
+fal t</w>
+f eadhainn</w>
+deo than</w>
+cr on</w>
+coi reach</w>
+cl as
+ch ai
+c àite</w>
+bhuann achdan</w>
+b ur
+b aidh</w>
+atharr achaidhean</w>
+al i
+al aidh</w>
+al aichean</w>
+- t
+u r</w>
+trài gh</w>
+taibh se</w>
+t airean</w>
+riaghal tas</w>
+riagh ailtean</w>
+ranns achaidh</w>
+p es</w>
+làr ach</w>
+lt air</w>
+leas achaidh</w>
+gnìomhach asan</w>
+ei nn
+bhi deothan</w>
+aidh -
+àrd-ùrl ar</w>
+ài ch
+th eamh</w>
+t at
+sìo na</w>
+su athadh</w>
+st arra</w>
+riu tha</w>
+prìobh aideach</w>
+pl an
+ph i
+p ìosan</w>
+mh ann</w>
+least anas</w>
+fil m</w>
+fh ìo
+f aigh
+dh aibh
+dhaibh san</w>
+de r
+cru inneachadh</w>
+cluichead airean</w>
+cl o
+c àr</w>
+c eàr
+ar a</w>
+an ail</w>
+you tub
+thu g
+th òis
+tarrain geach</w>
+tag h</w>
+st ains</w>
+sgar adh</w>
+p ol
+obr aichean</w>
+neach- cleachdaidh</w>
+n ail</w>
+mi ann</w>
+m b
+m ac
+leò mhann</w>
+lean n</w>
+l -
+h- innealan</w>
+gh àidhlig</w>
+fi r</w>
+fal amh</w>
+fad -
+eòl aichean</w>
+er s</w>
+eas -
+e e
+duil leag</w>
+dhio far</w>
+deal ain</w>
+crei deas</w>
+com -pàirti
+car ac
+b lo
+ath- chu
+aplac aid</w>
+an ti
+ù th</w>
+à thachadh</w>
+youtub e</w>
+u amh
+th ear</w>
+t-suidh eachadh</w>
+smaoin ich</w>
+s o-
+s achd</w>
+prì s</w>
+ni ghe</w>
+n aidhean</w>
+m s</w>
+h- ìosal</w>
+gluas adan</w>
+fhars aingeachd</w>
+ear achd</w>
+ean an</w>
+dì th</w>
+dèili gidh</w>
+dèidea gan</w>
+dh lac
+cui ridh</w>
+creidei s</w>
+ceò l</w>
+br èagha</w>
+amh ar
+ail t</w>
+ò l</w>
+èi d
+u l
+thòis eachadh</w>
+th eal
+th ach</w>
+t inneas</w>
+sh u
+s anta</w>
+r la</w>
+pò sta</w>
+proto typ
+phài gh
+phròis eac
+oilean aich</w>
+là mhan</w>
+lea baidh</w>
+dòi gh-
+do -
+cho mhair
+cei stean</w>
+b ro
+b rea
+an g</w>
+an dr
+amei reag
+adh ar</w>
+ùd ar</w>
+àrt aidh</w>
+theaghl ach</w>
+th à</w>
+sg ì
+samh ail</w>
+s s</w>
+s mu
+ro l
+rabh adh</w>
+p s</w>
+p asg
+mea san</w>
+mea can
+m ài
+m eil
+l le</w>
+l in
+l aibh</w>
+g airean</w>
+eirbhei s</w>
+eacon amach</w>
+dài mhean</w>
+dh èan
+dh ro
+cui dh
+cru thachail</w>
+cinn easachadh</w>
+ch ùisean</w>
+ch ù</w>
+c ead</w>
+buil l</w>
+brei th
+ball a</w>
+ò ga</w>
+w n</w>
+tr àth</w>
+th abhann</w>
+sàr -
+su p
+st aid</w>
+sru th</w>
+si l
+sh i
+saidh ean
+p an
+oidhir p</w>
+near tachadh</w>
+mòr -
+m ìosan</w>
+m ean
+m ad</w>
+li a</w>
+l inn</w>
+l ain</w>
+gr a
+gn èith
+gl aichean</w>
+get ty
+g lu
+fh oill
+dor cha</w>
+d sinn</w>
+cuidh teas</w>
+cr ì
+chunn aic</w>
+ch ùr
+car aidean</w>
+c ì
+andr oid</w>
+aid eachd</w>
+a '
+ò sta</w>
+v e
+tu ath</w>
+tri fu
+thach air</w>
+teag asg</w>
+te ri
+shlà inte</w>
+sao r-
+pl ana</w>
+mo n
+mar i
+ll ean</w>
+lea gh
+in geach</w>
+goi rid</w>
+ghei bh
+gear radh</w>
+fhad a</w>
+eòl asan</w>
+eisi meil
+eileam aidean</w>
+eagl ais</w>
+cosg aisean</w>
+cl àr</w>
+ch adh</w>
+cen trifu
+brei th</w>
+b io
+aplac aidean</w>
+aisl ingeach</w>
+airt eachaidh</w>
+àich eil</w>
+t-s iostam</w>
+sy n
+stài tean</w>
+srea th</w>
+sn adh</w>
+si dh</w>
+seò m
+se r</w>
+ruig sinneachd</w>
+ruig sinneach</w>
+r ionn
+oir re</w>
+mion- fhiosrachadh</w>
+luchd- tadhail</w>
+lip sti
+l ui
+ion gn
+iom a-
+gnìomh ach</w>
+g s</w>
+g ain
+g abh
+fu aim</w>
+faod adh</w>
+e le
+dù bhlan</w>
+deal anach</w>
+cù mhn
+comh fhurtail</w>
+coimh earsnachd</w>
+coi meas</w>
+chd an</w>
+c o</w>
+bo bhla</w>
+beath achaidh</w>
+ar t</w>
+an ais</w>
+aireachd an</w>
+- d</w>
+ùi r</w>
+ìo gh
+w in
+ui le
+tèarain te</w>
+th og
+th ionndadh</w>
+st aoin</w>
+solar aichean</w>
+si ab
+sh amh
+s oi
+r eachd</w>
+mi cro
+mi chean</w>
+mea tailt</w>
+mar- thà</w>
+làth air</w>
+luchd- saothrachaidh</w>
+leu gh</w>
+labh airt</w>
+her pes</w>
+gh eachd</w>
+g ro
+fui rich</w>
+fi l</w>
+fhìo r</w>
+eòl ais</w>
+eadar-dheal achadh</w>
+dùthch annan</w>
+dh eadh</w>
+deo ch</w>
+d èan
+càir deil</w>
+cuimh nich</w>
+ch aitheamh</w>
+ch ail</w>
+bl as</w>
+beò th
+bathar- bog</w>
+b acadh</w>
+ain tean</w>
+ac l
+èifeachd aiche</w>
+w or
+uinnea gan</w>
+uair eadair</w>
+u aine</w>
+ti n</w>
+tar aidh</w>
+t ean
+siubh al</w>
+siab ann</w>
+prògr am</w>
+phàigh eadh</w>
+o p
+mp iu
+mh ion
+mar a</w>
+le s</w>
+iongn adh</w>
+i dir</w>
+gluas adach</w>
+ghnìomhach asan</w>
+fhi l
+dsea tach</w>
+do na</w>
+dh' fhaod
+d òr
+comp anaidhean</w>
+coi seachd</w>
+choimh earsnachd</w>
+chlui ch</w>
+cheu m</w>
+ch ei
+br io
+bo tail</w>
+bliadh naichean</w>
+bhr and</w>
+bai le</w>
+òi r
+ìo sa</w>
+w s</w>
+tur ais</w>
+th ìde</w>
+t è</w>
+smu aintean</w>
+p ùdar</w>
+oi d
+neach- dèanamh</w>
+nar d</w>
+n eachd</w>
+n aoi
+mi se</w>
+mheadh an</w>
+meas adh</w>
+lìonr a</w>
+lagh a</w>
+iom airtean</w>
+i cheas</w>
+ghl acadh</w>
+faidh le</w>
+f li
+euslain tich</w>
+ei n
+ea taichean</w>
+cunnar tach</w>
+co inn
+chl àr
+ch an
+c ionn</w>
+bog saichean</w>
+beu rla</w>
+bac teri
+an achd</w>
+am e
+-t à</w>
+ùr- ghn
+uamh asach</w>
+tai ch</w>
+tachar tas</w>
+st -d</w>
+sheòr sa</w>
+seach aidh</w>
+s k
+rèi teachadh</w>
+lipsti ck</w>
+ge -tà</w>
+g orm</w>
+fàil te</w>
+fi aclan</w>
+ei m</w>
+deu chainnean</w>
+chao chail</w>
+c eàrr</w>
+c adal</w>
+bhri seadh</w>
+bh e
+b làth</w>
+ao bhan</w>
+aith ead</w>
+ai sg</w>
+adh -
+a h
+thag raidhean</w>
+th o
+t an
+stài t</w>
+sp à
+siubh ail</w>
+shàbh aladh</w>
+sh ealladh</w>
+sgoi ltean</w>
+ru s</w>
+ph lan
+p ìos</w>
+oil thi
+n eònach</w>
+mhi ch</w>
+mhea san</w>
+l agh</w>
+ham st
+gear raidh</w>
+ean chainn</w>
+dr aibh
+dh ìo
+dh eachd</w>
+dh ail</w>
+d ri
+creidea mh</w>
+cothro man</w>
+co nn
+chu mas</w>
+cean glaichean</w>
+bhliadh naichean</w>
+bh og
+b àr
+b at
+ast rài
+ari es</w>
+aidh- leigheis</w>
+è am</w>
+tior am</w>
+tei ne</w>
+teachd aiche</w>
+t à
+sli ghean</w>
+sl à
+si s</w>
+sgrìobh aidh</w>
+proif ei
+pr ac
+oir bh</w>
+ne o</w>
+n aidheachd</w>
+mh eud</w>
+meacan aigeach</w>
+m -
+ll a</w>
+li n</w>
+li geadh</w>
+j et</w>
+g o</w>
+fu lan
+foi ll
+fei se</w>
+f òn</w>
+eachd r
+ea gr
+ea g
+e s
+d aithead</w>
+d a
+còi g</w>
+cu airteachadh</w>
+crì ch</w>
+chu m
+caibinea t</w>
+bh ruadar</w>
+astrài lia</w>
+arm achd</w>
+aon tachadh</w>
+aoi gheachd</w>
+a h</w>
+ùr- no
+ùr-no dha</w>
+ù than</w>
+àirea mhan</w>
+tru ail
+tr a
+tomh as</w>
+thug ainn</w>
+thach ras</w>
+tea c
+sùb ailte</w>
+stòr aidh</w>
+sheòr saichean</w>
+sgì th</w>
+sg ò
+sab aid</w>
+s ui
+r achd</w>
+ph àrantan</w>
+ob air-
+o k</w>
+min i
+mhi lleadh</w>
+m iosa</w>
+m as
+lu san</w>
+in bhi
+h- iomlan</w>
+fhear tan</w>
+fh ìn</w>
+fau c
+fauc et</w>
+f ast
+ean n
+duil leagan</w>
+dr each</w>
+dhuilghead asan</w>
+cult ar</w>
+cl oinne</w>
+c aichean</w>
+bhr ei
+aidh eil</w>
+ag aibh</w>
+a e
+ù lain</w>
+tag raidh</w>
+tag an</w>
+t-s eirbheis</w>
+t ùr</w>
+t airg
+shuidh eachaidhean</w>
+s ine</w>
+ro ghn
+pròiseac t</w>
+pr ìomh
+pol y
+pl ann
+ph u
+p ean</w>
+lor gas</w>
+lo sgadh</w>
+li gh
+h yp
+h u
+gh abh</w>
+fr eu
+f eart</w>
+ele c
+dhù naidhean</w>
+dh èi
+cù l</w>
+chui dea
+cal i
+bh al
+b ùird</w>
+an- starra</w>
+òrdu ghan</w>
+èi righ</w>
+v er
+ui mhi
+uimhi r</w>
+tù sail</w>
+tru inn
+tra faic</w>
+tr iob
+toi l
+tog alaichean</w>
+th aichean</w>
+teag amh</w>
+t ì</w>
+stòr an</w>
+sto c</w>
+sl o
+sl abh
+s h</w>
+ro man
+pài ste</w>
+poi leas
+phr ògr
+p e</w>
+oir e</w>
+oidhir pean</w>
+nn d</w>
+mol ltair</w>
+mheu dachadh</w>
+mhea sgachadh</w>
+m è
+m oi
+lèir sinneach</w>
+luchd- turais</w>
+inn te</w>
+i m
+h- èifeachdach</w>
+h y
+gr à
+gnàth ach</w>
+gn i
+ghi ùlan</w>
+ghear radh</w>
+g eir</w>
+g ear</w>
+g am
+fri theal
+fo -
+fhosg ladh</w>
+fhoill seachadh</w>
+f l
+f eachd</w>
+f a-n
+fa-n ear</w>
+eachdr aidheil</w>
+dùth cha</w>
+dù mh
+dhu ine</w>
+dh reu
+d lùth</w>
+cr ìos
+com asan</w>
+chunn tas</w>
+chuidea m</w>
+chu sp
+ch lu
+c ao
+c ab
+br ui
+bhl aichean</w>
+be airteach</w>
+ar achaidh</w>
+aist e</w>
+ai thi
+ùi sg</w>
+win do
+v en
+urr ach</w>
+uil l</w>
+thur as</w>
+thi l
+th io
+tal mhainn</w>
+t inn</w>
+t aiche</w>
+sàr- mhath</w>
+sol ar</w>
+shò nraichte</w>
+sgeu l
+rath ad</w>
+r ò
+r ìogh
+r am
+prac taigeach</w>
+oif is</w>
+ni ghean</w>
+n na</w>
+mi sneachd</w>
+làth aireachd</w>
+lu aithe</w>
+lean nan</w>
+k in
+in st
+gheibh ear</w>
+fèi thean</w>
+for tanach</w>
+fi acl
+fhur tachd</w>
+fhi aclan</w>
+fhi ach</w>
+fhaireachd ainn</w>
+f t</w>
+di dseatach</w>
+dhuilghead as</w>
+dhi </w>
+d y
+cung aidhean</w>
+cui r
+chu mh
+chomp anach</w>
+chleachd as</w>
+ch àileachd</w>
+ch air</w>
+b air</w>
+ast agan</w>
+aigh sti
+ò g</w>
+àran t</w>
+ài dheal
+teistean as</w>
+tai ghe</w>
+t ap
+suaichean tas</w>
+shol ar
+sh eal
+sh ao
+seò mar-
+saothr achadh</w>
+samh lachadh</w>
+reu santa</w>
+pò saidh</w>
+pàigh idh</w>
+o f</w>
+nàd urrach</w>
+neo- fh
+neo- eisimeil
+n a
+le n
+l each</w>
+iom ag
+ghnìomh ach</w>
+gh a</w>
+gear an</w>
+fhil m</w>
+fei theamh</w>
+f ì
+f aidh</w>
+earsn achdan</w>
+eal achd</w>
+eal ach</w>
+eadar- lìn</w>
+d aich</w>
+cà nan</w>
+cusp air</w>
+cuimh neachadh</w>
+cu r-
+ci ùil</w>
+ci all</w>
+chrìo ch
+chomp anaidhean</w>
+cho- roinn</w>
+ch e
+c am
+bà ta</w>
+bhuidh nean</w>
+ban ca</w>
+b ol
+ath- aithris</w>
+am a</w>
+ain gn
+ain ean</w>
+ail ti
+ail ean</w>
+aidh e</w>
+achd ail</w>
+è adhar</w>
+àn ain</w>
+windo ws</w>
+tionnsg ain</w>
+thi chean</w>
+teag aisg</w>
+taigh- tasgaidh</w>
+t-s eann</w>
+t àth
+t eil</w>
+str ì</w>
+stiùi ridh</w>
+sl aodach</w>
+sg o
+seal bh
+saor- làithean</w>
+rea th</w>
+pu ingean</w>
+pròiseac tan</w>
+pr ionns
+nu adh
+no chd</w>
+n ai
+mì- fhor
+mal airteach</w>
+làr aich</w>
+lài di
+k s</w>
+ionns aigh
+ionmh ais</w>
+ingeal achadh</w>
+h- ùine</w>
+gh in
+fèi the</w>
+fr an
+e x
+cumh achdach</w>
+co- ion
+co faidh</w>
+cinn easachaidh</w>
+chl o
+ch òrd
+ch ri
+buidh ne</w>
+bo nn</w>
+bhoirean naich</w>
+bh à
+beòth ail</w>
+b or
+b ar
+ath- nuadh
+aoi l</w>
+air t-
+ùghdarr asan</w>
+thoi seach</w>
+th achaidh</w>
+t am
+su n
+st ealladh</w>
+sp o
+sgrìobh ainnean</w>
+sgeul achdan</w>
+sg riu
+seòr saichean</w>
+s m</w>
+rea san</w>
+ph eata</w>
+p à
+p in
+p eata</w>
+oilthi gh</w>
+og y</w>
+mè inn
+mh eal
+mean m
+mac -
+m àthair</w>
+luchd- leantainn</w>
+le r</w>
+inneal achadh</w>
+in sti
+in i
+i as
+ghear r</w>
+gh eama</w>
+ge ni
+fu n
+foir m
+fh ios</w>
+fear ainn</w>
+f lo
+du bai
+dubai </w>
+di an</w>
+dh eu
+cumh achan</w>
+conaltr aidh</w>
+comharr aidhean</w>
+chom -pàirti
+cho snadh</w>
+chlui chead
+ch ear
+ceimi geach</w>
+c ùi
+breith neachadh</w>
+bo bhlaichean</w>
+b ainne</w>
+ath r
+as ail</w>
+aith ghearr</w>
+air idh</w>
+adhar tas</w>
+a k
+òi ge</w>
+èig inn</w>
+è adhair</w>
+àbhaist </w>
+z o
+urr am</w>
+ui rea
+trèan aidh</w>
+toil eachas</w>
+ti lleadh</w>
+t ì
+t o</w>
+st àite</w>
+sgriu bha</w>
+s ùilean</w>
+ro-innl eachd</w>
+r sa</w>
+r am</w>
+pac aidh</w>
+p acadh</w>
+or e</w>
+mheal tainn</w>
+m ent</w>
+m aoin
+m ad
+li ù
+lea r</w>
+ionnd aidh</w>
+h- àiteachan</w>
+gra fai
+gh ean-
+gh eamannan</w>
+fr ag
+fh ri
+fac al</w>
+einn sean</w>
+eas adh</w>
+earr ann</w>
+e d
+dìo chuimh
+du ais</w>
+dr aoi
+cunnar tan</w>
+cung aidh-leigheis</w>
+crei dsinn</w>
+co- chòrd
+cluichead air</w>
+clui che</w>
+chòmh dach</w>
+chru aidh</w>
+chor p</w>
+cho mas</w>
+chlo inn</w>
+carac tar</w>
+c òrd
+bun t
+bhaidh c</w>
+bacteri a</w>
+b adh</w>
+ar ail</w>
+ap p
+aon -
+aoi ghean</w>
+an tachd</w>
+al le
+a qu
+òr aichean</w>
+èi r
+wo o
+urr ainn
+tr oimhe</w>
+tomh ais</w>
+tio dhlac
+ti ugh</w>
+ti d
+th er
+tai n</w>
+t is</w>
+sn og</w>
+sgò than</w>
+sgead achaidh</w>
+sea ta</w>
+s cor
+rad i
+p v
+p la
+meadh anach</w>
+mac- meanm
+lèir sinn</w>
+luchd- èisteachd</w>
+leò n</w>
+lean ab
+l achd
+insti ti
+g àire</w>
+g aid</w>
+f ìr
+f uil
+eu ro
+e t
+e c
+dhèan ta</w>
+dear g</w>
+d y</w>
+d eònach</w>
+còmh dhail</w>
+cusp airean</w>
+cothro mach</w>
+char aidean</w>
+ceu d
+c at
+bunt ainneach</w>
+buann achdail</w>
+bhea thaichean</w>
+bh eu
+bat ar
+at aidh</w>
+ar e</w>
+all an</w>
+ach ais</w>
+ùr-ghn àth
+ùr aichean</w>
+ùi d</w>
+w at
+tub aist</w>
+tu ath
+teachd aireachd</w>
+t- seòrsa</w>
+t reas</w>
+t ars
+sùb ailteachd</w>
+syn the
+sh eirbhei
+sg te</w>
+sear bh
+seal laidh</w>
+san asachd</w>
+saidhean s</w>
+ri n</w>
+pv c</w>
+ph oi
+p p
+p an</w>
+oi n</w>
+o r</w>
+o m</w>
+nà mh
+n ap
+n ame
+mì-fhor tanach</w>
+mpiu tair</w>
+mo dhan</w>
+làimh seachaidh</w>
+làidi re</w>
+luchd- dèiligidh</w>
+leò n
+le d</w>
+l ann</w>
+inneal- glanaidh</w>
+gnèith easach</w>
+ghi d
+g airm</w>
+fosg ladh</w>
+feachd an</w>
+eòl aiche</w>
+eu -
+eachd ain</w>
+cuid ich</w>
+cruinn eachaidh</w>
+com -pàir
+coilean ta</w>
+co- th
+clàr adh</w>
+clo wn</w>
+ci ty</w>
+chor porra</w>
+ch à
+cean n-
+br an
+bi leagan</w>
+bhu aladh</w>
+bhr uidhinn</w>
+bho g</w>
+bhi adh</w>
+bh ath
+ball achan</w>
+b y
+aigh e</w>
+òr dachadh</w>
+àidheal tachd</w>
+tior m
+ti on</w>
+ti geach</w>
+tean nachadh</w>
+teac sa</w>
+tars ainn</w>
+t- seòmar</w>
+t ana</w>
+t ab
+st à
+sl io
+sheirbhei sean</w>
+se tin</w>
+rea gr
+re oth
+prionns ap
+phròiseac t</w>
+ph ears
+or g
+mion- sgrùdadh</w>
+mh àthair</w>
+meu dachadh</w>
+m on</w>
+m eall
+meall ta</w>
+lù tha</w>
+lor gar</w>
+liti r</w>
+lea ran</w>
+io tagan</w>
+inn is</w>
+in te
+iarr tasan</w>
+iar ainn</w>
+i n</w>
+gn oth
+ghl as
+gain mhich</w>
+g io
+fi ù</w>
+fi setin</w>
+fi r
+fheu mar</w>
+fac e
+eileam aid</w>
+eag allach</w>
+dì -
+dreu chdan</w>
+deal as</w>
+d ao
+cò d</w>
+cò c
+cunn tasan</w>
+cui readh</w>
+crìoch nachadh</w>
+crìoch n
+cothro machadh</w>
+com-pàirti chean</w>
+clò-bhu aladh</w>
+cean gail</w>
+c y
+c ean</w>
+c aid</w>
+buidh e</w>
+bu aladh</w>
+brea gha</w>
+bh an
+baidh c</w>
+b er</w>
+as achadh</w>
+aim si
+ai se</w>
+ac e</w>
+òi fil</w>
+ò </w>
+v an
+urrainn ear</w>
+tr oimh
+tr oi
+teachd aireachdan</w>
+teach as</w>
+te le
+tairg se</w>
+t- aislingeach</w>
+stiùiri che</w>
+st am
+soirbh eachas</w>
+sh ìo
+scor pi
+scorpi o</w>
+s w
+ru th</w>
+r ac
+pà tr
+phr ì
+pasg an</w>
+oifi geil</w>
+mài ri</w>
+mion aid</w>
+mho thachadh</w>
+mag ne
+m aoin</w>
+m ac</w>
+lì on</w>
+li dhean</w>
+leir ean</w>
+least anasan</w>
+l ann
+it eal
+inn teach</w>
+inbhi ch</w>
+inbh each</w>
+hyp no
+hamst air</w>
+gl èi
+gar bh</w>
+g eàr
+fu arachaidh</w>
+fiacl aireachd</w>
+f ò
+dòigh- obrach</w>
+dragh ail</w>
+d eas
+còmh radh</w>
+clàr -
+clas aigeach</w>
+chrìo ch</w>
+chru thaich</w>
+ch ol
+c ation</w>
+bu aidhean</w>
+br ò
+bhuann achd</w>
+bhoirean nach</w>
+baidhsag alan</w>
+bai liù
+b ò
+b eann
+aithi sg</w>
+ag ram</w>
+ad ain</w>
+abh al</w>
+- sh
+èid eadh</w>
+àrd a</w>
+ài th
+vi r
+tr ang</w>
+ti g</w>
+tho mh
+th each</w>
+t-s amh
+t ar-
+sgeu l</w>
+sgaoi lidh</w>
+sg ri
+sgri on</w>
+ri anachd</w>
+r s</w>
+po st-d</w>
+pean t</w>
+p ui
+no bh
+neo-eisimeil each</w>
+mi llean</w>
+mhol aidhean</w>
+mhol adh</w>
+mat am
+ll achd</w>
+li tr
+l oid
+iu s</w>
+ionnsaigh each</w>
+iar r</w>
+gr àdh</w>
+g àr
+g ai
+fuil t</w>
+fh all
+f ionn
+f aire</w>
+eòr pa</w>
+eil bhei
+eilbhei s</w>
+ear achdan</w>
+e n</w>
+e a</w>
+dragh an</w>
+dheal bh
+dh' fh
+deal asach</w>
+cùmhn ant</w>
+càr adh</w>
+cumh aichean</w>
+cui bh
+cu airteachaidh</w>
+cro nail</w>
+coi r
+co- dhùnaidhean</w>
+chu lt
+chr aiceann</w>
+choinn icheas</w>
+char aid</w>
+ch eadh</w>
+bran da</w>
+br a</w>
+bhal bh
+at ur
+as -
+ar tasan</w>
+am aid</w>
+am -
+all o
+all achd</w>
+air c</w>
+aingn eachadh</w>
+aich ean-
+ùghdarr as</w>
+to ur</w>
+thomh as</w>
+thei dean</w>
+teaghl aichean</w>
+teachd aichean</w>
+t ionndaidh</w>
+t bh</w>
+sò nr
+soil leir
+soi thichean</w>
+slio tan</w>
+sin c</w>
+sh lighe</w>
+sgr ios</w>
+sgr io
+sgo inneil</w>
+roman sach</w>
+ro- innse</w>
+rionn ag</w>
+reagr as</w>
+rea dh
+pròis easan</w>
+plan aichean</w>
+ph ò
+o ri
+mì ltean</w>
+leu m</w>
+l ar</w>
+inneal achaidh</w>
+hi p</w>
+gi ull
+ghoi reasan</w>
+ghn àthachadh</w>
+ge s</w>
+fulan g</w>
+for nia</w>
+foi ghid
+fhreag airt</w>
+fh reagras</w>
+faigh neachd</w>
+elec tro
+eisimp leirean</w>
+ea sg
+dìomh air</w>
+dhro gaichean</w>
+dh r
+dh leastanas</w>
+d ath
+cui m
+chàr adh</w>
+chui deigin</w>
+cho sg
+cali fornia</w>
+caibinea tan</w>
+c eal
+c asan</w>
+bo ok</w>
+bi adhan</w>
+bh ìo
+bh i</w>
+bh -
+aon ta</w>
+ac ad
+a frag
+ùr-ghnàth ach</w>
+v er</w>
+u èi
+tu air
+tog alach</w>
+ti ve</w>
+thil geil</w>
+th agh
+te n</w>
+tai seachd</w>
+t- àm</w>
+t aca</w>
+t a
+spior ad</w>
+soirbh eachadh</w>
+sh on</w>
+ru gadh</w>
+rath aid</w>
+r achadh</w>
+por tag
+ph àrtaidh</w>
+obr aich</w>
+nàd arrach</w>
+ne o
+n aidh
+me òr
+mair eannach</w>
+là mh</w>
+luchd- reic</w>
+li ghi
+lachd mhor</w>
+l y
+iom ad
+inn i
+iar ann</w>
+i d</w>
+h- ìrean</w>
+gio llachd</w>
+gal airean</w>
+g am</w>
+fr èam</w>
+fil michean</w>
+fhac taraidh</w>
+fh r
+fad- ùine</w>
+f le
+eilea r</w>
+do er</w>
+di e</w>
+dhu bh</w>
+dh' fheumas</w>
+de oin</w>
+cunn tach
+cum aidhean</w>
+cru inn</w>
+cr athadh</w>
+co- chomhair
+cnap an-starra</w>
+clò </w>
+chomharr adh</w>
+ch ro
+cei st</w>
+c òraichean</w>
+c a
+bh rosn
+bh aidh</w>
+beath aichean</w>
+b oir
+ath- sgrùdadh</w>
+an- aghaidh</w>
+an tan</w>
+amh airc</w>
+am al
+am aidh</w>
+ain ge</w>
+ain deoin</w>
+ae ro
+ad aich</w>
+ad -
+ù lt
+èig inneach</w>
+èi sg</w>
+àir dean</w>
+yp e</w>
+u d</w>
+u abh
+thea g
+thagh as</w>
+te -
+tam ain</w>
+t- àite</w>
+t rea
+t ain
+sù gh</w>
+sìo l</w>
+struc taran</w>
+st in
+sl ach</w>
+sk ype</w>
+sh ì
+sgaoi lte</w>
+sg ìrean</w>
+sao rsa</w>
+s èid</w>
+s na</w>
+ri ar
+ram adan</w>
+ra y</w>
+r aca</w>
+portag al</w>
+p ri
+p at
+n oll
+n ao
+mì -ch
+mo tair</w>
+mh al
+m ìos</w>
+m ap
+m aighsti
+là n-
+luchd- seilbh</w>
+lu agh</w>
+la ser</w>
+l eachadh</w>
+ionns aich</w>
+io cas</w>
+inst agram</w>
+h- amasan</w>
+ghnìomh an</w>
+ghear na</w>
+geàr r-
+g leann</w>
+g achadh</w>
+fi achan</w>
+fe òil</w>
+farp ais</w>
+fao chadh</w>
+eu r</w>
+dù nadh</w>
+dhù th
+dheal bhan</w>
+dh'fhaod as</w>
+dh ìreach</w>
+dh ài
+d leastanas</w>
+cù bhr
+cum aidh</w>
+cu r
+comharr a</w>
+coi s</w>
+clu inntinn</w>
+cl ion
+cl io
+chusp air</w>
+ch òrr</w>
+ch ì
+ch ea
+ch at</w>
+cear call</w>
+cean n
+c òir</w>
+boir eann</w>
+b ail
+ath-nuadh achadh</w>
+ath-chu airteachadh</w>
+aon ad</w>
+ann ach</w>
+an ten
+amhar c</w>
+adh aidh</w>
+ùi teach</w>
+òisi chidh</w>
+òir neart</w>
+ài te-
+w h
+uirea d</w>
+to n
+to innte</w>
+thu gad</w>
+theag asg</w>
+th òisi
+teistean asan</w>
+tai ghean-
+t òisichidh</w>
+t ion
+sn eachail</w>
+smaoin eachaidh</w>
+slabh raidh</w>
+siù cair</w>
+si ch</w>
+sh oil
+sg e</w>
+seòm raichean</w>
+sean taich</w>
+r oi
+pro th
+phrì s</w>
+ne t
+mod ail</w>
+mho d
+lu ath
+leas achaidhean</w>
+lea san</w>
+le th-
+le o</w>
+lagh an</w>
+l io
+j a
+iomag ain</w>
+inn ean</w>
+i mp
+g aidean</w>
+fìo r-

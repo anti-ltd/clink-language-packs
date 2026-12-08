@@ -1,0 +1,174 @@
+{
+  "recipe": {
+    "language": "te",
+    "sources": [
+      {
+        "path": "balanced-corpus/te_sentences.tsv",
+        "sha256": "467d855894c032a019ab35a9b2e2312ad049e5b1da35c60be9dde65b616df8a9",
+        "receipt": "balanced-corpus/te.sources.json"
+      },
+      {
+        "path": "expanded-corpus/te_sentences.tsv",
+        "sha256": "d43c928fc74a84c822261cd79b6ab374e499ce884b9edc99ec41c3944404989d",
+        "receipt": "expanded-corpus/te.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/te_sentences.tsv",
+        "sha256": "420c903a30545848e1e3a6903045932d7d132f5be893403ba23afc16e53ac9cb"
+      }
+    ],
+    "sentences": 60329,
+    "selection": "Deduplicated normalized training-domain sentences from balanced and expanded corpora, seed71 first60000; up to5000 original sentences seed72, final deduplicated shuffle seed73. Domain-held-out rows excluded upstream. Continued for three additional epochs at learning rate0.0005; Adam restarted from frozen three-epoch weights; exact BPE token IDs reused.",
+    "corpusSHA256": "4decc6228cdb1cffffc8b1253fe80abc7c9690fc09baa826d4eb4c4ae8bb4da2",
+    "bpeMerges": 12000,
+    "epochs": 6,
+    "batch": 512,
+    "seed": 0,
+    "window": 12,
+    "vocabularySource": "/Volumes/Whitehouse/Clink-iOS/test-results/multilingual-models-remaining/.build/refined-resources/Lexicons/te.bpevocab",
+    "continuedFromCheckpointSHA256": "46b5c2a4e9d753e4a850c09acacbcb28280b5cbbaadc26330fa57c64475f15c1",
+    "reuseVocabularySHA256": "74b15123a85b96c0caf9af9a29d5b3d40409ba29f1ea173a3e3fb24b28936245",
+    "learningRateSchedule": [
+      {
+        "epochs": [
+          0,
+          1,
+          2
+        ],
+        "learningRate": 0.001
+      },
+      {
+        "epochs": [
+          3,
+          4,
+          5
+        ],
+        "learningRate": 0.0005
+      }
+    ]
+  },
+  "sourceReceipts": [
+    {
+      "code": "te",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/tel_Telu/9_1.jsonl.zst",
+        "sha256": "4987af30632f7440ffec145a2fe276f519478d266ff1a891678c0f85fc982489",
+        "downloaded": {
+          "bytes": 16777216,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 50000,
+        "holdout": 5000,
+        "documents": 492,
+        "eligibleWords": 8567,
+        "domains": 309
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "tv9telugu.com": 500,
+        "narendramodi.in": 500,
+        "teluguprabha.net": 500,
+        "auchithyam.com": 500,
+        "fridaysposter.com": 207,
+        "islamonweb.net": 98,
+        "droneblockertech.com": 18,
+        "shiprocket.in": 433,
+        "deccanland.com": 346,
+        "tax-definition.org": 500,
+        "automaticmachinebeayta.com": 30,
+        "jagritiweekly.com": 500,
+        "mannamweb.com": 113,
+        "navyamedia.com": 83,
+        "firststatue.com": 21,
+        "sikkoluteachers.com": 103,
+        "bharataawaz.com": 134,
+        "firstshowz.com": 119,
+        "chinaroyalsteel.com": 125,
+        "namastekadapa.com": 81,
+        "savvadi.com": 89
+      },
+      "outputs": {
+        "_sentences.tsv": "467d855894c032a019ab35a9b2e2312ad049e5b1da35c60be9dde65b616df8a9",
+        "_holdout.tsv": "5bae232b51ba1b8f93c407ddd1f7f4dcd1a792e5c49dc097c3733f1ec0ae9f52",
+        ".eligible.txt": "a744f43334cb5a644b5ddfaa83411a6c846a400f758f9fcb549bb868f6ac04ae",
+        ".txt": "ec4224e246feee623f76a145a828b66a270ad1424d4ffb03094f5acedc15b5b9"
+      }
+    },
+    {
+      "code": "te",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/tel_Telu/10_1.jsonl.zst",
+        "sha256": "b4d04f1fe8c2cbd29777cdc57fab456145af41271c9e1c27fe6b04a9f0503d26",
+        "downloaded": {
+          "bytes": 67108864,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 10, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 110361,
+        "holdout": 8476,
+        "documents": 1238,
+        "eligibleWords": 17344,
+        "domains": 246
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "mannamweb.com": 153,
+        "sritvtelugu.com": 66,
+        "jagritiweekly.com": 2000,
+        "shiprocket.in": 156,
+        "narendramodi.in": 364,
+        "teluguprabha.net": 460,
+        "netranews.com": 104,
+        "auchithyam.com": 144,
+        "streamerium.com": 452,
+        "tv9telugu.com": 307,
+        "aumaujaya.org": 175,
+        "zodiacsigns-horoscope.com": 80,
+        "zaogecn.com": 40,
+        "deccanland.com": 804,
+        "janamsakshi.page": 2000,
+        "timurovets.com": 51,
+        "nipponindiaim.com": 353,
+        "noahideworldcenter.org": 67,
+        "dingdangpets.com": 42,
+        "urwatools.com": 180,
+        "shabd.in": 38,
+        "fidulink.com": 117,
+        "socreate.it": 42,
+        "curepedia.in": 95,
+        "guoranmachinery.com": 16,
+        "telugubhagavatam.org": 81,
+        "1winwebsite.in": 89
+      },
+      "outputs": {
+        "_sentences.tsv": "d43c928fc74a84c822261cd79b6ab374e499ce884b9edc99ec41c3944404989d",
+        "_holdout.tsv": "fc76d3add4ab9c08da3b5ef305a5eb591a67fc4f97d4e9a128af9e9355027b19",
+        ".eligible.txt": "1dc9f6d412dca454f9731014ce9f4627bbb992094ee54f57c005b4dcff9ad5ad",
+        ".txt": "d57d80e4eae558efbb0b88a53e2f4246c5626baf77b5d3e7c4886763968931f2"
+      }
+    }
+  ]
+}

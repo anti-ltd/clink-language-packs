@@ -69,6 +69,57 @@ def sentences(path):
                    for token in TOKEN.findall(text)]
 
 
+def whole_words(path, code):
+    """Tokens for --all-words: what is between spaces, with its marks.
+
+    TOKEN is built on the regex word class, which leaves out combining marks and
+    the zero-width joiners, so it cuts a Hindi word at every vowel sign (two
+    thirds of Hindi tokens come out as fragments) and, because lowercasing "İ"
+    leaves a combining dot, turns Turkish "İngilizce" into "ngilizce". Fine for
+    finding apostrophe words in Latin text, which is all it was asked to do;
+    not for adding a language's ordinary vocabulary.
+    """
+    turkic = code in ("tr", "az")
+    inside = lambda ch: ch.isalpha() or unicodedata.category(ch).startswith("M") or ch in "\u200c\u200d"
+    with path.open(encoding="utf-8") as source:
+        for raw in source:
+            text = raw.rstrip("\r\n").rsplit("\t", 1)[-1]
+            if turkic: text = text.replace("İ", "i").replace("I", "ı")
+            text = unicodedata.normalize("NFC", text.lower().replace("’", "'")).replace("i\u0307", "i")
+            words = []
+            for raw_word in text.split():
+                if raw_word == '<boundary>':
+                    words.append(None)
+                    continue
+                a, b = 0, len(raw_word)
+                while a < b and not inside(raw_word[a]): a += 1
+                while b > a and not inside(raw_word[b - 1]): b -= 1
+                word = raw_word[a:b]
+                # Letters and their marks, joined by single apostrophes or hyphens.
+                if word and all(inside(ch) or ch in "'-" for ch in word) and inside(word[0]) \
+                        and "''" not in word and "--" not in word and "'-" not in word and "-'" not in word:
+                    words.append(word)
+                else:
+                    words.append(None)
+            yield words
+
+
+def script_of(ch):
+    """Coarse script of a letter, from its Unicode name ("LATIN SMALL LETTER A")."""
+    try:
+        return unicodedata.name(ch).split(" ", 1)[0]
+    except ValueError:
+        return "UNKNOWN"
+
+
+def pack_script(words):
+    """The script most of the pack's own letters are written in."""
+    seen = collections.Counter()
+    for word in words:
+        seen.update(script_of(ch) for ch in word if ch.isalpha())
+    return seen.most_common(1)[0][0] if seen else None
+
+
 def quantize(probability, floor, scale):
     # Swift's positive .rounded() is half-away-from-zero, not Python's bankers rounding.
     return max(0, min(255, math.floor((math.log10(probability) - floor) * scale + 0.5)))
@@ -78,19 +129,30 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def existing_sentence_starts(data, words):
-    """Read an optional CBOS row, preserving absent evidence as absent."""
+def existing_extensions(data, words):
+    """Read bounded optional rows; never discard metadata during ID remapping."""
     alphabet = u32(data, 12)
     offsets_start = 16 + 4 * alphabet + (alphabet + 1) * alphabet
     blob_start = offsets_start + 4 * (len(words) + 1) + 2 * len(words)
     blob_end = blob_start + u32(data, offsets_start + 4 * len(words))
-    tail = data[blob_end:]
-    if not tail:
-        return None
-    if (tail[:4] != b"CBOS" or len(tail) != 12 + 4 * len(words)
-            or u32(tail, 4) != 1 or u32(tail, 8) != len(words)):
-        raise ValueError("Cannot preserve an unknown CLEX trailing extension")
-    return dict(zip(words, struct.unpack_from(f"<{len(words)}I", tail, 12)))
+    tail = data[blob_end:]; result = {}
+    while tail:
+        tag = tail[:4]
+        width = {b'CBOS':4, b'CVOC':1, b'CSEG':1}.get(tag)
+        if (width is None or tag in result or len(tail) < 12 + width * len(words)
+                or u32(tail, 4) != 1 or u32(tail, 8) != len(words)):
+            raise ValueError("Cannot preserve an unknown CLEX trailing extension")
+        values = (struct.unpack_from(f"<{len(words)}I", tail, 12) if width == 4
+                  else tail[12:12+len(words)])
+        if tag == b'CVOC' and any(v > 1 for v in values):
+            raise ValueError('Invalid vocabulary confidence flag')
+        result[tag] = dict(zip(words, values))
+        tail = tail[12 + width * len(words):]
+    return result
+
+
+def existing_sentence_starts(data, words):
+    return existing_extensions(data, words).get(b'CBOS')
 
 
 def main():
@@ -103,6 +165,45 @@ def main():
     parser.add_argument("--receipt", required=True, type=pathlib.Path)
     parser.add_argument("--preserve-sentence-start-evidence", action="store_true",
                         help="Keep existing CBOS counts/absence instead of adding sentence-start evidence")
+    parser.add_argument("--all-words", action="store_true",
+                        help="Add every attested word the pack lacks, not only apostrophe words. The packs "
+                             "are capped at about 30k words and the sentence corpora attest two to five "
+                             "times that; the missing ones are mostly ordinary inflections, which the "
+                             "corrector then rewrites into a commoner form")
+    parser.add_argument("--cap-added-priors", action="store_true",
+                        help="Give an added word at most the prior of the pack's rarest word. The pack kept "
+                             "its commonest words from a far larger corpus, so a word it left out is rarer, "
+                             "in that corpus, than every word it kept; the sentence corpus counting it a "
+                             "thousand times (Tatoeba's \"Tom'un\") says something about the sentence corpus. "
+                             "The word becomes known, so it is no longer rewritten, without becoming a "
+                             "likely thing to rewrite other words into")
+    parser.add_argument("--calibration-count", type=int, default=1000,
+                        help="Occurrences a shared word needs to help set the corpus-to-pack scale "
+                             "(default 1000). A corpus of a few thousand sentences has too few such "
+                             "words; lower it there and say so in the receipt")
+    parser.add_argument("--skip-diacritic-variants", action="store_true",
+                        help="With --all-words: do not add a word that is another word's spelling "
+                             "with its diacritics dropped or changed (\"tambien\" beside "
+                             "\"también\", \"nino\" beside \"niño\") when the corpus writes the "
+                             "other spelling at least three times as often. Such a word is a "
+                             "missing mark, and adding it stops the corrector restoring the mark.")
+    parser.add_argument("--min-count", type=int, default=25,
+                        help="Occurrences a word needs in the corpus to be added (default 25). A corpus "
+                             "typo seldom repeats; an inflection does")
+    parser.add_argument("--allowed-additions", type=pathlib.Path,
+                        help="Optional externally reviewed or multi-domain-attested vocabulary allowlist")
+    parser.add_argument("--allowed-scripts", nargs="+",
+                        help="Unicode-name script families used by a mixed-script language; "
+                             "defaults to the dictionary's dominant script")
+    parser.add_argument("--min-pair-count", type=int, default=25,
+                        help="Required genuine adjacent observations for a new pair (default 25)")
+    parser.add_argument("--max-added-logp", type=float,
+                        help="Additional conservative prior ceiling for vocabulary from a new domain")
+    parser.add_argument("--coverage-only-additions", action="store_true",
+                        help="Recognize attested additions without authorizing silent replacements into them")
+    parser.add_argument("--uncalibrated-coverage", action="store_true",
+                        help="For a sparse/incorrectly segmented baseline only: use corpus-relative counts, "
+                             "requiring an allowlist, coverage-only additions and a -6.5 or lower ceiling")
     args = parser.parse_args()
     if not re.fullmatch(r"[a-z0-9]+(?:_[a-z0-9]+)*", args.code):
         parser.error("Invalid language code")
@@ -110,23 +211,78 @@ def main():
     original_bigrams, pairs = read_bigrams(args.base_bigrams, words)
     observations, starts = collections.Counter(), collections.Counter()
     sentence_count = 0
-    for tokens in sentences(args.sentences):
-        observations.update(tokens)
-        if tokens:
+    # One reader for both passes, so words and pairs are counted the same way.
+    # A None is a token that is not a word (a number, a URL); it breaks a pair.
+    read = (lambda: whole_words(args.sentences, args.code)) if args.all_words else (lambda: sentences(args.sentences))
+    for tokens in read():
+        observations.update(token for token in tokens if token)
+        if tokens and tokens[0]:
             starts[tokens[0]] += 1
+        if tokens:
             sentence_count += 1
     # Compare probabilities rather than corpus totals: many high-support shared
     # words calibrate the new corpus to the immutable pack's existing scale.
     ratios = [10 ** (frequencies[word] / 28 - 9) / count
               for word, count in observations.items()
-              if count >= 1000 and "'" not in word and word in frequencies]
-    if len(ratios) < 25:
+              if count >= args.calibration_count and "'" not in word and word in frequencies]
+    if args.uncalibrated_coverage:
+        if not (args.coverage_only_additions and args.allowed_additions
+                and args.max_added_logp is not None and -9 <= args.max_added_logp <= -6.5):
+            parser.error('Uncalibrated coverage requires allowlisted coverage-only additions with ceiling <= -6.5')
+        scale = 1 / max(1, sum(observations.values()))
+    elif len(ratios) < 25:
         raise ValueError("Insufficient shared observations for corpus calibration")
-    scale = statistics.median(ratios)
+    else:
+        scale = statistics.median(ratios)
     additions = {word: count for word, count in observations.items()
-                 if count >= 25 and "'" in word and len(word) <= 32 and word not in frequencies}
+                 if count >= args.min_count and (args.all_words or "'" in word)
+                 and len(word) <= 32 and word not in frequencies}
+    if args.allowed_additions:
+        allowed = set(args.allowed_additions.read_text(encoding="utf-8").splitlines())
+        additions = {word: count for word, count in additions.items() if word in allowed}
+    skipped_scripts = 0
+    if args.all_words:
+        # A word in another script is not this pack's word. The Malay corpus mixes
+        # Latin with Jawi; a few hundred Jawi words in a Latin pack gave every other
+        # Jawi word a neighbour to be rewritten into, and correct-text damage rose.
+        # The same rule keeps "abc" out of the Russian pack.
+        home = set(args.allowed_scripts or [pack_script(words)])
+        kept = {word: count for word, count in additions.items()
+                if all(script_of(ch) in home for ch in word if ch.isalpha())}
+        skipped_scripts = len(additions) - len(kept)
+        additions = kept
+    skipped_diacritics = 0
+    if args.all_words and args.skip_diacritic_variants:
+        # "tambien" attested three times in 440k Spanish sentences is people
+        # dropping the accent, not a word; as a pack entry it competes with
+        # "también" and the corrector stops restoring the mark. Skip a bare
+        # or differently marked spelling when the corpus writes a twin with
+        # the same letters under the marks at least three times as often.
+        def fold(word):
+            return "".join(ch for ch in unicodedata.normalize("NFD", word)
+                           if unicodedata.category(ch) != "Mn")
+        twins = collections.defaultdict(list)
+        for word, count in observations.items():
+            twins[fold(word)].append((word, count))
+        for word in list(words):
+            if word not in observations:
+                twins[fold(word)].append((word, 0))
+        kept = {}
+        for word, count in additions.items():
+            rivals = [(twin, twin_count) for twin, twin_count in twins.get(fold(word), [])
+                      if twin != word and (twin in frequencies or twin in additions)]
+            if any(twin_count >= 3 * count for _twin, twin_count in rivals):
+                continue
+            kept[word] = count
+        skipped_diacritics = len(additions) - len(kept)
+        additions = kept
+    ceiling = min(frequencies.values()) if args.cap_added_priors else 255
+    if args.max_added_logp is not None:
+        if not -9 <= args.max_added_logp <= 0:
+            parser.error("--max-added-logp must be in -9...0")
+        ceiling = min(ceiling, max(0, min(255, round((args.max_added_logp + 9) * 28))))
     for word, count in additions.items():
-        frequencies[word] = quantize(count * scale, -9, 28)
+        frequencies[word] = min(ceiling, quantize(count * scale, -9, 28))
         lengths[word] = min(255, len(word))
     ordered = sorted(frequencies, key=lambda value: value.encode("utf-8"))
     ids = {word: index for index, word in enumerate(ordered)}
@@ -151,9 +307,18 @@ def main():
         data += b"CBOS" + struct.pack("<II", 1, len(ordered))
         for word in ordered:
             data += struct.pack("<I", min(0xFFFFFFFF, output_starts.get(word, 0)))
+    coverage = existing_extensions(original, words).get(b'CVOC', {})
+    if args.coverage_only_additions or coverage:
+        data += b'CVOC' + struct.pack('<II', 1, len(ordered))
+        data += bytes(1 if args.coverage_only_additions and word in additions else coverage.get(word, 0)
+                      for word in ordered)
+    segmentation = existing_extensions(original, words).get(b'CSEG')
+    if segmentation is not None:
+        data += b'CSEG' + struct.pack('<II', 1, len(ordered))
+        data += bytes(segmentation.get(word, 0) for word in ordered)
 
     new_pairs, previous_totals = collections.Counter(), collections.Counter()
-    for tokens in sentences(args.sentences):
+    for tokens in read():
         for a, b in zip(tokens, tokens[1:]):
             if a not in ids or b not in ids:
                 continue
@@ -167,7 +332,7 @@ def main():
         row.sort(key=lambda value: (-value[0], value[1]))
     eligible = collections.defaultdict(list)
     for pair, count in new_pairs.items():
-        if count < 25:
+        if count < args.min_pair_count:
             continue
         a, b = pair
         probability = quantize(count / previous_totals[a], -6, 42)
@@ -204,6 +369,17 @@ def main():
         "sentenceCount": sentence_count, "sharedCalibrationWords": len(ratios),
         "sentenceStartEvidence": "preserved" if args.preserve_sentence_start_evidence else "corpus",
         "probabilityPerCorpusCount": scale,
+        "selection": {"allWords": args.all_words, "minimumCount": args.min_count,
+                      "addedPriorsCapped": args.cap_added_priors,
+                      "calibrationCount": args.calibration_count,
+                      "minimumPairCount": args.min_pair_count,
+                      "maximumAddedLogP": args.max_added_logp,
+                      "coverageOnlyAdditions": args.coverage_only_additions,
+                      "uncalibratedCoverage": args.uncalibrated_coverage,
+                      "allowedAdditionsSHA256": sha(args.allowed_additions.read_bytes()) if args.allowed_additions else None,
+                      "skippedOtherScript": skipped_scripts,
+                      "skipDiacriticVariants": args.skip_diacritic_variants,
+                      "skippedDiacriticVariants": skipped_diacritics},
         "oldWords": len(words), "addedWords": len(additions), "finalWords": len(ordered),
         "oldPairs": u32(original_bigrams, 8), "addedPairs": len(accepted_pairs), "finalPairs": len(pairs),
         "wordEvidence": [{"word": word, "count": additions[word], "sentenceStarts": starts[word],

@@ -1,0 +1,40 @@
+{
+  "recipe": {
+    "language": "ur_latn",
+    "sources": [
+      {
+        "path": "romanized-corpus/ur_latn_sentences.tsv",
+        "sha256": "f5942c8dee7e10e5c52e20a69e92e915c5d633b65aa4bd915c5af465c9cb25a5",
+        "receipt": "romanized-corpus/ur_latn.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/ur_latn_sentences.tsv",
+        "sha256": "f4c0e01d779a91c3f6cf8b03c5a42fb84a301982f1b4d175b32a3af353f8ce98"
+      }
+    ],
+    "sentences": 36147,
+    "selection": "Source-group-held-out human-authored Romanized corpus training rows plus up to60000 original corpus rows, deduplicated and shuffled seed73; all new held-out rows excluded upstream.",
+    "corpusSHA256": "1650c0938d3d1afc4965cebfbba052d25b2cec4a530d23cbb21db5879337f398",
+    "bpeMerges": 12000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "url": "https://archive.ics.uci.edu/static/public/854/roman+urdu+sentiment+analysis+dataset+(rusad).zip",
+      "name": "Roman Urdu Sentiment Analysis Dataset (RUSAD)",
+      "author": "Khawar Mehmood, Daryl Essam, Muhammad Kamran Malik",
+      "license": "CC-BY-4.0",
+      "doi": "https://doi.org/10.24432/C59046",
+      "scope": "Original review text only; sentiment labels excluded.",
+      "sha256": "4fe3618d9353abe27fb94414f2741b8ed634a4467cec056be4a10732ec9a0be5",
+      "trainingRows": 17164,
+      "heldoutRows": 1882,
+      "excludedOriginalTraining": 1,
+      "split": "SHA256 source identity mod10=0 heldout; normalized duplicates and all exact original training sentences excluded",
+      "sourceGroups": 10999
+    }
+  ]
+}

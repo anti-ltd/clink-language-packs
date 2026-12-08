@@ -1,6 +1,7 @@
 BPE1
-4290
+4061
 '
+-
 a
 b
 c
@@ -17,6 +18,7 @@ m
 n
 o
 p
+q
 r
 s
 t
@@ -26,8 +28,12 @@ w
 x
 y
 z
+à
 á
 â
+ä
+å
+ç
 é
 ê
 ë
@@ -36,8506 +42,8023 @@ z
 ï
 ó
 ô
+õ
+ö
+û
+þ
+ÿ
+ă
+ď
+ŏ
 ŵ
 ŷ
+ž
+ọ
+부
+성
+여
 'ch</w>
 'i</w>
 'm</w>
 'n</w>
 'r</w>
 'u</w>
+-l
+-lein</w>
 </w>
+a'ch</w>
 a'i</w>
+a'n</w>
 a'r</w>
+a'u</w>
 a</w>
-aaron</w>
-abertawe</w>
+ab
+abe
+aber
+absenoldeb</w>
 ac
 ac</w>
-acen</w>
+acade
+academaidd</w>
+ach
 ach</w>
+acho
+achos
 achos</w>
-achosi'r</w>
-actor</w>
-actores</w>
+achosi</w>
+achosion</w>
+acti
 ad
 ad</w>
-ada</w>
 adael</w>
+adar</w>
+adau</w>
+adborth</w>
 add
+add</w>
+addas
 addas</w>
-addawodd</w>
-addo</w>
+addasu</w>
+addaw
 addysg</w>
-adei
+addysgol</w>
+addysgu</w>
+ade
+adeg</w>
+adegau</w>
+adeil
+adeilad
 adeilad</w>
 adeiladau</w>
-aderyn</w>
+adeiladu</w>
+adfer
+adfer</w>
+adfy
+adi
+adigol</w>
+adle
+adleu
+adlewyrch
+adlewyrchu</w>
+adlu</w>
+adna
 adnabod</w>
+adnabydd
+adnabyddus</w>
+adnewydd
+adnewyddadwy</w>
+adno
 adnoddau</w>
-adr
-adre</w>
-adref</w>
+adol
+adol</w>
+adolygiad</w>
+adolygu</w>
+adran</w>
+adro
 adrodd</w>
 adroddiad</w>
+adroddiadau</w>
+adu</w>
+adwy
+adwy</w>
 ae
+ae</w>
 aed</w>
-aedd</w>
-aeg</w>
+ael
 ael</w>
+aelod
 aelod</w>
+aelodau</w>
 aen</w>
+aer</w>
 aeth
 aeth</w>
-aethoch</w>
-aethon</w>
+aethau'r</w>
+aethau</w>
+aethol</w>
+aethu</w>
+af
 af</w>
-afa
-afal</w>
-afalau'n</w>
-afalau</w>
-affri
-affrica</w>
-affricanaidd</w>
-afon</w>
+afael</w>
+afrif</w>
+afu</w>
+afur</w>
 ag</w>
+ago
 agor</w>
-agoriad</w>
+agored</w>
+agos
 agos</w>
-agosaf</w>
+agwe
+agwedd</w>
+agweddau</w>
 ai
+ai'n</w>
 ai'r</w>
 ai</w>
 aid</w>
 aidd</w>
+aiff</w>
 aifft</w>
 aig</w>
+ail
+ail-
 ail</w>
+ailgyl
 aill</w>
 ain</w>
+ainc</w>
 aint</w>
 air</w>
 ais</w>
-aist</w>
 aith</w>
 al
-albwmin</w>
-alergedd</w>
-alexander</w>
-algiers</w>
+al</w>
+alban</w>
 ali
-alice</w>
+aliad
+aliadwy</w>
+aliadwyedd</w>
 all
 all</w>
+allai</w>
 allan</w>
-allanfa</w>
-allgofnodi</w>
-allt</w>
-allwch</w>
-allwedd</w>
-allwn</w>
-allyrru</w>
-almaen</w>
-almaeneg</w>
-almanaeg</w>
-alw'r</w>
-alw</w>
-alys</w>
+allanol</w>
+allu</w>
+alluogi</w>
+allweddol</w>
+allyriadau</w>
+alu</w>
 am
 am</w>
-ama
-amau</w>
-amayas</w>
-ambell</w>
+amaeth
+amaethyddiaeth</w>
+amaethyddol</w>
+amcan
 amdan
-amdani</w>
 amdano</w>
-amdanoch</w>
-ame
+amddi
+amddiff
+amddiffyn
+amddiffyn</w>
+ameg</w>
 ameri
 america</w>
-americanaidd</w>
-amg
-amgueddfa</w>
-amgylchu'r</w>
-amhosib</w>
+amgen</w>
+amgyl
+amgylch
+amgylch</w>
+amgylche
+amgylchedd</w>
+amgylcheddau</w>
+amgylcheddol</w>
+amgylchiadau</w>
+aml
 aml</w>
+amlinell
 amlwg</w>
+amlygu</w>
+amodau</w>
+amor</w>
+amry
+amryw
+amrywi
+amrywiaeth</w>
+amrywio</w>
+amrywiol</w>
+amser
 amser</w>
-amwain</w>
-amwys</w>
 an
 an</w>
-ana
-anad
-anadlu</w>
-anafu</w>
-anawsterau</w>
-anc
-anfa</w>
-anferth</w>
-anffodus</w>
+anc</w>
+and</w>
+andwyol</w>
+ane
+aned</w>
+anf
+anfanteision</w>
 anfon</w>
 ang
+ang</w>
+angen
 angen</w>
+angenrhei
+angenrheidiol</w>
 angh
+anghenion</w>
 angho
-anghofier</w>
-anghofio</w>
-anghredadwy</w>
-anghwrtais</w>
-anghyfreithlon</w>
-anghywir</w>
-angladd</w>
-anhygoel</w>
+anghy
+anghys
+ango
+angor</w>
+angos
+angos</w>
+anhi
+anhigion</w>
+anif
+anifail</w>
+anifeiliaid</w>
 ann
+annau</w>
+anni
+annibynnol</w>
+annog</w>
+annol</w>
+annu'n</w>
 annu</w>
-annwyd</w>
+annus</w>
 anodd</w>
-anorecsig</w>
-anrhe
-anrheg</w>
-anrhegion</w>
+anog
+anol</w>
+ans
+ansawdd</w>
+ansodd
+ansoddi</w>
+ansoddiad</w>
+answm</w>
+ant
 ant</w>
-antur</w>
-anweledig</w>
+antu</w>
+anw
+anwadu</w>
+aol</w>
+ap
 ar
+ar-lein</w>
 ar</w>
-ara
-arabeg</w>
+arab
 araf</w>
-arafach</w>
 arall</w>
-arben
-arbenigwr</w>
+arbe
+arbed</w>
+arbeni
+arbenigol</w>
 arbennig</w>
+arbrof
+arbrofion</w>
 arch
-archfarchnad</w>
-archwiliad</w>
-ard</w>
+archnad</w>
+archwil
+archwilio'r</w>
+archwilio</w>
+ardal
 ardal</w>
-ardd</w>
+ardaloedd</w>
+ardd
 arddangos</w>
-arddangosfa</w>
-arennau</w>
+arf
+arfaeth
+arfaethedig</w>
+arfer
 arfer</w>
-argyfwng</w>
-argymhellion</w>
-arho
-arhol
-arholiad</w>
-arholiadau</w>
-arhosa</w>
-arhosais</w>
-arhoswch</w>
+arferion</w>
+arferol</w>
+argyf
+argymhe
+ari
 arian</w>
-armenia</w>
-arna</w>
-arnaf</w>
-arni</w>
+ariannol</w>
+arl
+arloe
+arloesedd</w>
+arloesi</w>
+arloesol</w>
+arn
+arn</w>
 arno
 arno</w>
-arnof</w>
-arnom</w>
-arnon</w>
-aro
-arogldarth</w>
-aron</w>
-aros
+arnoch</w>
+arnynt</w>
+arol
+aroly
 aros</w>
-arosan</w>
-arosodd</w>
-arth</w>
+arsyl
+arsylwi</w>
+arti
+aru'r</w>
 aru</w>
-arwr</w>
-arwres</w>
+arw
+arwain</w>
+arwei
+arwein
+arweiniad</w>
+arweinwyr</w>
+arweinydd</w>
+arweinyddiaeth</w>
+arwydd
 arwydd</w>
-arwyddo'r</w>
+arwyddion</w>
+arwyddoc
+arwyddocaol</w>
 as
 as</w>
-asbestos</w>
-ast</w>
+asan
+ase
+asesu</w>
+asgwlaidd</w>
+asi
+asiant
+asidau</w>
+asna
+asol</w>
+ast
 astu
-astudia</w>
+astudi
+astudiaeth</w>
+astudiaethau</w>
 astudio</w>
+asu</w>
 at
 at</w>
-atafaelu</w>
+atal</w>
 ate
+ate</w>
+ateb
 ateb</w>
-atebwch</w>
-atgyfododd</w>
+atebion</w>
+atebol</w>
+atgyf
+atgyfeirio</w>
 ath
-athletau</w>
-athrawes</w>
+athrawon</w>
+athre
+athrebu</w>
 athro</w>
 ati</w>
-atig</w>
-atoch</w>
-atomau'r</w>
-atyn</w>
+ato
+atoi</w>
+atr
+atri</w>
+au'n</w>
+au'r</w>
 au</w>
-aur</w>
-avogadro</w>
 aw
+aw</w>
 awb</w>
-awd</w>
-aweg</w>
-awf</w>
-awgrym</w>
-awn</w>
-awodd</w>
+awd
+awdd</w>
+awdur
+awdurdod</w>
+awdurdodau</w>
+awgrym
+awgrymiadau</w>
+awgrymu</w>
+awn
+awni</w>
 awr</w>
-awra</w>
-awst</w>
-awsterau</w>
-awstralia</w>
+aws
+aws</w>
+awto
+awtomatig</w>
+awy
+awydd</w>
 awyddus</w>
+awyr</w>
 b</w>
 ba
+ba</w>
 bab
-baban</w>
+bac
 bach</w>
-bachgen</w>
-bacwn</w>
-bae
-baentio</w>
-bag
-bag</w>
-baghdad</w>
-bagiau</w>
 bai</w>
+baidd</w>
 ban
-banan
-bananas</w>
-banc</w>
-banciau</w>
-banllefau</w>
-bapur</w>
+ban</w>
 bar
-bara
-bara</w>
-barack</w>
-barb
-barbie</w>
-barcut</w>
-bardd</w>
-barf</w>
-barhaol</w>
-barlys</w>
+barhau</w>
+barhaus</w>
+barn</w>
 barod</w>
-barti</w>
+bartne
 bas
-basai</w>
-base
-basech</w>
-baset</w>
-baswn</w>
+bat
+batri</w>
+batris</w>
 bau</w>
 bawb</w>
-baya</w>
 be
-be</w>
-beame
-beamer</w>
-beg</w>
-beic</w>
+bei
 beidio</w>
-belg</w>
+beirn
 bell</w>
+bellach</w>
 ben
 ben</w>
-benblwydd</w>
-bench</w>
-bendant</w>
-benderfynol</w>
+benderfyn
 benderfynu</w>
-bendigedig</w>
-benfoel</w>
-bentwr</w>
+benion</w>
+bennaf</w>
+bennig</w>
+benodol</w>
 ber
-ber</w>
-berber</w>
-berffaith</w>
-berffeithydd</w>
+berfform
+bers
 berson</w>
-bertawe</w>
+bersonol</w>
 berth
+berthnasol</w>
 berthynas</w>
-beryglus</w>
-bestos</w>
+betes</w>
 beth</w>
 bethau</w>
-beunyddiol</w>
-bheag</w>
-bhreatain</w>
-bia'r</w>
-bingley</w>
+bi
+bio
+bio</w>
+bioamrywiaeth</w>
 bl
 bl</w>
+blae
 blaen</w>
+blaeno
+blaenoriaeth</w>
+blaenoriaethu</w>
+blaenorol</w>
+blaid</w>
+blanhigion</w>
 blant</w>
-blas</w>
+blas
 blasus</w>
+ble
 ble</w>
-bleiddiau</w>
+blei
 blem</w>
-blentyn</w>
-blin
-blino'n</w>
-blino</w>
-blodau</w>
-blows</w>
-blwydd</w>
+blemau</w>
+blhau</w>
 blwyddyn</w>
+bly
+blyg
+blyg</w>
+blygiadau</w>
+blyn
+blynedd</w>
+blynyddoedd</w>
 bo
 bo</w>
 bob</w>
+bobl
 bobl</w>
-bobol</w>
-bocs</w>
+bod
 bod</w>
+bodaeth</w>
 bodloni</w>
+bodol</w>
 bodoli</w>
-boen</w>
-boeth</w>
+bodus</w>
 bol</w>
+bolis
+bon
+bon</w>
 bor
-bore</w>
-bortiwgal</w>
-bosib</w>
-bost</w>
-boston</w>
-botwm</w>
+borth</w>
+bosibl</w>
 br
+br</w>
 bra
-braf</w>
-braw</w>
-brawf</w>
-brechdanau</w>
-brecwast</w>
-brenin</w>
-bres</w>
+brau</w>
+bre
+brenhi
+bresennol</w>
 breuddwy
-breuddwydio</w>
-breuddwydion</w>
-brexit</w>
+breuddwyd</w>
 bri
-bridd</w>
-brif
+bridio</w>
 brif</w>
-brifddinas</w>
-brifo</w>
 brifysgol</w>
-brimatau</w>
-briod</w>
-briodi</w>
+brio
+briod
+briodol</w>
 bro
-bro</w>
 broblem</w>
-brofiadau</w>
+brof
+brofi</w>
+brofiad</w>
 bron</w>
-brotestio</w>
-brotonau</w>
-brutus</w>
-brwsel</w>
+brose
+broses</w>
+brosiec
+bry
 bryd
 bryd</w>
-brydferth</w>
+bryder</w>
 bryn
-bryn</w>
-brynais</w>
-brynith</w>
-brynodd</w>
 brynu</w>
-brys</w>
-brysur</w>
 bu
 bu</w>
-bugeiliol</w>
-burj</w>
+budd
+budd</w>
+buddion</w>
+budds
+buddsodd
+buddsoddi</w>
+buddsoddiad</w>
+buddsoddwyr</w>
+bus
+busnes</w>
+busnesau</w>
 bw
-bwced</w>
-bwch</w>
-bwmin</w>
-bwnc</w>
 bwr
 bwrdd</w>
-bwriadu</w>
+bwriad</w>
 bwrw</w>
-bws</w>
 bwy
-bwy</w>
 bwyd</w>
-bwydodd</w>
-bwysicach</w>
+bwydo</w>
+bwydydd</w>
+bwynt
+bwynt</w>
+bwyntiau</w>
+bwyntio</w>
+bwys
+bwys</w>
+bwysedd</w>
+bwysiadu</w>
 bwysig</w>
-bwyta'r</w>
 bwyta</w>
-bwyton</w>
-bwytwch</w>
-bwyty</w>
 by
+byd-eang</w>
 byd</w>
+bydau</w>
 bydd
 bydd</w>
-bydda</w>
 byddaf</w>
+byddai'n</w>
 byddai'r</w>
 byddai</w>
 byddant</w>
-bydded</w>
-byddent</w>
+byddiaeth</w>
+byddol</w>
+byddu</w>
+byddwch</w>
 byddwn</w>
+byg</w>
+bygol</w>
 byn
+byn</w>
+bynn
 bynnag</w>
-byse
-bysellfwrdd</w>
-bysgota</w>
+bynnol</w>
+bynnu</w>
+byr
+byr</w>
 byth</w>
+byw
 byw</w>
 bywyd</w>
-bâr</w>
-bêl</w>
+bywydau</w>
 c</w>
 ca
 ca</w>
-cachu</w>
-cadarn</w>
-cadeirydd</w>
-cadwch</w>
-cadwer</w>
+cad
+cadarn
+cadarnhaol</w>
+cadw</w>
 cae
-cae</w>
-caead</w>
 cael</w>
 caerdydd</w>
-caewch</w>
+caeth
+caf
 cafodd</w>
-calan</w>
-caled</w>
+caiff</w>
+cais</w>
+cal
 cam
-campau</w>
+cam</w>
+camau</w>
+camer
 can
-canaidd</w>
-caniataodd</w>
-caniateir</w>
+can</w>
+canfod</w>
+canfydd
+caniatáu</w>
+canllawiau</w>
+canlyn
+canlyniad</w>
+canlyniadau</w>
+canlynol</w>
+canol
+canol</w>
 canolbwyntio</w>
-cantores</w>
-canu</w>
-canwch</w>
-capel</w>
+canolfan</w>
+canser</w>
 car
-car</w>
-carchar</w>
-carcharu</w>
+carbon</w>
+cardiau</w>
 cariad</w>
-cario'i</w>
-carodd</w>
-carped</w>
-cartef</w>
 cartref</w>
-caru'r</w>
-caru</w>
+cartrefi</w>
 cas
-cas</w>
-casau</w>
-casnewydd</w>
-casáu'r</w>
-casáu</w>
-cath</w>
-cathod</w>
-cau</w>
-caw
-cawl</w>
-caws</w>
-cawsom</w>
-cctv</w>
+casgl
+casglu</w>
+cb
 ce
 ce</w>
-ced</w>
 cef
-ceffyl</w>
-ceffylau</w>
-cefnfor</w>
 cefno
 cefnogaeth</w>
 cefnogi</w>
+cei
 ceir</w>
-ceisia</w>
-ceisiaf</w>
+ceisiadau</w>
 ceisio</w>
 cel
-celf</w>
-celtaidd</w>
-celwydd</w>
-cemeg</w>
+celfydd
+celfyddydau</w>
+ceme
+cen
 cenedlaethol</w>
-cennin</w>
 cer
-cer</w>
-cerdd
-cerdda</w>
-cerdded</w>
-cerddon</w>
 cerddoriaeth</w>
-cerddwch</w>
-cernyweg</w>
-ces
-ces</w>
-cesair</w>
-cesar</w>
-cewch</w>
+cerdyn</w>
 ch
 ch</w>
-cha
 chad
-chadair</w>
+chadw</w>
 chael</w>
-chaethoch</w>
-chafodd</w>
-cham
-chamera</w>
 chan
-chanada</w>
-chaniateir</w>
-char</w>
-charu</w>
-chath</w>
-chelloedd</w>
-chgen</w>
+chanol
+char
+chau</w>
+che
+ched</w>
+chefno
+chen
 chi'n</w>
 chi</w>
-chinio</w>
-chithau</w>
+chion</w>
+chne
+chno
+chnoleg</w>
+chnolegau</w>
 cho
-chodi</w>
-chos</w>
-chosi'r</w>
-chredu</w>
+chod</w>
+chol</w>
+chra
+chrau</w>
+chre
+chreu
+chreu</w>
 chu</w>
-chubut</w>
 chw
-chwae
-chwaer</w>
-chwaith</w>
+chwane
 chwar
 chwarae
 chwarae</w>
-chwaraeais</w>
 chwaraeon</w>
+chwaraewr</w>
+chwaraewyr</w>
 chwe
-chwech</w>
-chwedlau</w>
-chwefror</w>
-chwer
-chwerthin</w>
-chwerw</w>
+chwe</w>
+chwi
 chwil
-chwiliad</w>
 chwilio</w>
-chwipio</w>
+chwyn
 chwyn</w>
-chwyrnu</w>
+chwynnol</w>
+chy
+chyd
+chyd</w>
 chyf
-chyfeillgarwch</w>
-chyfeiriad</w>
-chyflawnir</w>
-chyfnod</w>
-chymryd</w>
-chónaí</w>
+chyfl
+chym
+chymorth</w>
+chyn
+chynhyrch
+chynn
+chynnal</w>
+chys
+ci
 ci</w>
 ciau</w>
 cig</w>
-cinio</w>
 cio</w>
-ck</w>
+ciwch</w>
 cl
-claddwyd</w>
+cle
 clefyd</w>
-clio</w>
-cloc</w>
-cluedo</w>
+clefydau</w>
+clei
+cleifion</w>
+cli
+cliciwch</w>
+clir</w>
+clo
+clwstwr</w>
 clywed</w>
-clywodd</w>
+cn
+cnydau</w>
 co
-coch
-coch</w>
-cochyn</w>
+cod
 cod</w>
 codi</w>
-cododd</w>
+codlysiau</w>
+coe
 coed</w>
-coeden</w>
-coes</w>
+coedwi
+cof
 cof</w>
-coffi</w>
-cofia</w>
-cofio</w>
-coginio'n</w>
-coleg</w>
-coll
-colli'r</w>
+cofiwch</w>
+cofre
+cofrestru</w>
+coginio</w>
+col
+col</w>
 colli</w>
-collodd</w>
-corea</w>
+comi
+comisiwn</w>
+con
+confensiynol</w>
+contrac
+cor
+core
 corff</w>
-covid</w>
+corffor
+corfforol</w>
+cos
+cost</w>
+costau</w>
 cr
-cr</w>
+cra
+craidd</w>
 cre
-crea
 creadigol</w>
-creda</w>
+cred
+credoau</w>
 credu</w>
-creodd</w>
-creulon</w>
-criced</w>
-crio</w>
-crist</w>
-croes
-croesa
-croesawyd</w>
-croesi'r</w>
-croeso</w>
+creu</w>
+cri
+cro
+croe
+croen</w>
+cronig</w>
+cry
+cryf
 cryf</w>
-crys</w>
-cs
+cryn
 cs</w>
-ctv</w>
+ct
+ctro
 cu
-cuddiodd</w>
-cut</w>
 cw
-cwci</w>
+cwesti
 cwestiwn</w>
-cwffia</w>
+cwestiynau</w>
+cwl
 cwm
-cwmn</w>
-cwmni'n</w>
+cwm</w>
 cwmni</w>
-cwmpawd</w>
-cwn</w>
-cwpla</w>
+cwmnïau</w>
 cwr
 cwrdd</w>
+cwricwlwm</w>
 cwrs</w>
-cwrw</w>
-cwsg</w>
-cwynodd</w>
+cwsmeriaid</w>
 cy
 cychwyn</w>
-cydweithrediad</w>
+cychwynnol</w>
+cyd
+cyd-
+cyd-fynd</w>
+cyd</w>
+cydbwysedd</w>
+cydlyn
+cydna
+cydnabod</w>
+cydweithio</w>
 cyf
+cyfagos</w>
 cyfan</w>
+cyfansodd
 cyfar
 cyfarfod</w>
-cyfarfu</w>
+cyfarfodydd</w>
+cyfarwydd
+cyfathrebu</w>
+cyfeirio</w>
 cyffredi
 cyffredin</w>
 cyffredinol</w>
+cyfiawnder</w>
 cyfl
+cyflawn</w>
+cyflawni</w>
 cyfle</w>
+cyflen
+cyfleoedd</w>
 cyfleu
-cyfleustera</w>
 cyfleusterau</w>
-cyflogi</w>
+cyflo
+cyflogai</w>
 cyflwr</w>
-cyflwyna</w>
-cyflwynwch</w>
-cyfnewid</w>
-cyfnodol</w>
-cyfoethog</w>
-cyfri</w>
+cyflwyn
+cyflwyno</w>
+cyflym</w>
+cyflymder</w>
+cyfnod</w>
+cyfr
+cyfran
+cyfrannu</w>
+cyfranog
+cyfranogwyr</w>
+cyfredol</w>
+cyfreithiol</w>
 cyfrif
 cyfrif</w>
-cyfrifiadur</w>
-cyfrifiannell</w>
-cyfrifo</w>
 cyfrifoldeb</w>
-cyfrifon</w>
-cyfrifydd</w>
-cyfrinair</w>
-cyhoeddir</w>
+cyfrwng</w>
+cyfryngau</w>
+cyfyng
+cyfyngedig</w>
+cyfyngiadau</w>
+cyfyngu</w>
+cyh
+cyhoedd
+cyhoedd</w>
+cyhoeddi</w>
+cyhoeddus</w>
+cyl
+cylch
+cylch</w>
 cyllid</w>
-cyllyll</w>
 cym
 cymaint</w>
+cymdeith
+cymdeithas</w>
 cymdeithasol</w>
 cymer
-cymeroedd</w>
-cymerwch</w>
+cymeradwy
+cymeriant</w>
+cymhe
 cymhleth</w>
 cymorth</w>
-cymr
-cymrae
 cymraeg</w>
-cymraes</w>
-cymreig</w>
-cymro</w>
 cymru</w>
-cymydog</w>
+cymryd</w>
+cymune
+cymuned</w>
+cymunedau</w>
+cymunedol</w>
+cymwysiadau</w>
 cyn
 cyn</w>
+cynaliadwy</w>
+cynef
+cynefinoedd</w>
+cynghorydd</w>
 cyngor</w>
-cynhyrfu</w>
+cynhe
+cynhwy
+cynhwysfawr</w>
+cynhyrch
+cynhyrchiant</w>
+cynhyrchion</w>
+cynhyrchu</w>
+cyni
+cynllun</w>
+cynlluniau</w>
+cynllunio</w>
 cynn
+cynnal</w>
+cynnar</w>
+cynnau</w>
+cynnig</w>
 cynnwys</w>
+cynnydd</w>
+cynnyrch</w>
+cynradd</w>
 cyntaf</w>
-cyrhaeddodd</w>
-cyrr
+cynu
+cynulliad</w>
+cynyddol</w>
+cynyddu</w>
+cyr
+cyrff</w>
 cyrraedd</w>
-cyrri'n</w>
-cysg
-cysga</w>
-cysgu'n</w>
-cysgu</w>
-cysgwch</w>
-cystal</w>
-cywilydd</w>
+cys
+cysgod</w>
+cyson</w>
+cyst
+cyswllt</w>
+cysy
+cysyllt
+cysylltiad</w>
+cysylltiadau</w>
+cysylltiedig</w>
+cysylltu</w>
+cyt
+cytbwys</w>
+cytundeb</w>
+cytuno</w>
 cywir</w>
-cŵn</w>
+d-
 d</w>
 da
 da</w>
-dach</w>
 dad
+dadansoddi</w>
+dadansoddiad</w>
 dadlau</w>
+dae
 daeth</w>
-daethoch</w>
-dafodiaith</w>
-daid</w>
-dail</w>
+daf
+dai</w>
+dair</w>
 daith</w>
+dal
 dal</w>
-dalach</w>
+daleithiau</w>
+dalen</w>
 dalu</w>
-damwain</w>
 dan
 dan</w>
+dangos
 dangos</w>
-dangoswch</w>
-danlwybr</w>
 dant</w>
 dar
-darll
-darllen
 darllen</w>
-darllena</w>
-darllenwch</w>
 darn</w>
 daro</w>
-datgloi</w>
-dathlu</w>
-dau'n</w>
+darpar
+darpariaeth</w>
+darparu</w>
+dat
+data</w>
+datbly
+datblyg
+datblygiad</w>
+datblygiadau</w>
+datblygu</w>
+datgan
+datganiad</w>
+datrys</w>
 dau</w>
 daw
-dawelach</w>
-dawnsio</w>
 dd
 dd</w>
 dda</w>
+ddad
 ddae
-ddaear
 ddaear</w>
-ddaeargrynfeydd</w>
-ddaeth</w>
-ddaethon</w>
-ddaist</w>
-ddamwain</w>
-ddan
+ddal</w>
 ddangos</w>
-ddangosfa</w>
+ddar
+ddarpar
+ddarpariaeth</w>
+ddarparu</w>
+ddat
+ddata</w>
+ddatblyg
+ddatblygiad</w>
+ddatblygu</w>
 ddau</w>
 dde
-ddech
+ddeall
+ddeall</w>
+ddealltwriaeth</w>
 ddechrau</w>
-ddechreuodd</w>
+dded</w>
+ddeddf
+ddeddf</w>
+ddedig</w>
+ddef
+ddef</w>
+ddefnydd
+ddefnydd</w>
+ddefnyddi
+ddefnyddio'r</w>
 ddefnyddio</w>
+ddefnyddiol</w>
+ddefnyddir</w>
+ddefnyddwyr</w>
 ddeg</w>
-ddel</w>
-ddeng</w>
-dderbynnir</w>
-ddesg</w>
-ddest</w>
-ddeugain</w>
+ddei
+ddeiliaid</w>
+ddel
+dden
+dden</w>
+dderbyn</w>
+ddeun
+ddewi
+ddewis</w>
+ddewisiadau</w>
+ddf
+ddf</w>
 ddi
 ddi</w>
-ddianc</w>
+ddiad</w>
+ddiadau</w>
+ddiaeth</w>
+ddiannau</w>
+ddiannus</w>
+ddiant</w>
 ddiau</w>
 ddibyn
-ddibyna
-ddibynadwy</w>
-ddieuog</w>
-ddiflas</w>
-ddifyr</w>
+ddid</w>
+ddiddor
+ddiddordeb</w>
+ddiddorol</w>
+ddif
+ddiff
 ddigon</w>
-ddigwydd</w>
-ddigwyddodd</w>
+ddigwydd
+ddileu</w>
+ddill</w>
+ddilyn</w>
 ddim</w>
 ddinas</w>
+ddio
 ddio</w>
-ddiodd</w>
+ddioge
+ddiogel</w>
+ddiogelwch</w>
+ddiol</w>
 ddion</w>
 ddir</w>
+ddisgwy
 ddisgyblion</w>
+ddiwedd
 ddiwedd</w>
+ddiweddar
 ddiweddar</w>
-ddiwrnod</w>
-ddiymhongar</w>
+ddiwy
+ddiwydi
+ddo
 ddo</w>
+ddod
 ddod</w>
-ddodd</w>
-ddoe</w>
+ddodiadol</w>
+ddog
+ddol</w>
+ddor
+ddoriaeth</w>
+ddosbar
 ddosbarth</w>
-ddosbarthu</w>
 ddr
-ddraig</w>
-ddreifio</w>
-ddrud</w>
-ddrwg</w>
+ddu
 ddu</w>
-ddw
-ddwbl
-ddwbled</w>
-ddweyd</w>
-ddwn</w>
+ddull</w>
+ddulliau</w>
+ddweud</w>
 ddwr</w>
 ddwy
 ddwy</w>
-ddwylo</w>
-ddwyn</w>
-ddwywaith</w>
+ddwyr</w>
 ddy
+ddych
 ddydd</w>
-ddyg</w>
+ddyf
+ddyl
 ddylai</w>
-ddyled</w>
-ddylid</w>
-ddylwn</w>
+ddylanwadu</w>
 ddyn
 ddyn</w>
-ddynes</w>
-ddynoliaeth</w>
-ddysgon</w>
+ddynt</w>
 ddysgu</w>
-ddywed
-ddyweda</w>
-ddywedaist</w>
-ddywediad</w>
-ddywedodd</w>
+ddysgwyr</w>
 ddŵr</w>
 de
 de</w>
+deall
 deall</w>
-deby
+dealltwriaeth</w>
+deb</w>
+debau</w>
 debyg</w>
-dech
-dechnegol</w>
+debygol</w>
+dechnoleg</w>
 dechrau</w>
 dechreu
-dechreua</w>
-dechreuad</w>
 dechreuodd</w>
-dechreuwch</w>
-defaid</w>
+dedd</w>
+deddf
+dedig</w>
+def
+defnydd
+defnydd</w>
+defnyddi
+defnyddio'r</w>
 defnyddio</w>
 defnyddir</w>
-defol</w>
+defnyddiwr</w>
+defnyddwyr</w>
 deg</w>
-degan</w>
-deilen</w>
-deintydd</w>
-deirydd</w>
-deithasol</w>
-deled</w>
+dehongl
+dei
+deil
+deillio</w>
+deim
+deith
+del
+delfrydol</w>
+den
 den</w>
-deng</w>
-denis</w>
+der
 der</w>
-dere</w>
-derf
+derau</w>
+derbyn
+derbyn</w>
 derfyn
-derfyn</w>
-derfynol</w>
-derfynu</w>
-des</w>
-dest</w>
-detectif</w>
-deulu</w>
-deuluoedd</w>
-deuocsid</w>
-dew</w>
-dewach</w>
+dest
+destun</w>
+deu
+deun
+deunydd</w>
+deunyddiau</w>
 dewch</w>
-dewi</w>
-dewin</w>
+dewi
+dewis</w>
+dewisiadau</w>
+deyr
 deyrnas</w>
 di
-di'n</w>
 di'r</w>
+di-
 di</w>
+dia
 dia</w>
-diad</w>
-diafol</w>
+diabetes</w>
+diaeth</w>
+diant</w>
 diau</w>
-didd
+dibyn
+dibynadwy</w>
+dibynnu</w>
+did</w>
+diddor
+diddordeb</w>
 diddorol</w>
+die
+diet</w>
+dietau</w>
+diete
+dietegol</w>
+dif
 diff
-diffinnir</w>
-diffoddwch</w>
-diflanodd</w>
-diflas</w>
-difrod</w>
+diffyg</w>
+difiden
+difrifol</w>
 dig</w>
-digedig</w>
-digol</w>
+digaeth</w>
+digidol</w>
 digon</w>
+digwydd
 digwydd</w>
-digwyddodd</w>
+digwyddiad</w>
+digwyddiadau</w>
+dileu</w>
+dillad</w>
+dilyn
 dilyn</w>
-dilynwch</w>
 dilys</w>
 dim</w>
-dinas</w>
 dio
 dio</w>
-diodde
-dioddef</w>
+dioddef
+diof
+diofasgwlaidd</w>
 dioge
+diogel</w>
 diogelu</w>
 diogelwch</w>
+diol
+diol</w>
 diolch</w>
 dion</w>
 dipyn</w>
+dir
 dir</w>
-dirgelion</w>
-dirwy</w>
+diroedd</w>
+dis</w>
+disgwy
+disgwyl</w>
+disgybl</w>
+disgyblion</w>
+diw
 diwch</w>
+diwedd
 diwedd</w>
-diweth
-diwetha</w>
+diweddar</w>
 diwethaf</w>
 diwrnod</w>
-diwygiwyd</w>
-dlawd</w>
-dloni</w>
+diwy
+diwydi
+diwydiannau</w>
+diwydiannol</w>
+diwydiant</w>
+diwyg
+diwylliannol</w>
+diwylliant</w>
+dl
+dl</w>
 do
-do'n</w>
 do</w>
-docyn</w>
 dod</w>
-dodd</w>
-doedd</w>
-doeddwn</w>
+dodau</w>
 does</w>
-dol
+dog
 dol</w>
-doli</w>
-donald</w>
-doniol</w>
-dop</w>
-dos</w>
+dome
+dor
+dorri</w>
+dosbar
+dosbarth
 dosbarth</w>
-dosberthir</w>
 dr
 dr</w>
 dra
-draeth
-draethau</w>
-draethawd</w>
-draffig</w>
-draig</w>
-dram
-drama</w>
-dramor</w>
+dra</w>
+drafod
+drafod</w>
+drau</w>
 draw</w>
+draws</w>
+dre
+dref
 dref</w>
 drefn</w>
-dreuliodd</w>
+drefnau</w>
+dreulio</w>
+dri
 dri</w>
-dringo</w>
-drio</w>
-drist</w>
+drin</w>
+driniaeth</w>
+dro
 dro</w>
-droed</w>
-droediwr</w>
+droi</w>
 dros</w>
-droseddodd</w>
-drwg</w>
-drws</w>
+drosglwyddo</w>
 drwy'r</w>
 drwy</w>
-drydedd</w>
-drys
-drysau</w>
-drysor</w>
-drystio</w>
-drên</w>
+drwydd</w>
+dry
+ds</w>
+du
 du</w>
-duw</w>
+dull</w>
+dulliau</w>
+dur</w>
 dw
 dw</w>
-dwch</w>
-dwe
-dwedodd</w>
-dwer</w>
+dwar</w>
 dweud</w>
-dwi'n</w>
-dwi</w>
-dwll</w>
-dwlu</w>
-dwpsyn</w>
-dwr</w>
-dwrci</w>
 dwy
 dwy</w>
-dwyieithog</w>
-dwylo</w>
 dwyn</w>
-dwyrain</w>
-dwyt</w>
-dwywaith</w>
+dwyol</w>
+dwys</w>
 dy
 dy</w>
 dych
 dych</w>
 dychwelyd</w>
+dydd
 dydd</w>
-dyddiau</w>
-dydi</w>
-dydw</w>
-dydy
-dydy'r</w>
-dydy</w>
-dydyn</w>
-dyfed</w>
+dyddiad</w>
+dyddio</w>
+dyddiol</w>
+dyddion</w>
+dyf
+dyfodol</w>
+dyfu</w>
 dyl
-dylai'r</w>
 dylai</w>
-dylan</w>
+dylan
+dylanwadu</w>
 dyle
 dylech</w>
-dyledion</w>
-dylem</w>
-dylet</w>
-dyletswydd</w>
-dylu</w>
-dyluniwyd</w>
-dylwn</w>
-dyma'r</w>
+dylid</w>
+dyluniad</w>
+dylunio</w>
+dym
 dyma</w>
-dymunwn</w>
+dymor</w>
+dymuno</w>
 dyn
 dyn</w>
-dyna'r</w>
 dyna</w>
 dynion</w>
+dynnu</w>
 dynol</w>
-dyro</w>
-dysg
-dysga</w>
+dys
+dys</w>
 dysgu</w>
-dysgwch</w>
-dyw</w>
-dyweda</w>
-dywedais</w>
+dysgwyr</w>
+dyst
+dystiolaeth</w>
+dywed
 dywedodd</w>
-dywyll</w>
-dân</w>
 dŵr</w>
-dŷ</w>
-e'n</w>
+e-
 e</w>
-eaidd</w>
+eang</w>
+ec
+eco
+econo
+economaidd</w>
+economi</w>
+ecosystemau</w>
+ed
 ed</w>
+edd
 edd</w>
-edr
+eddau</w>
+ediad</w>
+edig</w>
 edrych
 edrych</w>
-edrycha</w>
-edrychwch</w>
-edw
-edward</w>
+ee</w>
 ef
 ef</w>
 efallai</w>
+eff
+effaith</w>
+effeith
+effeithiau</w>
+effeithio'n</w>
+effeithio</w>
+effeithiol</w>
+effeithiolrwydd</w>
 effeithlon</w>
-efn</w>
-efo'r</w>
-efo</w>
-efrog</w>
+effeithlonrwydd</w>
+efno
+efnogi</w>
 eg
 eg</w>
 egl
-egluro</w>
-eglwys</w>
 egni</w>
+egwydd
+egwyddorion</w>
+ehan
+ehangach</w>
+ehangu</w>
 ei
 ei</w>
-eic</w>
 eich</w>
-eida
-eidal</w>
-eidaleg</w>
-eiddiau</w>
+eiddio</w>
+eiddiol</w>
 eiddo</w>
-eidio</w>
-eifio</w>
-eig</w>
+eiff
 eil
-eilen</w>
-eiliad</w>
+eiliaid</w>
 eill
-eillgarwch</w>
 ein
 ein</w>
-eintydd</w>
 eir
 eir</w>
-eira</w>
-eirafyrddiwr</w>
 eiriad</w>
-eiriadur</w>
-eiriau</w>
-eirydd</w>
+eirio
+eirio</w>
+eirn
 eis
-eis</w>
-eisi
-eisia</w>
-eisiaf</w>
 eisiau</w>
-eisio</w>
-eiste
-eistedd
+eisoes</w>
+eist
 eistedd</w>
-eistedda</w>
-eisteddwch</w>
+eite
+eitemau</w>
 eith
-eitha</w>
-eithas
-eithasol</w>
-eithrio</w>
+eithaf</w>
+eithiau</w>
+eithio</w>
+eithiol</w>
+eithlon</w>
+eithr
+eithrin</w>
 el
 el</w>
+ele
+electro
 eleni</w>
-elf
 elfen</w>
 elfennau</w>
-eliza</w>
-ell
-ellen</w>
-elli</w>
-elloedd</w>
+ellir</w>
+elu
 elw</w>
-em</w>
+elwa</w>
+elwir</w>
+em
+emate
+emo
+emosiynol</w>
+emp
 en
 en</w>
 enaid</w>
 enfawr</w>
-eng</w>
+enghr
+enghraifft</w>
+enghreiff
+enghreifftiau</w>
+eni
 eni</w>
-enin</w>
-enis</w>
-enn
-ennau</w>
-enni
+enion</w>
 ennill</w>
-ennin</w>
-ent
 ent</w>
-entyn</w>
 enw
-enw'r</w>
 enw</w>
+enwe
 enwedig</w>
 enwog</w>
+eple
 er
 er</w>
-era</w>
 eraill</w>
-erb
 erbyn</w>
-erbynnir</w>
-erdd
-ere</w>
-erf
-ergedd</w>
+eri
 erioed</w>
-erlyn</w>
+erion</w>
+ern</w>
+eron</w>
 ers</w>
+erth
 erthygl</w>
-eryn</w>
 es
 es</w>
-esbo
-esbonio</w>
-esg
-esgidiau</w>
-esgus
-esgusoda</w>
-esgusodwch</w>
-esmwyth</w>
-esperanto</w>
-estampes</w>
-etna</w>
+esblyg
+est
+estyn</w>
+et</w>
+eth
+ethol
 eto</w>
 eu
 eu</w>
-euliodd</w>
-euog</w>
-ewcaryo
-ewcaryot</w>
-ewcaryotau'n</w>
-ewch</w>
-ewyllys</w>
-ewythr</w>
-f'
-f'at
-f'atgoffa</w>
-f'enw</w>
+ev
+ewro
+ewrop</w>
+ewrope
+ewropeaidd</w>
 f</w>
 fa
 fa</w>
-fab</w>
+fabwysiadu</w>
 fach</w>
-fagddu</w>
-fagu</w>
-faid</w>
+faeth
+faetholion</w>
 faint</w>
+fal
 falch</w>
-fallai</w>
-fam
-fam</w>
-famal
-famaliaid</w>
 fan
 fan</w>
-fanaweg</w>
+fannau</w>
+fantais</w>
+fanteision</w>
+fanwl</w>
+faoedd</w>
 far
-farch
 farchnad</w>
-fardd
-farddoniaeth</w>
 farn</w>
-farw'r</w>
-fas
-fas</w>
-fase
-fasech</w>
-fasged</w>
-faswn</w>
+farnu</w>
+fasna
+fat
+fat</w>
+faterion</w>
+fath
 fath</w>
 fathau</w>
+fau</w>
 faw
-fawddyn</w>
 fawr</w>
-fawrth</w>
+fawro
 fe
-fe'n</w>
+fe'i</w>
 fe</w>
 fed</w>
-feddw
+fedd
+fedd</w>
+feddol</w>
 feddwl</w>
-feddy
-feddyg</w>
 feddygol</w>
-feic</w>
+fegan
+fegan</w>
+feganiaeth</w>
+fei
+feithrin</w>
 fel</w>
+fell
+fell</w>
 felly</w>
-felys</w>
 fen
-fenthyg</w>
+fen</w>
+fennau</w>
+fensiynol</w>
+fent
+fenyw</w>
 fer
 fer</w>
-ferber</w>
-ferch
 ferch</w>
-fercher</w>
-ferth</w>
+feth
+fewn
 fewn</w>
+feydd</w>
 ff
 ff</w>
-ffa
-ffair</w>
+ffac
+ffactorau</w>
+ffael</w>
 ffaith</w>
-ffasiynol</w>
-ffeith
-ffeithlon</w>
-ffeithydd</w>
+ffatri</w>
+ffe
+ffei
+ffene
 ffer
+fferm
 fferm</w>
-fferyllydd</w>
+ffermio</w>
+ffermwyr</w>
+ffermydd</w>
+ffesiynol</w>
 ffi
 ffi</w>
-ffia</w>
-ffig</w>
+ffiaeth</w>
+ffibr</w>
 ffil
-ffilm</w>
+ffilm
 ffilmiau</w>
-ffiseg</w>
-ffitio</w>
-fflat</w>
-ffliw</w>
+ffis
+ffl
+ffli
+ffo
+ffocw
+ffocws</w>
 ffodus</w>
-ffoniwch</w>
 ffor
+ffordd
 ffordd</w>
-fforddio</w>
+fform
+ffot
+ffotogra
+ffotograffiaeth</w>
+ffr
+ffrainc</w>
+ffram
+fframwaith</w>
+fframweithiau</w>
+ffran
 ffrangeg</w>
 ffredi
-ffres</w>
-ffreutur</w>
 ffri
+ffrin
 ffrind</w>
 ffrindiau</w>
-ffrisbi</w>
-ffrog</w>
+ffro
+ffrous</w>
+ffrwy
+ffrwythau</w>
 fft</w>
+ffu
 ffur
+ffurf
+ffurf</w>
+ffurfi
 ffurfio</w>
-ffurflen</w>
+ffurfiol</w>
+ffuriau</w>
 ffwrdd</w>
-ffyl</w>
-ffylau</w>
-ffyn</w>
+ffydd</w>
+ffyn
+ffynhon
+ffynhonnell</w>
+ffynonellau</w>
 ffyr
-ffyrc</w>
-ffyrnigrwydd</w>
-ffêr</w>
+ffyrdd</w>
 ffôn</w>
 fi
 fi</w>
-fia</w>
-fiadau</w>
-ficr
-ficrosgop</w>
-fier</w>
-fil
-fila</w>
-filwyr</w>
+fide
+fiden
+fideo</w>
+fil</w>
+fio
 fio</w>
+fion</w>
+fiotigau</w>
+fitam
+fitaminau</w>
+fiwch</w>
 fl
+flae
 flaen</w>
-flanodd</w>
-flas</w>
-flasus</w>
-flen</w>
-fli
-flin</w>
-flinedig</w>
-flodau</w>
+flaeno
+flaenorol</w>
 flwyddyn</w>
+flyn
 flynyddoedd</w>
 fn</w>
-fny
-fnyddio</w>
-fnyddir</w>
+fni
+fnidiaeth</w>
+fo
 fo</w>
-focs</w>
 fod
 fod</w>
 fodd</w>
-fodiaith</w>
-foedd</w>
-foel</w>
-fol</w>
-fon</w>
-fory</w>
+fodi</w>
+fodol</w>
+fodydd</w>
+foe
+for
 fr
 fra
-frasil</w>
-frathu</w>
-fraw
-frawd</w>
-frawdde
-frawddeg</w>
-frawddegau</w>
-frechdanau</w>
-frecwast</w>
-frifais</w>
-frigad</w>
-frod</w>
-frodyr</w>
-frog</w>
-fror</w>
-frwsel</w>
-frwydro</w>
+fre
+freuddwyd</w>
+frwy
+fry
+fryd</w>
+frydol</w>
 fu
 fu</w>
-fuan</w>
-fudr</w>
-fwg</w>
-fwnci</w>
+fudd
+fudd</w>
+fuddiol</w>
+fudds
+fus
+fwr
+fwrdd</w>
 fwy
 fwy</w>
 fwyaf</w>
+fwyd</w>
+fwydydd</w>
+fwyn
 fwyta</w>
 fy
 fy</w>
+fyd-eang</w>
 fyd</w>
+fydau</w>
 fydd
 fydd</w>
+fyddai'n</w>
 fyddai</w>
-fyddi</w>
 fyddwch</w>
-fyddwn</w>
 fyf
-fyfyriwr</w>
 fyfyrwyr</w>
+fyn
+fyn</w>
 fynd</w>
-fyr</w>
+fyne
+fynion</w>
+fyny</w>
 fyw</w>
+fywyd</w>
 g</w>
 ga
-ga</w>
+gach</w>
 gad
-gad</w>
 gadael</w>
-gadair</w>
+gadar
+gadarn
 gadarn</w>
-gadawodd</w>
+gadarnhaol</w>
 gadewch</w>
 gadw</w>
 gae
-gaeaf</w>
 gael</w>
-gaeodd</w>
 gaeth</w>
-gaethoch</w>
-gaf</w>
-gafodd</w>
+gaethau</w>
+gai
+gai</w>
+gaidd</w>
 gais</w>
 gal
-galan</w>
-galed</w>
-galetach</w>
 gall
 gall</w>
-galla</w>
-gallem</w>
+gallai</w>
+gallant</w>
 gallu</w>
+galluogi</w>
 gallwch</w>
+gallwn</w>
 galon</w>
 galw</w>
-galwn</w>
-galwodd</w>
 gam
-gamera</w>
-gamgymeriad</w>
-gampfa</w>
 gan
 gan</w>
-gancr</w>
-gandd
 ganddi</w>
 ganddo</w>
-ganddyn</w>
+ganddynt</w>
+ganfod</w>
 ganiatáu</w>
-ganndo</w>
-ganol</w>
+ganlyn
+ganlyniad</w>
+ganlyniadau</w>
+ganol
 ganolbwyntio</w>
-ganwyd</w>
+ganolfan</w>
+ganrif</w>
 gar
 gar</w>
-garb
-garbon</w>
-gardd</w>
-garddio</w>
-garddwr</w>
-gardio</w>
+gardiau</w>
 gariad</w>
-garreg</w>
-garu</w>
+gartref</w>
 garwch</w>
-gas
+gasgl
 gasglu</w>
-gastell</w>
-gasáu</w>
-gath</w>
-gau'r</w>
 gau</w>
-gawn</w>
-gddu</w>
 ge
+ge</w>
 ged</w>
 gedd</w>
 gedig</w>
-geffyl</w>
-gefn</w>
-geisi
-geisio'n</w>
+gedu</w>
+gef
+gefno
+gefnogi</w>
+geg</w>
+gei
+geir</w>
+geiriau</w>
+geisio</w>
+gel
+gell</w>
+gellid</w>
+gellir</w>
+gelu</w>
+gemau</w>
+gen
 gen</w>
-genefa</w>
-geni</w>
+gene
+genedlaethol</w>
 genn
+genny
 gennych</w>
-gennyf</w>
 gennym</w>
-gennyn</w>
-gennyt</w>
 ger
 ger</w>
-gerb
-gerbydau</w>
-gerdd
-gerdded</w>
-gerddoriaeth</w>
-gerdyn</w>
-gerllaw</w>
-gest</w>
-gfyr</w>
+gh
+gho
+ghorydd</w>
+ghr
 gi
+gi'r</w>
 gi</w>
-giers</w>
+giau</w>
+gidol</w>
+gig</w>
 gilydd</w>
-ginio'n</w>
-ginio</w>
 gion</w>
-gitâr</w>
+gis</w>
 gl
-gla
-gladd</w>
+gl</w>
 glan
-glanhewch</w>
+glas
 glas</w>
-glasurol</w>
-glaw</w>
-gldar
-gldarth</w>
-gleis</w>
-gleisi
-gleision</w>
-glo</w>
-gloch</w>
-glwb</w>
-glywais</w>
+gle
+glefydau</w>
+glei
+gli
+glir</w>
+gloi</w>
 go
+go</w>
 gob
-gobeith
 gobeithio</w>
-gobeithiodd</w>
-goc</w>
-goch</w>
+godd</w>
+godi</w>
 goe
-goeden</w>
-goedw
-goedwig</w>
+goed
+goedd</w>
+goedwi
+goedwigo</w>
 gof
-goff
-goffa</w>
-goffi</w>
-gofnodi</w>
+gofal
+gofal</w>
 gofod</w>
+gofre
+gofrestru</w>
 gofyn</w>
-gofynnais</w>
-gofynnodd</w>
-gofynodd</w>
+gofynion</w>
+gofynn
+gogle
+gogledd</w>
 gol
 gol</w>
 golau</w>
-golch
-golchwch</w>
+gole
 goleu
-goleue
-goleuedi
-goleuedigaeth</w>
-goleuni</w>
-goleuo</w>
-golff</w>
-goll</w>
-golled</w>
-gomiwnydd</w>
+golion</w>
+goll
+golli</w>
+gollwng</w>
+golwg</w>
+golygu</w>
 gon</w>
+gonol</w>
 gor
 gor</w>
-gorau'n</w>
 gorau</w>
-gorff
-gorffenn
+gorch
+gorffe
+gorffen
 gorffennol</w>
-goriad</w>
-gorllewin</w>
-gormod</w>
-gornel</w>
-goroesi</w>
-gorsaf</w>
+gorffor
+gorfodi</w>
+gorm
+gormodol</w>
 gorwedd</w>
 gos
-gos</w>
-gosaf</w>
-gosfa</w>
-gosodwyd</w>
-goswch</w>
+gosod</w>
+gosodiadau</w>
+gost
+gost</w>
+gostyngiad</w>
 gr
 gr</w>
 gra
-gradd
-graddiais</w>
-graw
-grawnafal</w>
-gredid</w>
+graff
+graffu</w>
+gram
+gramadeg</w>
+grant</w>
+grawn</w>
+gre
+gredig</w>
+greiddio</w>
+greu</w>
 gri
-grisiau</w>
-gristion</w>
+gro
+groe
+grw
 grwpiau</w>
+grwydd</w>
+gry
+gryf
+grym
 grym</w>
-grynfeydd</w>
-grysiau</w>
-grêt</w>
 grŵp</w>
+gu
 gu</w>
-guinness</w>
 gw
 gwa
+gwaed</w>
 gwaeth
-gwaetha</w>
+gwaethaf</w>
+gwahan
 gwahaniaeth</w>
-gwahardd</w>
-gwair</w>
+gwahanol</w>
 gwaith</w>
-gwallt</w>
+gwall
 gwar
-gware
-gwared</w>
-gwaredu</w>
-gwas
-gwasgwch</w>
-gwastraffu'ch</w>
+gwarch
+gwartheg</w>
+gwasan
+gwasanaeth</w>
+gwastraff</w>
 gwbl</w>
 gwch</w>
 gwe
 gwefan</w>
-gweigion</w>
+gwei
 gweith
-gweithi
-gweithia</w>
+gweithdrefnau</w>
+gweithgar
+gweithgaredd</w>
+gweithgareddau</w>
 gweithio'n</w>
-gweithio'r</w>
 gweithio</w>
-gweithion</w>
-gweithiwch</w>
-gweithiwr</w>
+gweithred
+gweithrediadau</w>
+gweithredol</w>
+gweithredu</w>
+gweithwyr</w>
 gwel
-gwelaf</w>
-gwelais</w>
-gwelaist</w>
 gweld</w>
+gwele
+gweledigaeth</w>
+gwell</w>
 gwella</w>
-gwelodd</w>
-gwelon</w>
-gwelsoch</w>
-gwelwch</w>
-gwely'n</w>
-gwely</w>
-gwen
-gwena</w>
-gwenasant</w>
-gwener</w>
-gwenwch</w>
+gwelwyd</w>
 gwer
-gwers</w>
+gwersi</w>
 gwerth
 gwerth</w>
-gwertha</w>
-gwerthfa
-gwerthfawrogi'r</w>
-gwerthwch</w>
-gwestiwn</w>
+gwerthfawr</w>
+gwerthfawro
+gwerthoedd</w>
+gwerthu</w>
+gwerthuso</w>
 gwi
-gwin</w>
 gwir</w>
+gwirfodd
 gwirio
 gwirionedd</w>
-gwirioni</w>
-gwisg</w>
-gwisgo
-gwisgo'r</w>
+gwirioneddol</w>
+gwis
 gwisgo</w>
-gwisgodd</w>
+gwl
 gwlad</w>
+gwladol</w>
+gwlaidd</w>
+gwledig</w>
+gwledydd</w>
+gwlei
+gwleidyddol</w>
+gwm
 gwmpas</w>
 gwn
-gwna</w>
-gwnaeth</w>
-gwnaethon</w>
-gwne
-gwneler</w>
-gwnes</w>
-gwnest</w>
 gwneud</w>
 gwr
 gwr</w>
-gwraig</w>
 gwran
-gwrandaw
-gwrandawa</w>
-gwrandewch</w>
-gwrando</w>
-gwrw</w>
+gwrdd</w>
+gwres</w>
+gwrs</w>
+gwrth
+gwrth-
+gwrthdaro</w>
+gwrthfiotigau</w>
+gwrthocsi
+gwrthocsidyddion</w>
 gwy
-gwybo
 gwybod</w>
 gwybodaeth</w>
-gwybododd</w>
+gwybodus</w>
+gwybyddol</w>
 gwych</w>
 gwydd
 gwydd</w>
-gwyddbwy
-gwyddbwyll</w>
-gwyddodd</w>
 gwyddoniaeth</w>
-gwyddorau</w>
 gwydr</w>
-gwyli
-gwylio'r</w>
-gwylio</w>
-gwyliwch</w>
-gwyliwn</w>
+gwyliau</w>
 gwyllt</w>
 gwyn</w>
-gwyntog</w>
+gwyr</w>
+gwyrdd</w>
 gy
-gychwyn</w>
 gyd
 gyd</w>
-gyda
 gyda'i</w>
 gyda'r</w>
-gyda'u</w>
 gyda</w>
 gydag</w>
+gydd</w>
+gydnabod</w>
+gydol</w>
 gyf
-gyfaill</w>
+gyfan</w>
 gyfar
-gyfarwydd</w>
-gyfarwyddiadau</w>
+gyfathrebu</w>
 gyfeill
 gyfeillgar</w>
+gyfeirio</w>
 gyfer</w>
-gyffur
-gyffuriau</w>
-gyfieithu</w>
+gyffredi
+gyffredin</w>
+gyffredinol</w>
 gyfl
-gyflenw
-gyflenwi</w>
-gyflwynwyd</w>
+gyflawni</w>
+gyfle</w>
+gyfleoedd</w>
+gyflwyno</w>
 gyflym</w>
 gyfnod</w>
-gyfododd</w>
+gyfoethog</w>
+gyfr
 gyfraith</w>
+gyfrannu</w>
+gyfrif
 gyfrifol</w>
-gyfrinachol</w>
-gyfrinair</w>
-gyfwng</w>
+gyfrwng</w>
+gyfyng
+gyh
+gyhoedd
+gyl
+gylch</w>
 gym
-gymaint</w>
+gymdeith
+gymdeithas</w>
+gymdeithasol</w>
+gyme
+gymell</w>
 gymer
-gymeriad</w>
-gymharol</w>
-gymhellion</w>
+gymharu</w>
+gymhe
 gymhleth</w>
 gymorth</w>
-gymr
 gymraeg</w>
 gymru</w>
-gymydog</w>
+gymryd</w>
+gymuned</w>
+gymwys</w>
 gyn
-gynff
-gynffon</w>
-gynger
-gyngerdd</w>
-gynherddau</w>
-gynllun</w>
+gyn</w>
+gynaliadwy</w>
+gyngor</w>
+gynhyrch
+gynhyrchion</w>
+gynhyrchu</w>
+gyni
+gynllunio</w>
 gynn
-gynnar</w>
-gynni</w>
+gynnal</w>
 gynnig</w>
-gynnoch</w>
-gynnon</w>
+gynnwys</w>
+gynnydd</w>
 gynnyrch</w>
-gynru</w>
-gynted</w>
-gynulleidfa</w>
-gyraeddasoch</w>
-gyrhaeddaist</w>
+gynradd</w>
+gyntaf</w>
+gynyddol</w>
+gynyddu</w>
+gyr
+gyrch
+gyrch</w>
+gyrchol</w>
+gyrfa</w>
 gyrraedd</w>
 gyrru</w>
-gysgodd</w>
-gysgu</w>
+gyson</w>
+gyst
+gysy
+gysyllt
+gysylltiad</w>
+gysylltiedig</w>
 gysylltu</w>
-gytseiniaid</w>
+gyt
+gyth
+gywir</w>
+gê
 gêm</w>
-gŵn</w>
-gŵr</w>
+h</w>
 ha
+had
+had</w>
 hadau</w>
 hae
-haear
-haearn</w>
 haf</w>
-halen</w>
-hallwedd</w>
+hal
+hali
+haliwyd</w>
+ham
 han
-haniaeth</w>
+hane
+hanes</w>
+hanesyddol</w>
+hanfodol</w>
+hangen</w>
 hanner</w>
-hannibyniaeth</w>
+hanol</w>
 haol</w>
+hap
+hap</w>
 hapus</w>
 har
+hardd
 hardd</w>
-harddangos</w>
-harol</w>
+harddwch</w>
+haru</w>
+hau'r</w>
+hau</w>
 haul</w>
+haus</w>
 haw
 hawdd</w>
 hawl</w>
-hda
-hdad</w>
+hawliau</w>
+haws</w>
 he
-heag</w>
-heb
 heb</w>
-hebddi</w>
 hed
 hedd
 heddi
 heddiw</w>
 heddlu</w>
-heddw
-heddwas</w>
-heddwch</w>
-hedfan</w>
+hedl
+hedlu</w>
+hef
 hefyd</w>
 hei
-hei</w>
-heintio</w>
+heint
 hel
-hela'n</w>
-hellion</w>
-helmedau</w>
-helo</w>
+helaeth</w>
 help
-helpais</w>
 helpu</w>
-helpwch</w>
-helô</w>
 hen
 hen</w>
-henei
-heneiddio</w>
-heno</w>
-henw</w>
 her
-herbyn</w>
-herdd
-herddau</w>
+her</w>
+heredd</w>
+heriau</w>
+herio</w>
 heriol</w>
-herwgipio</w>
-het</w>
-heulog</w>
-hewch</w>
+herwydd</w>
+hi
 hi'n</w>
-hi'r</w>
 hi</w>
+hin
+hins
+hinsawdd</w>
+hir
 hir</w>
-hiselder</w>
+hirdymor</w>
+hle
+hleth
 hleth</w>
+hlethdodau</w>
 ho
-hoch
-hochr</w>
-hoci</w>
-hoeddir</w>
 hoff
-hoff</w>
-hoffi'r</w>
 hoffi</w>
-hoffwn</w>
-hofr
-hofren
-hofrenfa
-hofrenfad</w>
-hokkaido</w>
+hol
+holl
+holl</w>
+hollbwysig</w>
 hollol</w>
 hon
 hon</w>
-honni</w>
+hongl
 honno</w>
-honnodd</w>
-hosib</w>
-hreatain</w>
-hufen</w>
-hugain</w>
+horm
+hormonau</w>
+ht
+hu
+hun
 hun</w>
-hunanol</w>
+hunain</w>
+hunan
+hunan-
+hunaniaeth</w>
+hwb</w>
+hwn
 hwn</w>
+hwnn
 hwnnw</w>
-hwrê</w>
+hwnt</w>
 hwy
-hwyad
-hwyaden</w>
+hwy</w>
+hwyl
 hwyl</w>
-hwyneb</w>
+hwyluso</w>
 hwyr</w>
-hwyrach</w>
+hwys
+hwysfawr</w>
+hwyso</w>
 hy
-hyd
+hyblyg
+hyblyg</w>
+hyblygrwydd</w>
+hybu</w>
 hyd</w>
 hyder
+hyder</w>
 hyderus</w>
-hydra
-hydradol</w>
-hydradu</w>
-hydre
-hydref</w>
-hydrefol</w>
-hydrefwy
-hydrefwynt</w>
+hydro
+hydrogen</w>
+hydrolig</w>
 hyffor
-hyfforddwr</w>
-hyfryd</w>
-hygoel</w>
-hyll</w>
+hyfforddi</w>
+hyfforddiant</w>
+hygyrch</w>
+hylch</w>
+hyli
+hyn
 hyn</w>
 hynn
 hynny'n</w>
 hynny</w>
 hynod</w>
-hyogo</w>
-hyrfu</w>
-hysbysebu</w>
-hystafell</w>
-hŷ
-hŷn</w>
+hyrch
+hyrwy
+hyrwyddo</w>
+hysb
+hysbys
+hysbys</w>
+hysbyse
+hystyried</w>
+hytrach</w>
 i'
 i'ch</w>
-i'm</w>
 i'n</w>
 i'r</w>
 i'w</w>
 i</w>
 ia
-ia'r</w>
 ia</w>
+iach
 iach</w>
+iachach</w>
 iad
 iad</w>
+iadau'r</w>
 iadau</w>
+iadol</w>
 iadu</w>
 iadur</w>
+iadwy</w>
 iaeth</w>
-iaf</w>
-iafol</w>
+iaethau</w>
 iai
 iaid</w>
-iais</w>
 iaith</w>
-ian
+ial</w>
 ian</w>
-ianc</w>
-iannell</w>
-iard</w>
-iataodd</w>
-iateir</w>
+iant</w>
+iat
 iatáu</w>
+iau'r</w>
 iau</w>
+iawn
 iawn</w>
-ic
-icenn
-icennu</w>
+iawnder</w>
 id</w>
-idd
+idau</w>
 iddi</w>
 iddo</w>
-iddyn</w>
 iddynt</w>
-idiau</w>
 ie
-ie</w>
-iech
 iechyd</w>
-ieir</w>
 ieith
 ieithoedd</w>
-ieithog</w>
-ieithu</w>
-ieithydd</w>
-ieithyddiaeth</w>
-ieithyddion</w>
-ifan
+ies</w>
+ieu
+ieuen
+ieuenct
+ieuenctid</w>
+if
 ifanc</w>
+ifau</w>
 ig</w>
-igion</w>
-igwr</w>
-il
-ildiwch</w>
-ill</w>
-ilydd</w>
-imâm</w>
 in
 in</w>
-ina</w>
-ince
-inception</w>
-ingley</w>
-inio</w>
-innau</w>
+inau</w>
+incwm</w>
+ing
+ing</w>
 inni</w>
-innir</w>
-io'i</w>
+inoedd</w>
+inte
+integredig</w>
+integreiddio</w>
+io
+io'n</w>
+io'r</w>
 io</w>
 iodd</w>
+ioed</w>
+iog</w>
+iogrwydd</w>
+iol
+iol</w>
+iolaeth</w>
+iolrwydd</w>
+ion
 ion</w>
-ipio</w>
+ios</w>
 ir</w>
+is
+is-
 is</w>
-isel
-iselder</w>
-iseldi
-iseldireg</w>
-islam</w>
-ith
-ith</w>
-ithau</w>
-iwch</w>
-iwer
-iwerdd
-iwerddon</w>
-iwerydd</w>
+ise
+isel</w>
+isod</w>
+israel</w>
+iw
+iwm</w>
 iwr</w>
-iâ</w>
-iâr</w>
 ja
-jac
-jack</w>
-jam</w>
-jame
-james</w>
-japan</w>
-japaneaidd</w>
 jo
-joiwch</w>
-jones</w>
-juventus</w>
-jyst</w>
-jîns</w>
 k</w>
-ken</w>
-kha
-khalifa</w>
-kk
-kkai
-kkaido</w>
-ko</w>
-kobe</w>
-ky
-kyoto</w>
+ka</w>
+l-
 l</w>
 la
-la'n</w>
+labor
+labordy</w>
 lach</w>
 lad</w>
 ladau</w>
-ladd
-laddwyd</w>
-laf</w>
+ladd</w>
+laeth</w>
+lafur</w>
 lai</w>
-lamp</w>
 lan
-lan</w>
-landr
-landreg
-landreger</w>
-lanha
-lanhau'r</w>
-las</w>
-lasus</w>
-lat</w>
-latfia</w>
-lau'n</w>
 lau</w>
-laurie</w>
 law
-lawd</w>
+law</w>
 lawer</w>
-lawnir</w>
-lawnt</w>
+lawn</w>
 lawr</w>
-layla</w>
+lawrlwyth
+lawrlwytho</w>
 lch</w>
 le
 le</w>
+led
 led</w>
+ledd</w>
+ledig</w>
+ledled</w>
+ledu</w>
+ledydd</w>
+lefe
 lefel</w>
-lefyd</w>
+lefelau</w>
 leg</w>
+legau</w>
+legol</w>
 lei
 leiaf</w>
-leidr</w>
+leid
+leiddio</w>
+leidio</w>
+leidyddol</w>
+leihau'r</w>
+leihau</w>
+leisio</w>
+len
 len</w>
-lenw
-lenwi'r</w>
-ler</w>
-letach</w>
-letau</w>
-leth</w>
+lenni</w>
+lenwi</w>
+leoedd</w>
+leol</w>
+ler
+les</w>
+let
 leu
-lewis</w>
-lexander</w>
-lg</w>
+leu</w>
 li
-licio</w>
+li</w>
+liad</w>
+liadau</w>
+liau</w>
 lid</w>
-lifa</w>
-linnaeaidd</w>
+liedig</w>
+lig</w>
+lin
+lin</w>
+linell
+lini
+liniaru</w>
 lio</w>
-liodd</w>
-lion</w>
-liw</w>
-liwiau</w>
-liz
-liz</w>
-liza</w>
+liol</w>
+lir</w>
+lith
+lith</w>
+liwn</w>
 ll
 ll</w>
 lla
+lla'r</w>
 lla</w>
+llach</w>
+llad</w>
 llaeth</w>
 llai</w>
+llall</w>
 llan
-llanwpo</w>
+llau</w>
 llaw</w>
-llawen</w>
 llawer</w>
+llawiau</w>
 llawn</w>
-llawr</w>
 lle
 lle</w>
 lled</w>
-llef
-llefau</w>
-llefrith</w>
-llein
-lleiniau</w>
+lledae
+llei
+lleid
+lleihau'r</w>
+lleihau</w>
 llen
-llenyddiaeth</w>
+llen</w>
 lleol
-lleoli</w>
-lleolir</w>
-lles
-llestri</w>
+lleol</w>
+lleoliad</w>
+lleoliadau</w>
+lles</w>
+llesiant</w>
+llewi
 llewin</w>
-llf
-llfwrdd</w>
+llgor</w>
 lli
+lli</w>
+lliad</w>
+lliannau</w>
+lliannol</w>
+lliant</w>
+lliau</w>
 llid</w>
-llin
-llinell</w>
-llinyn</w>
+llini
+llio</w>
 llion</w>
-llith
-llithrig</w>
+llir</w>
 lliw</w>
-lliwio</w>
 llo
+lloedd</w>
 lloegr</w>
 llol</w>
-llond</w>
-llong</w>
-llongyfarchiadau</w>
-llosgodd</w>
+llon
+llt
 llt</w>
+llti
+lltiedig</w>
+lltir</w>
+llu
+llun
 llun</w>
-llundain</w>
-llwch</w>
-llwedd</w>
-llwglyd</w>
+lluni
+lluniau</w>
+llunio</w>
+lluos
+llwy
+llwybr</w>
+llwyddiannus</w>
 llwyddiant</w>
-llwyddo</w>
-llwynog</w>
+llwyr</w>
 lly
-lly</w>
-llyd</w>
-llydaweg</w>
 llyf
 llyfr</w>
-llyfrau</w>
-llyfrgell</w>
 llyg
-llygad</w>
+llyga
 llygaid</w>
-llygod</w>
-llyll</w>
-llyn</w>
-llynedd</w>
-llyseu
-llyseuwr</w>
-llyseuwraig</w>
+llygredd</w>
+llym</w>
+llys
+llys</w>
 llysiau</w>
-llyswennod</w>
-llythyr</w>
+llyth
+llythren
+llythrennedd</w>
+llywodr
+llywodraeth
+llywodraeth</w>
+llywodraethu</w>
 lo
+lo'n</w>
 lo</w>
-loc</w>
-lod</w>
-loegr</w>
-logi</w>
+lodau</w>
+lon
 lon</w>
+londeb</w>
 loni</w>
-losin</w>
-loves</w>
+lonrwydd</w>
+lu
 lu</w>
-lun</w>
-lundain</w>
-lwc</w>
+lunio</w>
+lus</w>
+lw
 lwch</w>
-lwg</w>
-lwybr</w>
-lwydd</w>
-lwyddo</w>
+lwy
+lwyr</w>
+lwyth
 ly
-lyf
-lyfr</w>
-lyfrau</w>
+lydd</w>
+lyn
 lyn</w>
-lynwch</w>
+lynedd</w>
+lys
 lys</w>
-lywed</w>
-lân</w>
+lysiau</w>
+lywodr
+lywodraeth</w>
 m</w>
 ma
-ma'
-ma'r</w>
-ma's</w>
 ma</w>
-mab</w>
-mac</w>
-maddau</w>
+mabwysiadu</w>
 mae
-mae'ch</w>
-mae'i</w>
 mae'n</w>
 mae'r</w>
 mae</w>
 maen</w>
-maeneg</w>
+maent</w>
+maes</w>
+maeth
+maeth</w>
+maethol</w>
+maetholion</w>
+mag
+magne
+magnetig</w>
 magu</w>
+mai'r</w>
 mai</w>
-mair</w>
+maidd</w>
+maint</w>
 mam
-mam</w>
-mamau</w>
-mamiaith</w>
+mamolaeth</w>
 man
 man</w>
-manaeg</w>
+mannau</w>
+manteision</w>
+manwl</w>
+manylion</w>
 mar
 march
-marchnata</w>
-mari'n</w>
-mari</w>
-maria</w>
-marn</w>
+marchnad</w>
 marw</w>
-marwolaeth</w>
 mary</w>
-matau</w>
+mas</w>
+masna
+masnachol</w>
+masnachu</w>
+mat
+mater</w>
+materion</w>
+math
+math</w>
+mathau</w>
+mathemate
 mathemateg</w>
-maw
+matig</w>
+mau</w>
 mawr</w>
-mawrion</w>
-mayuko</w>
 me
-medau</w>
+mecan
 medd
-meddai</w>
-meddw
-meddwi</w>
 meddwl</w>
+meddy
 meddyg</w>
-medi'r</w>
-medr
-medru</w>
-meg</w>
-megan</w>
-meic</w>
-mel
-melan
-melanie</w>
-melff
-melffast</w>
-melyn</w>
+meddygi
+meddygol</w>
+medi</w>
+medrau</w>
+megis</w>
+mei
+meithrin</w>
 men
-menia</w>
-menig</w>
-mennad</w>
-menter</w>
-menyn</w>
+men</w>
+ment
+mentrau</w>
+menywod</w>
 mer
-merch</w>
+merched</w>
 mesur</w>
+mesurau</w>
+meth
+methan</w>
 methu</w>
+mewn
 mewn</w>
 mewnol</w>
 meysydd</w>
 mh
-mhar
-mharch
-mharchu</w>
-mharis</w>
-mharo
-mharot</w>
-mhen</w>
 mho
-mhob
-mhobman</w>
-mhowys</w>
-mhriodi</w>
-mhrofi</w>
-mhwy
-mhwynt</w>
+mhob</w>
 mi
-mi'n</w>
 mi</w>
-miad</w>
-miau</w>
+micro
+mig</w>
 mil
-mill
-milltir</w>
-milwyr</w>
+milwrol</w>
 min
-min</w>
-mintai</w>
 mis</w>
-miwnydd</w>
 ml
-mlwydd</w>
 mlynedd</w>
 mo
-mo'r</w>
+mod
 mod</w>
 modd</w>
-moddion</w>
+mode
+model</w>
+modern</w>
+modur</w>
+moe
+moesegol</w>
 monitro</w>
 mor
 mor</w>
-morfi
-morfil
-morfil</w>
-morfilod</w>
-moron</w>
-morwr</w>
-moston</w>
-moyn</w>
+mos
 mp
 mp</w>
 mpas</w>
-mpfa</w>
-mr
-mr</w>
-mrai
-mraich</w>
-mrawd</w>
-mryste</w>
-muiriel</w>
+ms</w>
+mud
+mudiad</w>
 mun
-munud</w>
-munwn</w>
-mw
 mwy
 mwy</w>
 mwyaf</w>
+mwyn
 mwyn</w>
+mwynau</w>
 mwynhau</w>
-mwynhewch</w>
-mwyth</w>
+my
 myf
-myfy
-myfyrio</w>
-myfyriwr</w>
-myfyrwraig</w>
+myfyri
 myfyrwyr</w>
 myn
 mynd</w>
 myne
 mynediad</w>
-mynydd</w>
-mâm</w>
-mêl</w>
+mynych
 môr</w>
 n</w>
 na
-na'i</w>
 na'r</w>
 na</w>
 nabod</w>
 nac</w>
+nach</w>
+nad
 nad</w>
-naddo</w>
-naddwr</w>
-nadol
-nadolig</w>
+naeth</w>
 naf</w>
-nafa
-nafal</w>
-nag
 nag</w>
-nage</w>
-nain</w>
-nal
-nald</w>
-nanc
-nancy</w>
-nant</w>
-nas
+naill</w>
 nas</w>
-nasant</w>
-nata</w>
+nasoedd</w>
+nasol</w>
+nat
+natur</w>
 naturiol</w>
 nau</w>
-naw</w>
-nawfed</w>
 nawr</w>
-nd</w>
-ndiau</w>
-ndo</w>
+nc</w>
+ndir</w>
 ne
 ne</w>
-neall</w>
 neb</w>
-ned
 nedd</w>
+neddol</w>
 nedig</w>
 nedl
-nedlaeth
 nedlaethol</w>
-nef</w>
-nefa</w>
-nefoedd</w>
 neg</w>
-negol</w>
+nege
+negy
+negyddol</w>
 nei
-neidia</w>
-neith
-neithiwr</w>
-nel</w>
+nell
 nell</w>
-nen
-nendwr</w>
+nellau</w>
 ner</w>
-neri</w>
+nerth
 nes</w>
-nesa</w>
 nesaf</w>
+nesau</w>
+neu
 neu'n</w>
+neu'r</w>
 neu</w>
 neud</w>
+neuth
 newi
+newid
 newid</w>
-newidi
-newidiodd</w>
-newy
+newidiadau</w>
+newydd
 newydd</w>
 newyddion</w>
-newynog</w>
-nf
-nfor</w>
+nfa</w>
 ng
 ng</w>
-ngalw</w>
-ngardd</w>
 ngh
-nghae
-nghaerdydd</w>
-nghan
-nghanada</w>
-nghanol</w>
-nghar
-nghariad</w>
-ngharu</w>
-nghas
-nghasnewydd</w>
-nghasáu</w>
-nghau</w>
-nghoes</w>
-nghrogi</w>
-nghydwybod</w>
-nghyf
-nghyfrifiadur</w>
-nghyfrinach</w>
-nghymal</w>
+nghy
+nghym
 nghymru</w>
-ngle
-ngley</w>
-ngo
-ngog
-ngogle
-ngogledd</w>
-ngwaith</w>
-ngyfarchiadau</w>
-ngŵr</w>
 nh
-nhad</w>
-nhau</w>
-nhe
-nheulu'n</w>
-nhewch</w>
-nho
-nhoky
-nhokyo</w>
+nhi
 nhw'n</w>
 nhw</w>
-nhŷ</w>
 ni
 ni'n</w>
 ni'r</w>
 ni</w>
-nibyn
-nibyniaeth</w>
+nia</w>
+niad</w>
+niadau</w>
+niaeth</w>
+niaethau</w>
+niau</w>
+nid
 nid</w>
+nidog</w>
 nifer</w>
 nig</w>
-nigr
-nigrwydd</w>
-nilyn</w>
-nio'n</w>
+nill</w>
 nio</w>
-nipah</w>
+niol</w>
 nir</w>
-niwlog</w>
-nn
-nnae
-nnaeaidd</w>
+nist
+nitro</w>
+niw
+niwed</w>
+niwei
+niweidiol</w>
+nni</w>
 no
 no</w>
 nod
 nod</w>
-nodd</w>
-noddau</w>
+nodau</w>
+nodedig</w>
+nodi'r</w>
 nodi</w>
-nodiadau</w>
-nodiadur</w>
 nodir</w>
-nodol</w>
-nodwe
 nodwedd
-nodweddiad
-nodweddiadol</w>
-nofi
-nofio</w>
-nofiodd</w>
-nofion</w>
+nodweddion</w>
+nodwyd</w>
 nog</w>
 nol</w>
-non</w>
 nor
-norma
-normal</w>
-norman
-normandi</w>
+norol</w>
+norwy</w>
 nos</w>
-noswaith</w>
-nsio</w>
+nt
 nt</w>
-ntio</w>
-ntog</w>
-nwydd
-nwydda
-nwyddau'n</w>
-nwyddau</w>
+ntiau</w>
+ntyn</w>
+nu</w>
+nwch</w>
+nwy
+nwyon</w>
 ny
+nydau</w>
 nydd
-nyddiadur</w>
-nyweg</w>
+nydd</w>
+nyddi
+nyddiaeth</w>
+nyddio</w>
+nyn</w>
+nywod</w>
+nï
+nïau</w>
+o'ch</w>
 o'i</w>
-o'm</w>
 o'n</w>
 o'r</w>
 o'u</w>
 o</w>
+oau</w>
 ob
-obam
-obama</w>
-obe</w>
-obsesiwn</w>
+obr</w>
+oc
+och
 och</w>
-ocs</w>
+ochr</w>
+ocsi
 od
 od</w>
-oda</w>
 odau</w>
 odd
 odd</w>
+oddef
 oddi</w>
-oddiad</w>
-oddwch</w>
-ododd</w>
+odi</w>
+odiad</w>
+odiadau</w>
+odol</w>
+odr
 odus</w>
-odwch</w>
-odwyd</w>
-ody
-odyr</w>
 oe
-oe</w>
+oed
 oed</w>
 oedd
 oedd</w>
-oedde
-oedden</w>
-oeddent</w>
-oeddet</w>
-oeddir</w>
 oeddwn</w>
-oeden</w>
-oedi
-oedi</w>
-oediwr</w>
+oedolion</w>
+oedran</w>
+oedwi
 oegr</w>
-oel</w>
-oen</w>
-oeni</w>
-oer</w>
+oer
 oes</w>
+oeth
 oeth</w>
 oethog</w>
 of
-ofer
-ofergoe
-ofergoelion</w>
+of</w>
+ofal
+ofalus</w>
+offer
+offer</w>
+offeryn</w>
 ofn</w>
 ofyn</w>
-ofynnodd</w>
+ofynnol</w>
+og
 og</w>
-oher
+ogaeth</w>
+ogaethau</w>
+ogaidd</w>
+ogen
+ogi
+ogi</w>
+oginio</w>
+ogra
+ogrwydd</w>
+ogyst
+ogystal</w>
 oherwydd</w>
-oho
 ohon
-ohoni</w>
-ohono</w>
 ohonynt</w>
+oi</w>
 ol
 ol</w>
 olaeth</w>
-olbwy
-olbwyntio</w>
-olch</w>
-olde
+olaf</w>
 oldeb</w>
-oleg</w>
+oldebau</w>
+ole
+oledig</w>
+olew</w>
+oli</w>
 oliaeth</w>
+olion</w>
+olis
 oll</w>
-olygus</w>
+olrwydd</w>
+olygu</w>
+om</w>
+on
 on</w>
+onau</w>
 ond</w>
-oni
+onellau</w>
 oni</w>
 oniaeth</w>
-onid</w>
-oniol</w>
-onitro</w>
-oniwch</w>
+ono
+onol</w>
+op
+opsiwn</w>
+opsiynau</w>
 or
 or</w>
 orau</w>
-orecsig</w>
-oren
-oren</w>
-orenau</w>
-orff
-orff</w>
-orffen
-orffen</w>
-orffennaf</w>
-orfod
-orfodol</w>
-orfwyta</w>
+ore
 organ
-organe
-organeb</w>
-organebau</w>
-orgra
-orgraff</w>
-oria
-oriaeth</w>
+organig</w>
+ori</w>
 oriau</w>
-oriawr</w>
-orli
-orlifoedd</w>
-ormod</w>
-orol</w>
-orsaf</w>
+orion</w>
+orm
+orth
 orth</w>
-ory</w>
+orthwy
+orthwyo</w>
 os
 os</w>
 osbar
-osbarth</w>
-osbarthu</w>
-osberth
-osberthir</w>
-oseddodd</w>
 osgo
-osgodd</w>
-osgop</w>
-ots</w>
-owen</w>
-ows</w>
+osgoi</w>
+osod</w>
+ost
+p'
+p'un</w>
 p</w>
 pa
 pa</w>
-pah
-pah</w>
-paid</w>
-pais</w>
 pam</w>
 pan
 pan</w>
-panda</w>
-paneaidd</w>
-pannas</w>
-papu
+pande
+pandemig</w>
+pane
+pap
 papur</w>
-papurau</w>
-papuro</w>
 par
+par</w>
 parc</w>
-parch</w>
-parcio</w>
-paris</w>
-parsnips</w>
+parhaol</w>
+parhau</w>
+parhaus</w>
 parti</w>
-pas
-pasg</w>
-pasiwch</w>
-pau</w>
+partne
+partner</w>
+partneriaeth</w>
+paru</w>
+pas</w>
+patr
 pawb</w>
-pawd</w>
 pe
 pe</w>
-ped</w>
-pedw
 pedwar</w>
 pei
+peidio</w>
 peidiwch</w>
-pein
-peint</w>
-peinti
-peintio'r</w>
-peintio</w>
-peintiodd</w>
-pekk
-pekka</w>
-pel
-pel</w>
-peli</w>
+peiri
+peiriannau</w>
+peiriant</w>
+pellach</w>
 pen
 pen</w>
-penblwydd</w>
 penderfyn
-penderfyno
-penderfynom</w>
-pensi
-pensil
-pensil</w>
-pensiliau</w>
-pentref</w>
-penwythnos</w>
+penderfyniad</w>
+penderfyniadau</w>
+penderfynu</w>
+pennaeth</w>
+penodol</w>
 per
-peran
-peranto</w>
-perffaith</w>
-perffor
-perfformi
+perchno
+perfedd</w>
+perfform
 perfformiad</w>
-perfformio'n</w>
+peri</w>
+pers
+person</w>
 personol</w>
 perth
-perthyn</w>
-perthynol</w>
-petai</w>
+perthnasoedd</w>
+perthynas</w>
+peth</w>
 pethau</w>
 ph
-pha</w>
-phaid</w>
-pharth</w>
-phed
-phedair</w>
-phen</w>
+phar
+phen
+pher
 phl
-phlant</w>
 pho
 phob</w>
-phoeni</w>
-phosib</w>
-phryna</w>
-phupur</w>
-phwy</w>
+phobl</w>
+phro
+phrof
+phwy
 pi
-pia
-piano</w>
+pi</w>
+piau</w>
 pio</w>
-pisio</w>
-piso</w>
 pl
-pla</w>
-plannu</w>
+pla
+planhigion</w>
 plant</w>
+ple
 plentyn</w>
-plîs</w>
 po
-po</w>
 pob</w>
+pobl
 pobl</w>
-pocer</w>
-poeni</w>
-poeth</w>
-pope
+poblogaidd</w>
+poe
+pol
+polis
+polisi</w>
+polisïau</w>
+pon
+pontio</w>
 popeth</w>
-pot</w>
-potel</w>
-powys</w>
-pr
+por
+pori</w>
+porth
+porthiant</w>
+posi
+posibl</w>
+post
+potensial</w>
 prawf</w>
-pren</w>
+pre
+prei
+preifat</w>
+presennol</w>
+presenoldeb</w>
+preswy
+pri
+pridd</w>
 prif</w>
-prifddinas</w>
-priodas</w>
+prifysgol</w>
+priod
+priodol</w>
 pro
-problem</w>
+problemau</w>
 prof
-proff
-proffe
 proffesiynol</w>
+proffi
+proffil</w>
+profi</w>
 profiad</w>
+profiadau</w>
+profion</w>
+prose
+prosesau</w>
+prosesu</w>
+prosiec
+prosiect</w>
+prosiectau</w>
 protein</w>
+pry
+pryd
 pryd</w>
+prydau</w>
+pryder</w>
+pryderon</w>
 pryn
-pryna</w>
-prynais</w>
-prynha
-prynhawn</w>
-pryni</w>
-prynodd</w>
-prynu'r</w>
 prynu</w>
-prynwch</w>
-psyn</w>
-ption</w>
+ps</w>
+pto
 pu
-pum</w>
-pume
-pumed</w>
-pump</w>
 pur</w>
-pus</w>
-pwdin</w>
 pwnc</w>
 pwy
 pwy</w>
+pwyllgor</w>
+pwynt</w>
+pwyntiau</w>
+pwys
 pwysau</w>
-pwyswch</w>
-pydru</w>
+pwysig</w>
+pwysigrwydd</w>
 pyn</w>
-pys</w>
-pysgod</w>
-pêl</w>
+pynciau</w>
+pŵer</w>
+qu
 r</w>
 ra
 rach</w>
-racs</w>
-radio</w>
-raf
-rafyrddiwr</w>
-ragfyr</w>
+rad
+radd
+radd</w>
+raddau</w>
+raddfa</w>
+raddio</w>
+raddoldeb</w>
+rae
+raedd</w>
+raeg</w>
+rael</w>
+ragle
+rai</w>
 rain</w>
-raith</w>
-ram
-ramsey</w>
 ran
-range
-rangeg</w>
-rau'n</w>
+ran</w>
+rannau</w>
+rannu</w>
 rau</w>
-rawes</w>
-razor</w>
+raw
+rawf</w>
+rawon</w>
+rch
+rdd</w>
 rdydd</w>
 re
-rea</w>
-reat
-reatain</w>
-rec
-rech
-rechdan
-rechdanau</w>
-recor
-recordio</w>
-recsig</w>
-recw
-recwast</w>
-reda
-redadwy</w>
-redeg</w>
+re</w>
+reali
+red
+red</w>
+redd</w>
 redi
-redid</w>
-redu</w>
-ref</w>
-refen
-refeni
-refeniw</w>
-reg</w>
-reis</w>
-rem
-remus</w>
+redol</w>
+rei
+reig</w>
 ren
-rena
-renault</w>
+rennir</w>
+reol
 reolaeth</w>
+reoli</w>
+res
 res</w>
-reu
-reuddwy
-reulon</w>
-reuodd</w>
-reutur</w>
-rexit</w>
-rge
-rgelion</w>
-rgell</w>
+rf
+rfodd
 rh
 rha
 rhad</w>
 rhae
-rhaeddaist</w>
-rhaeddodd</w>
-rhaff
-rhaffau</w>
+rhag
 rhag</w>
-rhagfyr</w>
+rhagle
+rhaglen</w>
+rhaglenni</w>
+rhagor
+rhagor</w>
 rhai</w>
 rhaid</w>
 rhain</w>
+rhan
+rhan</w>
+rhanbar
+rhanbarth</w>
+rhann
 rhannu</w>
+rhau</w>
 rhe
-rhech</w>
-rhed
-rheda</w>
 rhedeg</w>
-rhedodd</w>
-rhedon</w>
-rheil
-rheilffordd</w>
-rhein</w>
+rhei
 rheol
+rheolaeth</w>
 rheolaidd</w>
+rheolau</w>
+rheoleiddio</w>
+rheoli</w>
 rheoliadau</w>
 rheolwr</w>
 rhestr</w>
-rhewllyd</w>
+rhesym
+rhesymol</w>
 rhi
-rhien
-rhieni'n</w>
-rhif
+rhieni</w>
 rhif</w>
-rhifau</w>
-rhifo</w>
+rhith
 rho
-rhoddaist</w>
-rhoddodd</w>
+rhodd
 rhoi'r</w>
 rhoi</w>
-rhowch</w>
-rhufain</w>
-rhugl</w>
+rhol
 rhwng</w>
 rhwy
-rhwydd</w>
-rhwydw
+rhwyd
 rhwydwaith</w>
-rhwystrau</w>
+rhy
 rhy</w>
-rhybudd</w>
+rhydd
 rhydd</w>
-rhyfe
-rhyfedd</w>
-rhyfel</w>
+rhyddhau</w>
+rhyn
+rhyng
 rhyngrwyd</w>
+rhyngweithio</w>
+rhyngwladol</w>
 rhyw
+rhyw</w>
 rhywbeth</w>
+rhywfaint</w>
+rhywogaethau</w>
 rhywun</w>
 ri
+ri'r</w>
 ri</w>
 riaeth</w>
-riced</w>
-rie</w>
-rieni</w>
+riaethau</w>
+riaethu</w>
+riaid</w>
+riant</w>
+riau</w>
+ricwl
+ricwlwm</w>
 rif
 rif</w>
-rifais</w>
-rifddinas</w>
-rifiadur</w>
 rifol</w>
+rifysgol</w>
 rig</w>
-riga</w>
-rigad</w>
 rin
+rin</w>
 rina
-rinach
-rinach</w>
-rinachol</w>
-rinair</w>
-ring
-ringo</w>
 rio
 rio</w>
-rioda
-riodas</w>
-riodi</w>
-rioed</w>
+riod
+riodol</w>
 riol</w>
-rion</w>
-rist</w>
-rith</w>
-riwr</w>
+rir</w>
+ris</w>
+risg
+risg</w>
+risgiau</w>
+rlwyth
 ro
-ro'n</w>
 ro</w>
-roddion</w>
 roe
 roedd
 roedd</w>
-roedde
-roeddech</w>
-roedden</w>
-roeddet</w>
-roeddw
-roeddw</w>
 roeddwn</w>
-roeddwon</w>
-roeddwt</w>
-roes
-roesi'r</w>
 roesi</w>
-rofi</w>
-rog</w>
-rogi</w>
 roi</w>
-rom
-romulus</w>
+rol</w>
+rolau</w>
+ron</w>
+rou
+roulet
+roulette</w>
+rown
+rownd</w>
+rth
+rth</w>
+ru
 ru</w>
 rw
-rwan</w>
-rwber</w>
-rwsieg</w>
+rwmen</w>
+rwsia</w>
 rwy
 rwy'n</w>
+rwy'r</w>
 rwy</w>
+rwyd</w>
+rwydd</w>
 rwyf</w>
-rwyt</w>
-rybuddio'r</w>
+rwyr</w>
+rwyth
+ry
+ry</w>
+rych
+rych</w>
+rychiol
+rychioli</w>
+ryd
+ryd</w>
+rydd</w>
+rydol</w>
 rydw</w>
 rydych</w>
 rydym</w>
 rydyn</w>
-ryna</w>
-rŵan</w>
-s'
-s'mae</w>
+ryn
+rys
+rys</w>
+ryw
+ryw</w>
+rôl</w>
 s</w>
 sa
-sa</w>
 sae
 saes
 saesneg</w>
-saesnes</w>
+saf
 saf</w>
-saff</w>
-safl
+safbwynt</w>
+safbwyntiau</w>
 safle</w>
-sai
-saif</w>
-saint</w>
-sais</w>
-saith</w>
+safleoedd</w>
+safon</w>
+safonau</w>
+safonol</w>
+sail</w>
+sal
+salwch</w>
 sam
-sami'n</w>
-sami</w>
-sanc
-sancteiddier</w>
-sap
-sapir</w>
-sas
-sash
-sasha</w>
 sau</w>
 saw
 sawl</w>
-sayoko</w>
 sb
-sbae
-sbaeneg</w>
-sbi</w>
-sbwriel</w>
-sbâr</w>
 se
-seddodd</w>
+se</w>
+sec
+sector</w>
+sedd</w>
+sef
+sef</w>
 sefy
+sefyd
+sefydl
+sefydliad</w>
+sefydliadau</w>
+sefydlog</w>
+sefydlu</w>
+sefydlwyd</w>
 sefyll
 sefyll</w>
-sefyllfa
-sefyllfa'n</w>
-seg</w>
-seith
-seithfed</w>
-sel
-selsig</w>
+sefyllfa</w>
+sefyllfaoedd</w>
+segol</w>
+sei
+seico
+seicolegol</w>
+seil
+seiliedig</w>
+seilwaith</w>
 sen
-seng
-sengl</w>
+sen</w>
+senedd</w>
+sennol</w>
+senoldeb</w>
+sensiti
 ser
 ser</w>
-serie</w>
-sero</w>
+serch</w>
+ses</w>
 sesiwn</w>
-sey</w>
+sesiynau</w>
 sg
 sg</w>
-sgen</w>
-sger
-sgert</w>
-sglu</w>
+sgi
+sgil</w>
+sgiliau</w>
+sgl
+sglwyddo</w>
 sgo
-sgo</w>
-sgor
-sgorpi
-sgorpio
-sgorpionau</w>
-sgrech
-sgrechian</w>
-sgwch</w>
-sgwen
-sgwenna</w>
+sgorio</w>
+sgri
+sgrif
+sgwr
+sgwrs</w>
+sgwrsio</w>
+sgwy
+sgy
+sgybl
+sgybl</w>
 sgyblion</w>
-sh
-shwmae</w>
+sgyn</w>
+sgyr
+sgyrsiau</w>
+sh</w>
 si
-si'r</w>
+si</w>
 sia
-siapan
-siapan</w>
-siapanaidd</w>
-siapaneaidd</w>
-siapaneg</w>
+sia</w>
+siad</w>
+siadau</w>
+siant</w>
 siar
-siara
 siarad
 siarad</w>
-siarada</w>
-siaradwch</w>
-siaradwyr</w>
-siare
-siaredir</w>
 siau</w>
-sib</w>
+sibl</w>
 sic
-sica
-sicach</w>
 sicr</w>
-sicrh
+sicrha
 sicrhau</w>
-sieg</w>
-siff
-siffrw
-siffrwd</w>
+sicrwydd</w>
+siec
 sig</w>
-sigar
-sigarét</w>
-sil</w>
-sin</w>
+sigrwydd</w>
+sili
+silic
 sio
 sio</w>
-sioc
-sioc</w>
-siocled</w>
-siome
-siomedig</w>
-siop
+siol</w>
+sion</w>
 siop</w>
-siopa</w>
-siopwr</w>
+sir</w>
+sis</w>
+siti
 siw
-siwch</w>
-siwgr</w>
-siwmp
-siwmper</w>
 siwn</w>
-siwt</w>
+siyn
+siynau</w>
 siynol</w>
-siôn</w>
 siŵr</w>
-sk
-skura</w>
-sla
-slaf
-slafaidd</w>
-slam</w>
-smw
-smwddio</w>
-sni
-snip
-snips</w>
+sl
+slyri</w>
+smer
+smeriaid</w>
 so
 so</w>
-soch</w>
+soedd</w>
 sol
-solar</w>
-som</w>
+sol</w>
 son</w>
-sonol</w>
-sor
-sori</w>
+sp
+ss</w>
 st
 st</w>
+sta
 staff</w>
+stat
+statudol</w>
+statws</w>
+stau</w>
+ste
 ster
-stera</w>
+ster</w>
 sterau</w>
 sti
-stion</w>
-stiwn</w>
+stiaid</w>
+stig</w>
 sto
-ston</w>
-stop
-stop</w>
-stopia</w>
-stopio</w>
-stopiwch</w>
+stor
 stori</w>
-stos</w>
+storio</w>
 str
 str</w>
+stra
 strae
-straeon</w>
-strali
-stralia</w>
+straen</w>
+straff</w>
+strate
+strategaeth</w>
+strategaethau</w>
+strategol</w>
 strau</w>
-stryd</w>
-studo</w>
-styfnig</w>
-stôf</w>
+stre
+stru</w>
+strwyth
+strwythu
+strwythur</w>
+stwr</w>
 su
+su</w>
+sug
 sul</w>
-sur
 sur</w>
-surol</w>
-sus</w>
+surau</w>
 sut</w>
-sw</w>
-swaith</w>
+sw
 swch</w>
-swedeg</w>
-swnllyd</w>
-swper</w>
-swrth</w>
-swshi</w>
+swm</w>
+swy
 swydd
 swydd</w>
 swyddfa</w>
-swyddo
+swyddi</w>
+swyddog
+swyddog</w>
+swyddogaeth</w>
 swyddogion</w>
-swyddogol</w>
+swyr</w>
+sy
 sy'n</w>
-sy</w>
-sychodd</w>
+sych</w>
 sydd</w>
-sylweddol
-sylweddolais</w>
-sylweddolodd</w>
+syddol</w>
+syl
+sylf
+sylfae
+sylfaen</w>
+sylfaenol</w>
+sylw</w>
+sylwadau</w>
+sylweddol</w>
 sym
+symau</w>
 syml</w>
-symu
+sympto
+symptomau</w>
+symud
 symud</w>
 symudiad</w>
-symudol</w>
+symudiadau</w>
 syn
-syn</w>
-syndod</w>
+synhwy
 syniad</w>
-synn
-synnu</w>
-synnwyr</w>
-syrth</w>
+syniadau</w>
+sys</w>
+syste
 system</w>
-sêr</w>
-sŵn</w>
+systemau</w>
+syth</w>
 t</w>
 ta
-ta'r</w>
 ta</w>
-tabl</w>
-tach</w>
-tacs
-tacsi</w>
-tacso
-tacsono
-tacsonomeg</w>
-tad</w>
+tad
 taf
 taf</w>
-tafae
-tafaelu</w>
-taff</w>
-tafwys</w>
 tai</w>
-taid</w>
-taidd</w>
 tair</w>
+tais</w>
 taith</w>
 tal
 tal</w>
-tala</w>
+taledd</w>
 talu</w>
 tam
-tampe
-tampes</w>
-tampo
-tamponau</w>
-taodd</w>
+tan
+tan</w>
+tar
 tas
-tasai</w>
-tase
-taset</w>
+tasgau</w>
 tat
-tatoe
-tatoeb
-tatoeba</w>
-tau'n</w>
 tau</w>
 tawe</w>
+tb</w>
 te
 te</w>
-teby
+tebyg</w>
 tebygol</w>
-tec
-tecs
-tecstio</w>
-tectif</w>
+techne
+technegau</w>
+technoleg</w>
+technolegau</w>
 ted</w>
-tef</w>
 teg</w>
-tegan
-tegan</w>
-teganau</w>
 tei
-teiddi
-teiddier</w>
+teil
 teim
-teiml
 teimladau</w>
-teimlas</w>
 teimlo'n</w>
+teimlo</w>
 tein</w>
 teir</w>
-teith
+teisio</w>
+teision</w>
 teithio</w>
-tel</w>
-tele
-teledu</w>
-tell</w>
-tenis</w>
-tenni
-tennis</w>
+ten
+tensia
+tensial</w>
+ter
 ter</w>
-terf
-terfyn</w>
-tes
-testio</w>
-teyrnasiad</w>
-tfia</w>
-tgau</w>
-tgl
-tglo
-tgloi</w>
+terfyn
+teria</w>
+tes</w>
+test
+testo
+testoster
+teulu</w>
+teyr
 th
 th</w>
-tha
-thaf
-thaflu</w>
 thau</w>
 the
-theat
-theatr</w>
-thema
-themateg</w>
-theulu</w>
-thi</w>
-thin</w>
-thlu</w>
-thod</w>
-thog</w>
+the</w>
+theg</w>
+thema</w>
+theori</w>
+ther
+therap
+thetig</w>
+tho
+thol</w>
+thra
+thre
+thrwy</w>
 thu</w>
-thyg</w>
-thygl</w>
-thyr</w>
-thîm</w>
-thŷ</w>
 ti
 ti'n</w>
-ti'r</w>
 ti</w>
-tif</w>
-tinh
-tinhin
-tinhinan
-tinhinane</w>
+tiaid</w>
+tiau</w>
+tig</w>
+tigau</w>
 tio</w>
-tion</w>
-tipyn</w>
+tir
 tir</w>
-tithau</w>
-tiwgal</w>
-tlo
-tlodion</w>
-tna</w>
+tiw
+tne
 to
 to</w>
-toch</w>
-tocio</w>
-tocyn</w>
-tocynn
-tocynnau</w>
-tog</w>
-toi
-toiled</w>
-toky
-tokyo'n</w>
-tom
 tom</w>
-toma
-tomas</w>
-tomato
-tomato</w>
-tomatos</w>
-tomau'r</w>
-tomos</w>
-tomás</w>
 ton</w>
-tonau</w>
 tor
 tor</w>
-tores</w>
-torr
-torri
-torri'r</w>
+torau</w>
 torri</w>
-torrodd</w>
 tr
 tra
-tradd
-traddod
-traddodiadau</w>
-trae
-traean</w>
-traed</w>
-traff
-traffu'ch</w>
+tra'n</w>
+tra</w>
+trac
+trach</w>
+traddodiadol</w>
+trafod
 trafod</w>
-trai</w>
+trafodaethau</w>
 traw
 traws
-traws</w>
-trawsnewid</w>
 tre
-tre</w>
+tref
 tref</w>
-trefn</w>
-trethi</w>
-treu
+trefi</w>
+trei
 treulio</w>
 tri
 tri</w>
-trini
+trin</w>
 triniaeth</w>
-trio</w>
-trist</w>
 tro
 tro</w>
 troed</w>
 troi</w>
 trose
-troseddau</w>
-trowsus</w>
-trump</w>
+trosglwyddo</w>
+trwy
 trwy'r</w>
 trwy</w>
 try
-try'r</w>
-tryc</w>
 tryd
-trydan
 trydan</w>
-trydanwr</w>
 trydydd</w>
-trysor</w>
-trên</w>
-trïo</w>
-ts
 ts</w>
-tsein
-tseiniaid</w>
 tsi
-tsiein
-tsieinëeg</w>
-tswydd</w>
+tsiei
+tsieina</w>
 tu
 tu</w>
-tudo</w>
-tunell</w>
-tur</w>
-turiol</w>
-tv</w>
-twch</w>
-twm</w>
-twpdra</w>
-twr
-twr</w>
-twrce
-twrceg</w>
-twrna
-twrnamen
-twrnament</w>
+tua</w>
+tuag</w>
+tuedd
+tw
+twf</w>
+twriaeth</w>
 ty
-ty'
-ty'd</w>
 ty</w>
-tybe
-tybed</w>
-tydd</w>
-tydi</w>
-tydych</w>
+tyf
 tyfu</w>
-tyll
-tyllau</w>
-tylwyth</w>
+tym
+tymheredd</w>
 tymor</w>
-tynn
-tynna</w>
-tynnu'r</w>
+tyn
 tynnu</w>
-tynnwch</w>
-tyrd</w>
-tystysgrif</w>
-tywydd</w>
-tywyllwch</w>
-tywynna'r</w>
-tywys</w>
-tywysog</w>
-tá</w>
-táu</w>
+tystiolaeth</w>
 tân</w>
-târ</w>
+tîm</w>
 tŷ</w>
-u'ch</w>
 u'n</w>
 u'r</w>
 u</w>
-ubu
-ubut</w>
 uch
 uchaf</w>
+uche
+uchel
+uchel</w>
+uchod</w>
+ud
 ud</w>
-uda</w>
-ue
-uedd
-ueddfa</w>
-uedo</w>
-uf
-ufain</w>
-ufen</w>
-ug
-ugain</w>
-ugei
-ugeili
-ugeiliol</w>
-ugl</w>
-ui
-uin
-uinne
-uinnes
-uinness</w>
-uiri
-uiriel</w>
+udd
+uddwy
+uddwyd</w>
+udo</w>
+udol</w>
+ue</w>
 ul
 ul</w>
-ull
-ullei
-ulleid
-ulleidfa</w>
-ulog</w>
-ult</w>
-ulu
-ulu'n</w>
+ulio</w>
+ulondeb</w>
 ulu</w>
 uluoedd</w>
-ulus</w>
-ump</w>
+um</w>
 un
 un</w>
-unan
-unanol</w>
-und
-undain</w>
+undeb</w>
+une
+uned</w>
+unedau</w>
+unedig</w>
 uni
+uniad</w>
+uniadau</w>
 unig</w>
+unigol
+unigol</w>
+unigolion</w>
+unigolyn</w>
+unigry
+unigryw</w>
+unio</w>
+union
 union</w>
-uniwyd</w>
-unrh
+uniongyrchol</w>
+uno</w>
+unol</w>
 unrhyw</w>
 unwaith</w>
-unyddiol</w>
-uo
-uoc
-uocsi
-uocsid</w>
-upur</w>
+uoedd</w>
+uogi</w>
+uol</w>
+uon</w>
 ur
 ur</w>
-ura</w>
-urie</w>
-urj
-urj</w>
+uriol</w>
 uro</w>
+urol</w>
+uron</w>
 us
 us</w>
-usr
-usrul
-usrule</w>
-ut
-utus</w>
-uventus</w>
-uw</w>
+uso</w>
+usrwydd</w>
+uv
+uvc</w>
+uwch
 uwch</w>
 uwchradd</w>
 v</w>
-vent
-ventus</w>
-vera</w>
-ves</w>
+ve</w>
 vi
-vid</w>
-vii</w>
-vo
-voga
-vogadro</w>
 w'n</w>
-w'r</w>
 w</w>
 wa
-wach</w>
-wael</w>
-waeth
-waethygu</w>
-wag</w>
+wa</w>
+wad</w>
+wadau</w>
+wah
 wahan
-wahanodd</w>
 wahanol</w>
-wahardd</w>
-waho
-wahodd</w>
-wain</w>
+wahân</w>
 waith</w>
-waled</w>
-wall
-wallgo
-wallgof</w>
-wallt</w>
 war
-wared</w>
-warth
-warthus</w>
 was
-wasa
-wasab
-wasabi</w>
-wastad</w>
+wasan
+wastraff</w>
 wb</w>
-wc</w>
-wcar
-wcaryo
 wch
 wch</w>
-wchra
-wchradd</w>
-wcr
-wcráin</w>
-wdi
-wdin</w>
+wd
+wd</w>
+wdfry
 we
 we</w>
 wed
 wed</w>
-weda</w>
-wedais</w>
 wedd
 wedd</w>
-weddar</w>
-wedeg</w>
+weddau</w>
+weddol</w>
 wedi
-wedi'ch</w>
 wedi'i</w>
-wedi'm</w>
 wedi'u</w>
 wedi</w>
-wedig</w>
-wedlau</w>
-wedodd</w>
 wedyn</w>
 wefan</w>
-weg</w>
+wei
+weinidog</w>
 weith
-weithi
+weithgar
+weithgareddau</w>
 weithiau</w>
-weithio'n</w>
 weithio</w>
+weithred
+weithrediad</w>
+weithredol</w>
+weithredu</w>
+weithwyr</w>
 wel
 wel</w>
-wela
-welach</w>
-welaf</w>
-welai</w>
-welais</w>
-welaist</w>
 weld</w>
 wele
-weledig</w>
+weliad</w>
 well</w>
-welodd</w>
+wella</w>
 welyd</w>
+wen
 wen</w>
 wer
 wer</w>
-wers</w>
+werth
 werth</w>
+werthu</w>
+werthuso</w>
+werus</w>
 wes</w>
-westiwn</w>
+westi
 weth
-weyd</w>
-wfed</w>
+wethaf</w>
+weud</w>
 wg</w>
-wga
-wgal</w>
-wgi
-wgipio</w>
-wgl
-wglyd</w>
 wi
 wi</w>
 wiau</w>
-win</w>
 wio</w>
+wiol</w>
 wir
 wir</w>
-wirf
-wirfodd
-wirfoddol
-wirfoddolwr</w>
-wirio</w>
-wis</w>
-wisg
-wisgais</w>
+wirdeb</w>
+wirio
 wl
+wl</w>
+wlad
 wlad</w>
-wllyd</w>
-wlog</w>
-wly
-wlyb</w>
+wledydd</w>
+wllt</w>
 wm</w>
-wmae</w>
 wn
 wn</w>
-wna
-wna</w>
-wnaed</w>
+wnaeth
 wnaeth</w>
-wnaethoch</w>
-wnaethon</w>
-wnawn</w>
 wnc</w>
-wnci</w>
-wne
-wnei
-wnei</w>
-wneith</w>
-wnes</w>
-wnest</w>
 wneud</w>
-wnewch</w>
 wng</w>
-wnllyd</w>
-wnn
-wnnw</w>
-wnol</w>
-wnt</w>
-wnydd</w>
-wodd</w>
-wolaeth</w>
-wp
-wpdr
-wpdra</w>
-wper</w>
-wpiau</w>
-wpo</w>
+wod</w>
 wr
 wr</w>
-wra
 wra</w>
-wragedd</w>
 wraig</w>
-wran
-wrando</w>
-wrci</w>
 wrdd</w>
-wres</w>
 wri
-wriel</w>
-wrin</w>
+wriaeth</w>
 wrnod</w>
 wro
-wrog
-wrogi'r</w>
-wrt
-wrtais</w>
+wrol</w>
 wrth
 wrth</w>
-wrtha</w>
-wrthaf</w>
-wrthi</w>
-wrthoch</w>
-wrthon</w>
-wrthyf</w>
-wrê</w>
-ws
 ws</w>
-wse
-wsel</w>
-wshi</w>
-wsus</w>
+wstwr</w>
 wy
-wy'r</w>
 wy</w>
-wyau</w>
-wyb
+wyaf</w>
 wybod</w>
-wybr</w>
+wybodaeth</w>
 wych</w>
 wyd</w>
+wydau</w>
 wydd
 wydd</w>
-wyddel</w>
-wyddia
-wyddiadau</w>
-wyddiant</w>
-wyddo
-wyddo'r</w>
 wyddo</w>
-wyddost</w>
+wyddonol</w>
 wyddus</w>
 wyddyn</w>
-wydro</w>
-wygi
-wygiwyd</w>
-wyli
-wylio'r</w>
-wylio</w>
-wyll
+wyedd</w>
+wyf</w>
+wyl
+wyl</w>
 wyll</w>
-wyllwch</w>
-wyllys</w>
 wyn
-wyna</w>
+wyn</w>
 wyne
+wyneb
 wyneb</w>
-wynebau</w>
-wynna'r</w>
-wynodd</w>
-wynog</w>
-wynwch</w>
-wynwyd</w>
-wyr
+wynebu</w>
+wyno
+wyno</w>
 wyr</w>
-wyres</w>
-wyrn
-wyrnu</w>
-wys
+wyrch
 wys</w>
-wysog</w>
+wysiadau</w>
+wysterau</w>
 wyt</w>
 wyth
 wyth</w>
 wythnos</w>
-wythr</w>
-xan
-xander</w>
-xi
-xit</w>
-y'
-y'i</w>
+x</w>
 y'n</w>
-y'th</w>
-y'u</w>
 y</w>
-ya</w>
-yan
-yanni</w>
-yas</w>
-ybl
-yblion</w>
-ybu
-ybudd</w>
-ybuddi
-ybuddio'r</w>
+ya
 ych
-ych</w>
-ychodd</w>
-ychw
-ychwan
-ychwaneg
-ychwanegais</w>
-ychwanegaist</w>
+ychwane
+ychwanegol</w>
+ychwanegu</w>
 ychy
 ychydig</w>
 yd
+yd-
+yd-eang</w>
 yd</w>
 ydau</w>
-ydaweg</w>
+ydd
 ydd</w>
-yddi
 yddiaeth</w>
-yddiol</w>
+yddiau</w>
 yddion</w>
-ydedd</w>
-ydi</w>
-ydog</w>
-ydru</w>
-ydw</w>
-ydweith
-ydweithre
-ydweithrediad</w>
-ydwybod</w>
-ydy
-ydy'ch</w>
-ydy'r</w>
+yddoedd</w>
+yddol</w>
+yddu'r</w>
+yddu</w>
 ydy</w>
 ydych</w>
-ydydd</w>
 ydym</w>
-ydyn</w>
-ydyw</w>
-yer
-yere
-yerev
-yerevan</w>
+ydynt</w>
 yf
-yf</w>
-yfarch
-yfarchiadau</w>
-yfe
 yfed</w>
-yfedodd</w>
-yfnig</w>
-yfory</w>
-yfr
-yfreith
-yfreithlon</w>
-yfryd</w>
-yfu</w>
 yg
 yg</w>
-ygl
+ygi
+ygiad</w>
 ygl</w>
-yglus</w>
-ygoel</w>
+ygol</w>
+ygu'r</w>
 ygu</w>
-ygus</w>
 yl
 yl</w>
-yla</w>
-ylau</w>
-ylch
-ylchu'r</w>
-yll
-yllydd</w>
-ylwedd
-ylweddol
-ylwn</w>
-ylwyth</w>
+ylion</w>
 ym
 ym</w>
-yma
 yma</w>
-ymadrodd</w>
-ymal</w>
+ymach</w>
+ymagwedd</w>
+ymar
+ymarfe
+ymarfer</w>
+ymarferol</w>
+ymateb</w>
+ymatebion</w>
+ymau</w>
+ymchwi
+ymchwil</w>
+ymchwilio</w>
+ymchwilwyr</w>
 ymdd
+ymddangos
 ymddangos</w>
-ymdde
-ymddeol
-ymddeoliad</w>
+ymddangosiad</w>
 ymddi
-ymddihe
-ymddiheuro</w>
+ymddiri
+ymddiried
+ymddiriedaeth</w>
 ymddyg
 ymddygiad</w>
-ymg
-ymgeisio</w>
-ymgynn
-ymgynnu
-ymgynnull</w>
-ymhon
-ymhongar</w>
+ymdeim
+ymdeimlad</w>
+ymder</w>
+ymdre
+ymdrechion</w>
+ymdrin</w>
+ymen
+ymennydd</w>
+ymestyn</w>
+ymffurfio</w>
+ymgei
+ymgeiswyr</w>
+ymgorffor
+ymgorffori</w>
+ymgyn
+ymgyngh
+ymgynghor
+ymgynghori</w>
+ymgynghoriad</w>
+ymgyrch</w>
+ymgysyllt
+ymgysylltiad</w>
+ymgysylltu</w>
+ymh
+ymhe
+ymhellach</w>
+ymhlith</w>
 yml
-ymla
-ymlac
-ymlacia</w>
-ymlaciwch</w>
 ymlaen</w>
-ymor</w>
-ymr
-ymru</w>
+ymos
+ymro
 ymrwy
+ymrwym
 ymrwymiad</w>
-ymryd</w>
-ymun
 ymuno</w>
+ymwel
 ymweld</w>
+ymweliad</w>
+ymwneud</w>
+ymwy
+ymwybodol</w>
+ymwybyddiaeth</w>
+ymyr
 yn
 yn</w>
 yna</w>
 ynas</w>
-ynd</w>
-ynddo</w>
-ynedd</w>
-ynfe
-ynfeydd</w>
+ynau</w>
+ynciau</w>
 yng
 yng</w>
-yngh
-ynghyl
+yngau</w>
+yngedig</w>
+ynghyd</w>
 ynghylch</w>
-ynghŷ
-ynghŷd</w>
-yngr
-yngrwyd</w>
+yngiad</w>
+yngl
+ynglŷn</w>
+yniad</w>
 ynn
-ynnais</w>
-ynni'r</w>
+ynnau</w>
 ynni</w>
-ynnir</w>
-ynnodd</w>
+ynnol</w>
+ynnu</w>
 yno</w>
-ynod</w>
-ynodd</w>
-ynol</w>
 ynt</w>
-ynwch</w>
-yny
-ynydd
-ynyddoedd</w>
-ynysoedd</w>
-yo
-yog
-yogo</w>
-yoko</w>
-yoto</w>
+ynys</w>
 yr
 yr</w>
-yrae
-yraedd
-yraeddas
-yraeddasoch</w>
+yrau</w>
 yrch</w>
-yrd</w>
-yrddi
-yrddiwr</w>
-yrfu</w>
-yriwr</w>
-yrnas
-yrnas</w>
-yrnasiad</w>
-yrr
-yrraedd</w>
-yrru
-yrru'i</w>
+yri
+yri</w>
+yriadau</w>
 yrru</w>
-yrth</w>
-yrwraig</w>
 yrwyr</w>
 ys
 ys</w>
+ysb
 ysbryd
-ysbryd</w>
-ysbrydol
-ysbrydol</w>
-ysbrydolr
-ysbrydolrwydd</w>
 ysby
-ysbyse
-ysbysebu</w>
+ysbys</w>
 ysbyty</w>
-yse
-yseu
 ysg
 ysg</w>
+ysga
+ysgafn</w>
 ysgo
 ysgod</w>
-ysgodd</w>
 ysgogi</w>
 ysgol</w>
 ysgolion</w>
-ysgon</w>
-ysgota</w>
-ysgrif
+ysgri
+ysgrife
 ysgrifen
-ysgrifenn
-ysgrifennodd</w>
-ysgrifennu'r</w>
 ysgrifennu</w>
-ysgrifennydd</w>
-ysgrifeny
-ysgrifenydde
-ysgrifenyddes</w>
 ysgu</w>
-ysgwch</w>
-ysgwydd</w>
-ysgy
-ysgyt
-ysgytl
-ysgytlaeth</w>
-ysiau</w>
-ysm
-ysmygu</w>
-ysoedd</w>
-ysor</w>
+ysgwyr</w>
 yst
-yst</w>
 ysta
-ystafe
+ystafell
 ystafell</w>
-ystal</w>
+ystafelloedd</w>
 yste
-yste</w>
-ystem</w>
-ysty
+ystiolaeth</w>
+ystod</w>
 ystyr</w>
 ystyri
+ystyriaeth</w>
+ystyriaethau</w>
 ystyried</w>
-ystysg
-ystysgrif</w>
-ysur</w>
-yswe
-yswen
-yswennod</w>
 ysydd</w>
-ysyll
-ysylltu</w>
-yt</w>
-yu
-yuk
-yukina</w>
-yuko</w>
 yw
 yw'n</w>
 yw'r</w>
 yw</w>
-ywais</w>
-ywilydd</w>
-ywir</w>
-ywodd</w>
-zor</w>
-á</w>
-áin</w>
-ás</w>
-áu'r</w>
+ywed</w>
+ywodr
 áu</w>
+â'ch</w>
 â'i</w>
-â'n</w>
 â'r</w>
+â'u</w>
 â</w>
-âm</w>
+âd</w>
+âl</w>
 ân</w>
+ânt</w>
 âr</w>
-ét</w>
-ê</w>
+âu</w>
 êl</w>
-êm</w>
-ên</w>
-êr</w>
-êt</w>
-ëeg</w>
 îm</w>
-în
-îns</w>
-îs</w>
-ïo</w>
-óna
-ónaí
-ónaí</w>
-ô</w>
-ôf</w>
+ïau</w>
+ôl-
 ôl</w>
 ôn</w>
 ôr</w>
-ŵan</w>
+ŵer</w>
 ŵn</w>
 ŵp</w>
 ŵr</w>
+ŵyn</w>
 ŷ</w>
+ŷn</w>
 <unk>
 <bos>
 <eos>
-4248
+4000
 n </w>
-i </w>
 d </w>
 r </w>
-y n</w>
-a e
-' n</w>
-c h
-y </w>
-d d
-w </w>
-m ae
-m </w>
 u </w>
-w y
-d d</w>
-i 'n</w>
-a </w>
-a r
-t h
-o </w>
 l </w>
-s </w>
-mae </w>
-ch </w>
-w e
-' r</w>
-d w</w>
-o e
+y n</w>
+i </w>
+d d
+t h
+w y
+a e
+c h
+a u</w>
+o </w>
+d d</w>
+a </w>
 y n
-t </w>
-th </w>
-l l
-f f
-i a
-t o
-g </w>
-d y
 a n
 e i
-a i
-dd i
-o d</w>
-n e
-to m</w>
-h o
-y f
-w n</w>
+o l</w>
+y </w>
+l l
+a r
+s </w>
+i a
+g y
+g </w>
 d i
-e n
-r h
-a u</w>
-g o
-y d
-r i
-e </w>
-ddi m</w>
-d i</w>
-y s
-g a
+th </w>
+' r</w>
+w e
 y m
-s i
-a r</w>
-e n</w>
-wy t</w>
-g w
-e r
-e i</w>
-b od</w>
-b y
-mae 'r</w>
-o dd</w>
-n a
-m e
-ho ff
-oe dd</w>
-w ch</w>
-t i</w>
-f </w>
-d r
-n i</w>
-l a
-hoff i</w>
-t i'n</w>
-h i</w>
-y r</w>
-we di</w>
-i o</w>
-r e
-g we
-a m</w>
-w r
-o n</w>
-d y</w>
-ia u</w>
-b l
-a w
-wy dd</w>
-m ar
-h i'n</w>
-u d</w>
-ch i</w>
-b e
-o r
-h e
-f y</w>
-dy ch</w>
-ai d</w>
-a m
-n i
-n h
-d e
-b </w>
-yn d</w>
-l l</w>
-i 'r</w>
-y w</w>
-r oedd</w>
-oe s</w>
-o s</w>
 f e
-b r
-p r
+m ae
+a r</w>
+n e
+f f
+i o
+g a
+o d</w>
+t </w>
+r h
+a i
+ch </w>
+e r
+a m
+' n</w>
+y s
+g o
+r e
+r o
+g w
+r i
+n i
+d e
+c y
+w n</w>
+mae </w>
+s y
+l e
+c </w>
+s i
+dd i
+m e
+w </w>
+io n</w>
+d au</w>
+a t
+l l</w>
+ae th</w>
+a c</w>
+s t
+o e
+ei th
+r y
+e n
+o r
+o d
+ia d</w>
+w i
+f </w>
+a d
+o l
+yn n
+y dd</w>
+a w
+y r</w>
+e f
+ga n</w>
+r wy
+cy f
+l i
+o n
+h y
+b l
+ia dau</w>
+e u</w>
+r a
+e i</w>
+ae l</w>
+b </w>
+y dd
+m </w>
+g e
+sy 'n</w>
+fe r</w>
+b od</w>
+s e
+c yn
+me wn</w>
+a n</w>
+u n
+am </w>
+y g
+o n</w>
+ys g
+y d</w>
+n o
+i o</w>
+d y
+c ym
+a i</w>
+w r
+y w</w>
+wy r</w>
+oe dd</w>
+h e
+n a
+d i</w>
+w ch</w>
+h yn</w>
+ys t
+gy f
+wy </w>
+i au</w>
+ae th
+g we
+u n</w>
+gy d
+fe l</w>
+we di</w>
+a l</w>
+f od</w>
+ai th</w>
+gy fer</w>
+u d</w>
+an t</w>
+â </w>
+di g</w>
+wy d</w>
+ll e
+mae 'r</w>
+c ael</w>
+i 'r</w>
 a s
 g wy
-ar a
-o l</w>
-o l
-d w
-b wy
-a n</w>
-l e
-ae th</w>
-y d</w>
-ch i'n</w>
-be th</w>
-yn n
-s g
-m ynd</w>
-t r
-mar y</w>
-ia wn</w>
-dd w
-ne ud</w>
-ei s
-g en</w>
-c </w>
-g yd
-si ara
-d a</w>
-ym r
-y dd</w>
-t a
-bl e</w>
-ae l</w>
-yd y</w>
-rh aid</w>
-o 'n</w>
-n d</w>
-eis iau</w>
-e d</w>
-â </w>
-w r</w>
-u n</w>
-siara d</w>
-ne wydd</w>
-ch w
-mae 'n</w>
-m i</w>
-t e
-i th
-by w</w>
-f a
-s u
-n g
-n a</w>
-gyd a</w>
-c o
-ai th</w>
-ys g
-ia d</w>
-y r
-t a</w>
-ri f
-o 'r</w>
-e r</w>
-d a
-b ar
-w y</w>
-nh w</w>
-b o
-we d
-di m</w>
-c ar
-ys go
-y dych</w>
-o nd</w>
-me ddw
-l i
-h wn</w>
-gwy bod</w>
-gwe l
-f i</w>
-ei th
-ei ch</w>
-ym a</w>
-w n
-s t</w>
-pr yn
-meddw l</w>
-me wn</w>
-gw i
-f od</w>
-c yf
-c a
-y w
-rh e
-gwe ith
-ga n</w>
-fe l</w>
-ll yf
-i l
-h ynn
-h a
-g yf
-g ar
-en n
-c ymr
-bwy ta</w>
-b wr
-n o
-dd a</w>
-d od</w>
-d ar
-ae g</w>
-ô l</w>
-u s</w>
-r a
-ng h
-m a
-hynn y</w>
-gw neud</w>
-g e
-g an
-d au</w>
-ysgo l</w>
-na d</w>
-l u</w>
-i n
-ga ll
-dd e
-d yn</w>
-b a
-aw r</w>
-a f</w>
-yf ed</w>
-y dw</w>
-w neud</w>
-u n
-r au</w>
-llyf r</w>
-ar dd</w>
-wy dd
-g l
-dy sg
-chw ar
-chwar ae
-wed odd</w>
-t o</w>
-r oe
-ni d</w>
-m en
-dysg u</w>
-ddi o</w>
-c e
-a i</w>
-w i
-n os</w>
-i g</w>
-gall u</w>
-di o</w>
-cymr aeg</w>
-c w
-by dd</w>
-ai n</w>
-ae th
-a dr
-a d
-y g
-w 'n</w>
-t u
-s am
-oe d</w>
-o ch</w>
-nh w'n</w>
-ne g</w>
-i dd
-h wy
-gweith io</w>
-ei n</w>
-dar ll
-chwarae </w>
-c ael</w>
-ai s</w>
-we l
-sam i</w>
-rh y</w>
-r an
-p ar
-p </w>
-n t</w>
-n i'n</w>
-ia i
-en w</w>
-dy dy</w>
-d u</w>
-d oes</w>
-an t</w>
-ŵ r</w>
-yr r
-su t</w>
-s e
-s ae
-sae s
-re f</w>
-p en
-o r</w>
-mae n</w>
-h yn</w>
-ff ri
-f er
-e 'n</w>
-darll en</w>
-da l</w>
-bwr w</w>
-a ll
-y m</w>
-y l
-y ch</w>
-w ne
-w aith</w>
-u r</w>
-t i
-saes neg</w>
-s to
-p am</w>
-ol ch</w>
-o g</w>
-na s</w>
-he ddi
-heddi w</w>
-h en</w>
-e u</w>
-dw i</w>
-di olch</w>
-d an
-c i</w>
-c an
-a th
 a l
-' i</w>
-ysg u</w>
-yn g</w>
-y dy
-y 'n</w>
-wy d</w>
-pryn u</w>
-pr yd</w>
-p wy</w>
-p o
-p l
-m wy
-iai th</w>
-f e</w>
-f awr</w>
-dy wedodd</w>
-d we
-c yn</w>
-br yn
-b er
-ai r</w>
-wr th</w>
-t y
-sg o</w>
-p er
-p ei
-p e
-p an</w>
-p aid</w>
-oe </w>
-ll a
-gwi sgo</w>
-gan dd
-ga th</w>
-g la
-f r
-er dd
-e to</w>
-e dr
-dy dw</w>
-dy dd</w>
-dw i'n</w>
-dd y
-dd oe</w>
-by d</w>
-as tu
-ai nt</w>
-yn a</w>
-y s</w>
-u 'r</w>
-r ydw</w>
-p us</w>
-or y</w>
-o s
-n y
-la d</w>
-ia n</w>
-i a</w>
-he l
-ha pus</w>
-go r
-g enn
-ff i</w>
-f io</w>
-dy le
-dwe ud</w>
-dd wn</w>
-d o</w>
-bo b</w>
-astu dio</w>
-a ll</w>
-ŷ </w>
-ysg rif
-yd yn</w>
-t ref</w>
-si o
-s er</w>
-re u
-ran ge
-range g</w>
-p a</w>
-na wr</w>
-men nad</w>
-mar i</w>
-ll e</w>
-ia dau</w>
-h yd
-go s</w>
-ga d
-g yn
-g r
-g ael</w>
-ff rangeg</w>
-ff il
-f ynd</w>
-edr ych</w>
-ddi nas</w>
-co ffi</w>
-c y
-bwy d</w>
-bryn u</w>
-b l</w>
-ar ian</w>
-ar ho
-an gen</w>
-an g
-am ser</w>
-yw 'r</w>
-ysgrif enn
-yf ory</w>
-wy th
-wel d</w>
-we r</w>
-w s</w>
-w a
-t io</w>
-t ei
-s y'n</w>
-s wydd</w>
-ri o</w>
-r o</w>
-o d
-l io</w>
-l au</w>
-ho n</w>
-ho n
-gyd a
-gwel d</w>
-ga r</w>
-ffri nd</w>
-ff or
-f yd</w>
-f aint</w>
-f a</w>
-e f</w>
-e f
-di wch</w>
-de g</w>
-de ch
-de all</w>
-d ŵr</w>
-d ol
-d oedd</w>
-b en
-ar os</w>
-ai dd</w>
-yrr u</w>
-wyth nos</w>
-wy s</w>
-wy r</w>
-we r
-u 'n</w>
-si g</w>
-rh i
-r wyt</w>
-pr o
-pl ant</w>
-pei diwch</w>
-p h
-nh au</w>
-na dol
-nadol ig</w>
-mwy nhau</w>
-m yf
-m a</w>
-ll i
-le u
-l yf
-in io</w>
-idd o</w>
-i r</w>
-i eith
-i '
-h an
-gar ddio</w>
-g ymr
-g r</w>
-g i</w>
-fer ch</w>
-f y
-f l
-f an</w>
-er b
-ei r
-e s
-e m</w>
-dd au</w>
-d an</w>
-car tref</w>
-c ysgu</w>
-c wr
-by th</w>
-by dd
-bar od</w>
-ba ch</w>
-b an
-aw d</w>
-adr e</w>
-a c</w>
-ys ta
-yl a</w>
-ydy 'r</w>
-wn aeth</w>
-we s</w>
-we dd</w>
-un rh
-unrh yw</w>
-u ni
-u g
-th u</w>
-su s</w>
-s af</w>
-ra wes</w>
-ne b</w>
-m od</w>
-ll un</w>
-le d</w>
-la yla</w>
-la s</w>
-la i</w>
-l yn</w>
-ia d
-hwy r</w>
-hel p
-he fyd</w>
-he b</w>
-h un</w>
-go n</w>
-go f
-gla w</w>
-ga l
-g ym
-g i
-f ny
-e sg
-e s</w>
-dw lu</w>
-dd r
-cw m
-co ll
-c ym
-c r
-c erdd
-bwr dd</w>
-br yd</w>
-bl em</w>
-bar a</w>
-b as
-ath rawes</w>
-as t</w>
-an rhe
-ai st</w>
-ae n</w>
-ô n</w>
-ê l</w>
-â n</w>
-á u</w>
-ysta fe
-ystafe ll</w>
-wr th
-wne st</w>
-u l
-to ma
-te le
-tele du</w>
-t ŷ</w>
-sto p
-s ydd</w>
-s wch</w>
-s tr
-s a</w>
-roe s
-ri oed</w>
-ri o
-rh yw
-re s</w>
-re cw
-recw ast</w>
-r ydyn</w>
-r wy
-pen si
-par c</w>
-p u
-ne wi
-n od</w>
-n o</w>
-lyf rau</w>
-la sus</w>
-l o
-iad ur</w>
-i wch</w>
-h yd</w>
-gwy dd
-gwel wch</w>
-gwe r
-gw aith</w>
-go leu
-gl och</w>
-gad ael</w>
-g oe
-g a</w>
-fny ddio</w>
-ffil m</w>
-ff </w>
-f odd</w>
-f i
-f an
-erb yn</w>
-en ni
-eis te
-e rioed</w>
-e l
-dy w</w>
-dr ws</w>
-di g</w>
-d wyt</w>
-cyf rif
-chw ae
-chwae r</w>
-c as
-c ar</w>
-b or
-ar ch
-anrhe g</w>
-an odd</w>
-ai l</w>
-ad ei
-a te
+a f</w>
 a t</w>
-a t
-a s</w>
-a me
-a g</w>
-a fa
-ys e
-yn ol</w>
-yn o</w>
-yf </w>
-y o
-wy th</w>
-we ll</w>
-un d
-und ain</w>
-u s
-tr i</w>
-th au</w>
-tei m
-ta d</w>
-t ynn
-su l</w>
-sio p</w>
-si w
-si o</w>
-se l
-s y</w>
-s t
-rwy 'n</w>
-roe ddwn</w>
-ri aeth</w>
-rhyw beth</w>
-rhi f</w>
-rhe ol
-r i</w>
-r ho
-p an
-oe th</w>
-oe r</w>
-oe gr</w>
-o riaeth</w>
-o ni
-o dd
-ne u</w>
-n tio</w>
-me thu</w>
-m or</w>
-m or
-lla wer</w>
-ll yg
-ll y
-ll ai</w>
-il ydd</w>
-i' w</w>
-i fan
-ifan c</w>
-hoff wn</w>
-hoff i'r</w>
-help u</w>
-gyf er</w>
-gwy lio</w>
-gwi n</w>
-gwel y</w>
-gw ran
-gw n
-gandd i</w>
-g yrru</w>
-fy dd
-ff ôn</w>
-fe r</w>
-fa ch</w>
-f wy</w>
-f wy
-f ol</w>
-en i</w>
-ei dal</w>
-dr os</w>
-de wch</w>
-ddw r</w>
-dd o</w>
-d odd</w>
-d iau</w>
-cwr w</w>
-car u</w>
-car iad</w>
-can u</w>
-c ynn
-c roes
-c re
-br yd
-br o
-br af</w>
-bor e</w>
-b rif
-b en</w>
-aw b</w>
-ath ro</w>
-ate b</w>
-ang h
-am dan
-ai g</w>
-aeth on</w>
-aeth och</w>
-adei lad</w>
-a 'r</w>
-ŵ n</w>
-ê n</w>
-yw ir</w>
-ysgrifenn u</w>
-ys bryd
-yg u</w>
-wydd yn</w>
-wy bod</w>
-wi n</w>
-we n</w>
-we ith
-we g</w>
-w g</w>
-ug ain</w>
-u w</w>
-u r
-to r
-to cyn</w>
-th i</w>
-t y</w>
-t e</w>
-s ym
-s wydd
-s ti
-s on</w>
-s ia
-s g</w>
-s aith</w>
-s a
-ri st</w>
-ri f</w>
-re di
-r w
-r o
-pro blem</w>
-per an
-peran to</w>
-p êl</w>
-p a
-os bar
-newi d</w>
-ne sa</w>
-myf y
-m w
-m p</w>
-m i
-m h
-ll oegr</w>
-li on</w>
-l y
-idd i</w>
-i wr</w>
-hyd ref</w>
-hwy l</w>
-gymr aeg</w>
-gyf l
-gwy li
-gwn aeth</w>
-go r</w>
-go l</w>
-g ynn
-ffor dd</w>
-fe d</w>
-fa llai</w>
-fa b</w>
-f yr</w>
-f ydd</w>
-esg us
-es peranto</w>
-er f
-en w
-eiste dd</w>
-ei n
-ei c</w>
-ef o</w>
-e g
-e fallai</w>
-dyle t</w>
-dy dyn</w>
-dw y</w>
-dr o</w>
-di r</w>
-dech rau</w>
-ddw y</w>
-ddr ud</w>
-ddi on</w>
-dd yn</w>
-dd ydd</w>
-dd wy
-dd an
-d uw</w>
-d o
-d aeth</w>
-cyf ar
-croes o</w>
-coll i</w>
-ca th</w>
-ca fodd</w>
-c yrr
-c yn
-c ae
-bo bl</w>
-bl wydd</w>
-ber son</w>
-arho l
-ang ho
-ame ri
-all an</w>
-al maen</w>
-adr ef</w>
-a dd
-a d</w>
-ŵ an</w>
-â r</w>
-ys ur</w>
-ys m
-ysm ygu</w>
-yr wyr</w>
-yn ni</w>
-ymr u</w>
-ym weld</w>
-yf e
-y ch
-wy n
-wy 'r</w>
-wn g</w>
-wed yn</w>
-we lai</w>
-we di
-wa han
-w p
-w ar
-uni g</w>
-tr ên</w>
-tr wy</w>
-toma s</w>
-th e
-teim l
-teiml o'n</w>
-ta i</w>
-t u</w>
-sto n</w>
-sti wn</w>
-si b</w>
-sel sig</w>
-s b
-rif ddinas</w>
-rheol wr</w>
-rhe ch</w>
-re ch
-r ŵan</w>
-pryn ha
-prynha wn</w>
-po pe
-pope th</w>
-pensi l
-pensil iau</w>
-pen blwydd</w>
-par ti</w>
-p yn</w>
-p rifddinas</w>
-p hen</w>
-osbar th</w>
-os go
-ol aeth</w>
-oe ni</w>
-oe l</w>
-od wch</w>
-o nid</w>
-no fio</w>
-ni 'r</w>
-ngh ymru</w>
-ngh an
-ne s</w>
-ne r</w>
-na g</w>
-na f</w>
-na bod</w>
-n ol</w>
-n he
-n eith
-neith iwr</w>
-n au</w>
-mar w</w>
-m yn
-m un
-m o
-m iau</w>
-m air</w>
-llyg aid</w>
-lla wn</w>
-ll y</w>
-ll o
-ll awr</w>
-ll aeth</w>
-la wer</w>
-l ân</w>
-l ys</w>
-l on</w>
-i s</w>
-i n</w>
-hon no</w>
-he t</w>
-he dd
-h ŷ
-h aw
-h ardd</w>
-gymr u</w>
-gyda 'r</w>
-gyda 'i</w>
-gwran do</w>
-gweith i
-goleu ni</w>
-go rau</w>
-go fod</w>
-go b
-gob eith
-genn ych</w>
-ge dd</w>
-gar ddwr</w>
-gar dd</w>
-gandd yn</w>
-gal w</w>
-ga d</w>
-g y
-g inio</w>
-g ilydd</w>
-g erdd
-g aeth</w>
-ffil miau</w>
-ff redi
-ff eith
-fe lly</w>
-f u</w>
-f u
-f recwast</w>
-f on</w>
-f oedd</w>
-f o</w>
-f lasus</w>
-f en
-esgus odwch</w>
-er a</w>
-enni ll</w>
-en t
-eir a</w>
-ei s</w>
-e wch</w>
-e ll
-e g</w>
-dyle ch</w>
-dy ma</w>
-dy l
-dr ys
-dr i</w>
-dr am
-dr a
-di on</w>
-di gon</w>
-dech reu
-ddy g</w>
-ddi gon</w>
-dde fnyddio</w>
-ddan gos</w>
-dd u</w>
-dd odd</w>
-dd ae
-dan gos</w>
-d wy
-d wedodd</w>
-d wch</w>
-d r</w>
-d erf
-d aw
-cymr u</w>
-cyfar fod</w>
-cyf l
-cy ffredi
-chw il
-ch yf
-ch wer
-ch we
-ch gen</w>
-cerdd oriaeth</w>
-ce f
-ca s</w>
-c s
-c r</w>
-c io</w>
-c inio</w>
-c ig</w>
-c aw
-c a</w>
-by dda</w>
-bwy sig</w>
-br ysur</w>
-bl wyddyn</w>
-bl in
-be r</w>
-bas e
-bar ti</w>
-ba chgen</w>
-b yse
-b u</w>
-b u
-b awb</w>
-aw odd</w>
-arho swch</w>
-ara ll</w>
-ara f</w>
-ar o
-ar fer</w>
-angho fio</w>
 an n
-amdan o</w>
-ai ll</w>
-afa lau</w>
-ae dd</w>
-ae d</w>
-adr odd</w>
-ad nabod</w>
-a li
-a c
-' u</w>
-' ch</w>
-â 'r</w>
-á u'r</w>
-ysbryd ol</w>
-ys iau</w>
-ys byse
-ysbyse bu</w>
-ys by
-ysby ty</w>
-yn gr
-yngr wyd</w>
-ym l
-yml aen</w>
-yf arch
-yfarch iadau</w>
-ydy m</w>
-y l</w>
-y g</w>
-y ddi
-y bu
-wy au</w>
-wr nod</w>
-wr aig</w>
-wr a
-wra gedd</w>
-wne s</w>
-wne i</w>
-wn aethoch</w>
-wi r</w>
-wel aist</w>
-wed lau</w>
-we th
-we stiwn</w>
-we dd
-we d</w>
-war ed</w>
-wahan ol</w>
-w m</w>
-w lad</w>
-w as
-w ain</w>
-uni on</w>
-tynn u</w>
-ty wydd</w>
-ty be
-tybe d</w>
-tr yd
-tr wy'r</w>
-tr o
-tor ri</w>
-to m
-to cynn
-tocynn au</w>
-ti pyn</w>
-th yr</w>
-th yg</w>
-th od</w>
-ta ff</w>
-ta cs
-t wm</w>
-swydd fa</w>
-su r</w>
-str ali
-strali a</w>
-stop iwch</w>
-stop io</w>
-siw gr</w>
-sia pan
-si ynol</w>
-s ynn
-s yn
-s taff</w>
-s go
-rio di</w>
-ri wr</w>
-ri e</w>
-rhe deg</w>
-rh yngrwyd</w>
-rh yfe
-rh ai</w>
-rh ae
-rech dan
-rechdan au</w>
-r ydym</w>
-r eis</w>
-r dydd</w>
-pryn odd</w>
-pr en</w>
-per th
-per ffor
-pensi l</w>
-par ch</w>
-p wy
-p ur</w>
-p oeth</w>
-p i
-p awd</w>
-osgo p</w>
-or th</w>
-or gan
-organ e
-or ff
-ol bwy
-olbwy ntio</w>
-oe ddwn</w>
-odd i</w>
-o ho
-oho ni</w>
-o fer
-ofer goe
-ofergoe lion</w>
-o f
-o dau</w>
-o b
-o 'i</w>
-no dir</w>
-no d
-ni r</w>
-ni g</w>
-nhe wch</w>
-nghan ol</w>
-ngh oes</w>
-ngh as
-ng yfarchiadau</w>
-ng ardd</w>
-ne wy
-ne ll</w>
-ne foedd</w>
-na s
-na ddo</w>
-n wydd
-n sio</w>
-n diau</w>
-myn ydd</w>
-myfy rio</w>
-myf yrwyr</w>
-mwy nhewch</w>
-mw yn</w>
-mor on</w>
-men ia</w>
-me sur</w>
-me lyn</w>
-me g</w>
-me dr
-medr u</w>
-me ddyg</w>
-ma b</w>
-m r
-m p
-m odd</w>
-m iad</w>
-m an</w>
-ly wed</w>
-llyf rau</w>
-lly thyr</w>
-llo ngyfarchiadau</w>
-lli w</w>
-ll undain</w>
-ll e
-la wr</w>
-la n</w>
-l wydd</w>
-l undain</w>
-l o</w>
-l an
-k y
-k o</w>
-ith au</w>
-in ni</w>
-ieith oedd</w>
-idd yn</w>
-ia n
-ia fol</w>
-i wer
-i e</w>
-i diau</w>
-i aeth</w>
-hŷ n</w>
-hyd re
-ho sib</w>
-hedd lu</w>
-haw dd</w>
-han ner</w>
-h ysbysebu</w>
-h en
-h ei</w>
-gyfl ym</w>
-gwyli o'r</w>
-gwydd odd</w>
-gwi sgo
-gwi rio
-gwer th
-gw ne
-gw na</w>
-gw lad</w>
-gw ch</w>
-gw bl</w>
-gor iad</w>
-gof yn</w>
-gobeith io</w>
-go ch</w>
-gla s</w>
-gl dar
-gldar th</w>
-gi on</w>
-genn ym</w>
-genn yf</w>
-gandd o</w>
-ga s
-g wydd</w>
-g u</w>
-g fyr</w>
-g er
-g au</w>
-g ae
-fydd wch</w>
-fwy ta</w>
-fu an</w>
-fr awd</w>
-fr aw
-fraw dde
-fl aen</w>
-fi cr
-ficr osgop</w>
-ffri ndiau</w>
-ff yn</w>
-ff yl</w>
-ff ur
-fen thyg</w>
-f li
-f las</w>
-f il
-f as
-f ar
-f am</w>
-esg idiau</w>
-er s</w>
-er aill</w>
-ent yn</w>
-en aid</w>
-el eni</w>
-eith a</w>
-ei si
-ei l
-ei dio</w>
-e u
+h an
+o 'r</w>
+b e
+a ll
 e dd</w>
-dy lai</w>
-dram or</w>
-dra w</w>
-dr oed</w>
-dr aeth
-di weth
-di o
-di lyn</w>
-de fnyddio</w>
-ddw yn</w>
-dde ch
-ddae ar</w>
-dd ysgu</w>
-dd iau</w>
-daw nsio</w>
-da ch</w>
-d osbarth</w>
-d iafol</w>
-d iad</w>
-d en</w>
-d ail</w>
-cyrr aedd</w>
-cynn wys</w>
-cyffredi nol</w>
-cwm pawd</w>
-cwm ni</w>
-cre du</w>
-cr ys</w>
-co ch</w>
-chwil io</w>
-chwe ch</w>
-ch wedlau</w>
-ch o
-cef no
-cas áu'r</w>
-can aidd</w>
-ca thod</w>
-c ŵn</w>
-c ysg
-c westiwn</w>
-c s</w>
-c lywed</w>
-c iau</w>
-c er</w>
-c er
-bro blem</w>
-brif ysgol</w>
-br on</w>
-bo twm</w>
-blin o</w>
-bas wn</w>
-ban ciau</w>
-ban c</w>
-b yn
-b ri
-b recwast</w>
-b oeth</w>
-b lasus</w>
-b eidio</w>
-b au</w>
-aw stralia</w>
-aro gldarth</w>
-arhol iadau</w>
-ar u</w>
-ar naf</w>
-ar na</w>
-ar menia</w>
-ar d</w>
-angh ywir</w>
-an c
-ameri ca</w>
-am wain</w>
-all t</w>
-ai 'r</w>
-ad ael</w>
-a weg</w>
-a gos</w>
-a gor</w>
-ô r</w>
-ô </w>
-î n
-în s</w>
-ê r</w>
-ê m</w>
-â m</w>
-yw ilydd</w>
-ysgrifenn u'r</w>
-ysgrifenn odd</w>
-ysgo ta</w>
-ysg od</w>
-yse u
-ysbryd ol
-ysbrydol r
-ysbrydolr wydd</w>
-ys te
-yste m</w>
-ys t</w>
-ys t
-ys bryd</w>
-yr d</w>
-yo ko</w>
-ynn odd</w>
-yn t</w>
-yn odd</w>
-yn g
-yn edd</w>
-ym la
-ymla c
-ym dd
-ymdd yg
-ymddyg iad</w>
-yl wedd
-ylwedd ol
-yg us</w>
-yg oel</w>
-yf r
-yddi aeth</w>
-yd og</w>
-yd i</w>
-yd aweg</w>
-ybu dd</w>
-y u
-y ll
-y chw
-ychw an
-ychwan eg
-y an
-yan ni</w>
-wydd us</w>
-wydd o</w>
-wy ll
-wy ch</w>
-wrth yf</w>
-wr dd</w>
-wr an
-wran do</w>
-wne wch</w>
-wn n
-wnn w</w>
-wn c</w>
-wn aed</w>
-wel odd</w>
-weith iau</w>
-we la
-we da</w>
-we </w>
-was tad</w>
-wa g</w>
-w se
-wse l</w>
-w ri
-w olaeth</w>
-w odd</w>
-w ly
-wly b</w>
-w l
-wl og</w>
-w ch
-wch ra
-wchra dd</w>
-w car
-wcar yo
-w c</w>
-w 'r</w>
-v i
-ul u
-ulu oedd</w>
-ug l</w>
-u wchradd</w>
-u ro</w>
-u rie</w>
-u mp</w>
-u lu</w>
-u f
-u e
-tu r</w>
-tryd an
-trydan wr</w>
-tr y
-tr ump</w>
-tr aw
-tr a
-tom os</w>
-to res</w>
-to cio</w>
-the at
-theat r</w>
-th og</w>
-th in</w>
-tei r</w>
-tei ddi
-teiddi er</w>
-te g</w>
-tacs i</w>
-ta we</w>
-ta t
-tat oe
-tatoe b
-tatoeb a</w>
-ta f</w>
-ta f
-ta 'r</w>
-t ân</w>
-t yrd</w>
-t ydd</w>
-t wr
-t rist</w>
-t rio</w>
-t reu
-treu lio</w>
-t re
-t lo
-tlo dion</w>
-t ithau</w>
-t au</w>
-t as
-t am
-synn wyr</w>
-syn iad</w>
-sym ud</w>
-sym u
-swydd o
-str yd</w>
-sto s</w>
-st er
-ster au</w>
-siw t</w>
-siara dwch</w>
-sia pan</w>
-si ŵr</w>
-si cr</w>
-si 'r</w>
-sg en</w>
-se fy
-sa yoko</w>
-s ystem</w>
-s ylweddol
-s waith</w>
-s or
-sor i</w>
-s o
-s mw
-smw ddio</w>
-s la
-s anc
-sanc teiddier</w>
-rw ber</w>
-roe ddw
-roe dde
-roe dd
-rif ol</w>
-ri ol</w>
-ri na
-ri n
-rin air</w>
-rhyfe l</w>
-rho i</w>
-rhe da</w>
-rhae ddodd</w>
-rh ybudd</w>
-rh wy
-rh wng</w>
-rh ugl</w>
-rh a
-reu ddwy
-re olaeth</w>
-re g</w>
-re deg</w>
-re c
-ra gfyr</w>
-r ydych</w>
-r u</w>
-r og</w>
-r o'n</w>
-r ge
-pwy swch</w>
-pu mp</w>
-pu me
-pume d</w>
-pryn ais</w>
-pryn a</w>
-pro ff
-proff e
-proffe siynol</w>
-po t</w>
-po bl</w>
-po b</w>
-pl entyn</w>
-ph oeni</w>
-perth yn</w>
-perffor miad</w>
-pen wythnos</w>
-pen tref</w>
-pei n
-pein ti
-pe thau</w>
-pe dw
-pedw ar</w>
-pa pu
-p ysgod</w>
-p oeni</w>
-p io</w>
-p e</w>
-p awb</w>
-organe bau</w>
-orff en</w>
-or saf</w>
-or ol</w>
-or mod</w>
-or en</w>
-or au</w>
-oni wch</w>
-oni aeth</w>
-ol ygus</w>
-ol de
-olde b</w>
-oe thog</w>
-oe n</w>
-oe dd
-o wen</w>
-o hon
-ny weg</w>
-ny dd
-nydd iadur</w>
-nwydd au</w>
-no swaith</w>
-no g</w>
-no fi
-ni wlog</w>
-ni fer</w>
-nh ad</w>
-nghas áu</w>
-ngh yf
-ngh ae
-nghae rdydd</w>
-ng le
-ngle y</w>
-newy ddion</w>
-newi di
-newidi odd</w>
-ne saf</w>
-ne all</w>
-nas ant</w>
-na w</w>
-na l
-nal d</w>
-na c</w>
-na 'r</w>
-n or
-n ho
-nho ky
-nhoky o</w>
-n go
-ngo g
-ngog le
-ngogle dd</w>
-n galw</w>
-myfy riwr</w>
-mun wn</w>
-mun ud</w>
-mo ston</w>
-men yn</w>
-men ig</w>
-mar wolaeth</w>
-mar ia</w>
-mae neg</w>
-mae 'i</w>
-ma gu</w>
-ma ddau</w>
-ma 'r</w>
-m ôr</w>
-m âm</w>
-m wy</w>
-m r</w>
-m ho
-m hen</w>
-m eic</w>
-m awr</w>
-m an
-m am</w>
-m am
-lyf r</w>
-llyg od</w>
-lly gad</w>
-lli on</w>
-lli d</w>
-lle ol
-lla w</w>
-ll ysiau</w>
-ll yseu
-ll ydaweg</w>
-ll yd</w>
-ll wedd</w>
-ll ol</w>
-ll ef
-ll a</w>
-li z
-le th</w>
-la w
-la urie</w>
-la dau</w>
-l wg</w>
-l wc</w>
-l od</w>
-l ei
-lei dr</w>
-l e</w>
-k k
-k </w>
-j îns</w>
-j yst</w>
-j o
-j am</w>
-j a
-iwer dd
-iwerdd on</w>
-ieith ydd</w>
-ian c</w>
-iai d</w>
-ia teir</w>
-ia f</w>
-ia du</w>
-i' m</w>
-i â</w>
-i sel
-i on</w>
-i ngley</w>
-i na</w>
-i mâm</w>
-i ll</w>
-hynn y'n</w>
-hydre fol</w>
-hyd ra
-hwy neb</w>
-hon ni</w>
-ho llol</w>
-hen o</w>
-hel ô</w>
-he llion</w>
-he d
-ha llwedd</w>
-ha dau</w>
-h ygoel</w>
-h y
-h wnnw</w>
-h ugain</w>
-h leth</w>
-h er
-h ar
-gyn ni</w>
-gyn ff
-gynff on</w>
-gym hellion</w>
-gyf wng</w>
-gyf rifol</w>
-gyf nod</w>
-gyf ar
-gwydd orau</w>
-gwy ch</w>
-gwy bo
-gwne st</w>
-gwisgo 'r</w>
-gwirio ni</w>
-gwi sg</w>
-gwer th</w>
-gwer s</w>
-gweithi o'n</w>
-gweith iwch</w>
-gweith ia</w>
-gwe nasant</w>
-gwe na</w>
-gwe n
-gwe lla</w>
-gw yn</w>
-gw r</w>
-gw r
-gw as
-gw ar
-gw allt</w>
-gw aeth
-gwaeth a</w>
-gw a
-gor saf</w>
-gor mod</w>
-goleu e
-goleue di
-goleuedi gaeth</w>
-gof ynodd</w>
-goe dw
-goedw ig</w>
-goe den</w>
-go saf</w>
-go s
-go ll</w>
-go lau</w>
-go l
-gerdd oriaeth</w>
-gerdd ed</w>
-gas áu</w>
-gar u</w>
-gar iad</w>
-gan cr</w>
-gall wch</w>
-gal wodd</w>
-gae af</w>
-gad awodd</w>
-gad air</w>
-ga m
+e r</w>
 ga ll</w>
-ga led</w>
-ga dewch</w>
-g êm</w>
-g ysgu</w>
-g yd</w>
-g ri
-g ra
-fydd ai</w>
-fwy af</w>
-frawdde g</w>
-fli n</w>
-ffeith ydd</w>
-ffeith lon</w>
-ff yr
-ff rog</w>
-ff oniwch</w>
-ff i
-ff er
-ff aith</w>
-fer th</w>
-fa thau</w>
-f yw</w>
-f yf
-f rechdanau</w>
-f ra
-f ory</w>
-f oel</w>
-f od
-f n</w>
-f ia</w>
-f arch
-farch nad</w>
-f '
-eu og</w>
-enw 'r</w>
-enni n</w>
-enn au</w>
-en t</w>
-en is</w>
-en g</w>
-en fawr</w>
-ell i</w>
-el w</w>
-el f
-eir iadur</w>
-ein tydd</w>
-ei sio</w>
-ei r</w>
-ei ll
-eg ni</w>
-ef o'r</w>
-edr ych
-e wcaryo
-e l</w>
-e gl
-e ffeithlon</w>
-e dw
-edw ard</w>
-e aidd</w>
-dyl wn</w>
-dy munwn</w>
-dy ma'r</w>
-dy dy
-dydy 'r</w>
-dy di</w>
-dy ddiau</w>
-dw r</w>
-drys or</w>
-draeth awd</w>
-dr wy</w>
-dr ef</w>
-do nald</w>
-do cyn</w>
-diweth a</w>
-dio ge
-di wedd</w>
-di nas</w>
-di lys</w>
-di gwydd</w>
-di ff
-di dd
-didd orol</w>
-di a</w>
-di 'r</w>
-derf yn
-de uluoedd</w>
+n y
+i d</w>
+u ni
+a f
+t i
+p o
+n i</w>
+g yn
+u 'r</w>
+p ar
+b o
+ll a
+wy dd</w>
+o g
+ne u</w>
+ga ll
+y w
+ne ud</w>
+w n
+gw eith
+u s</w>
+e ff
+b wy
+t e
+o dd</w>
+gy m
+a g</w>
+ddi o</w>
+fe r
+h o
+c an
+b l</w>
+od ol</w>
+ei l
+r ch
+wy dd
+ch w
+c ynn
+wy s</w>
+c o
+h i
+ia d
+d at
+ei n</w>
+ff or
+h a
+g an
+we dd
+p ro
+g l
+rwy </w>
+go l
+h ef
+a 'r</w>
+dd e
+y d
+on d</w>
+ia id</w>
+ym </w>
+y f
+hef yd</w>
+b ydd</w>
+r u</w>
+ei ch</w>
+g i
+g h
+o s</w>
+ai n</w>
+de f
+r au</w>
+rh e
+bl yg
+gyd a</w>
+g ol</w>
+ll i
+f yn
+p er
+n t</w>
+ge n</w>
+ysg ol</w>
+l a
+sy dd</w>
+w r</w>
+ar w
+sy l
+b ar
+mae 'n</w>
+wr th</w>
+ff </w>
+ch wi
+d ar
+ch i</w>
+re d
+ry d
+b ydd
+a dd
+eff eith
+gw r
+i f
+h au</w>
+aeth au</w>
+hy rch
+at e
+o s
+ch e
+u r
+a ll</w>
+b y
+dd au</w>
+i e
+' u</w>
+' i</w>
+ry d</w>
+h er
+g ael</w>
+aw r</w>
+w eith
+ysg u</w>
+e dig</w>
+ai dd</w>
+n ol</w>
+p e
+c w
+t r
+l yn
+a th
+b ro
+m i
+d r
+y r
+rwy dd</w>
+h wn</w>
+l ei
+ni d</w>
+d ro
+o dd
+g r
+u r</w>
+na d</w>
+ô l</w>
+t rwy</w>
+t o
+ny ddio</w>
+p en
+f odol</w>
+ni g</w>
+go r
+we di
+n t
+ai ll</w>
+m o
+g ar
+rhe ol
+ro edd</w>
+l u</w>
+b u
+gy l
+ne wi
+s gy
+hy d</w>
+a s</w>
+am ry
+si c
+m yn
+de b</w>
+s ym
+dd ef
+eil iaid</w>
+h ynn
+ch yd</w>
+rh yw</w>
+w neud</w>
+si yn
+ri f
+se r</w>
+go f
+d er
+p h
+e d</w>
+an if
+gw neud</w>
+ie chyd</w>
+s ef
+o g</w>
+yn t</w>
+i n
+b en
+yn g
+s u
+li o</w>
+g ynn
+er aill</w>
+m wy</w>
+cy d
+le </w>
+an gen</w>
+rh a
+we r</w>
+amry wi
+anif eiliaid</w>
+un rhyw</w>
+dat blyg
+d od</w>
+ne wydd</w>
+i 'n</w>
+hynn y</w>
+gol ion</w>
+u 'n</w>
+cynn wys</w>
+chw ar
+he l
+t ei
+w a
+t re
+oe s</w>
+m au</w>
+b od
+rh ai</w>
+ai d</w>
+o f
+sgy bl
+b er
+t ra
+r io
+am gyl
+i '
+f y</w>
+an go
+me dd
+ll t
+p </w>
+s af
+chwar ae
+n od
+wy n
+s ei
+sgybl ion</w>
+ia wn</w>
+y ri
+f i
+n a</w>
+dd o</w>
+e d
+cyf l
+rh an</w>
+r ae
+ra n</w>
+wedd ol</w>
+c ar
+arw ain</w>
+i g</w>
+i s
 de r</w>
-de by
-deby g</w>
-ddy wedodd</w>
-ddy wed
-ddwy lo</w>
-ddi wrnod</w>
-ddi r</w>
-ddi gwyddodd</w>
-ddech rau</w>
-dde sg</w>
-dde l</w>
-dd ŵr</w>
-dd yn
-dd ianc</w>
-dd i</w>
-dd amwain</w>
-dd aist</w>
-darll en
-dar o</w>
-dar n</w>
-da lu</w>
-d ŷ</w>
-d yn
-d rist</w>
-d ol</w>
-d oeddwn</w>
-d i'n</w>
-d eintydd</w>
-cysg u'n</w>
-cyrr i'n</w>
-cyn taf</w>
-cyn gor</w>
-cym orth</w>
-cym er
-cyfrif oldeb</w>
-cyf rif</w>
-cyf oethog</w>
-cyf leu
-cy rhaeddodd</w>
-cy llid</w>
-cwr s</w>
-coll odd</w>
-co fio</w>
-co f</w>
-co di</w>
-chwer w</w>
-chwer thin</w>
-chwarae on</w>
-chw yn</w>
-cho di</w>
-ch u</w>
-ch aru</w>
-ch an
-ch a
-cerdd ed</w>
-cer nyweg</w>
-cefno gi</w>
-ce wch</w>
-ce s
-ce meg</w>
-ce l
-ce ffyl</w>
-caw s</w>
-cas áu</w>
-can olbwyntio</w>
-cae wch</w>
-ca dwch</w>
-ca chu</w>
-c ywir</w>
-c ywilydd</w>
-c u
-c rio</w>
-c l
-c ennin</w>
-c ed</w>
-bydd ant</w>
-bydd ai</w>
-bydd ai'r</w>
-by wyd</w>
-by ddwn</w>
-bwy ta'r</w>
-bwy dodd</w>
-bwr iadu</w>
-brif o</w>
-br yn</w>
-bo ston</w>
-bl odau</w>
-bl aen</w>
-ber th
-ber tawe</w>
-ber ffeithydd</w>
-be thau</w>
-be stos</w>
-be ll</w>
-base t</w>
-base ch</w>
-ban an
-banan as</w>
-ba i</w>
-ba g</w>
-ba g
-b ysgota</w>
-b ws</w>
-b w
-b riodi</w>
-b reuddwy
-b res</w>
-b ol</w>
-b o</w>
-b ingley</w>
-b eic</w>
-b e</w>
-aw f</w>
-as bestos</w>
-arhol iad</w>
-ara fach</w>
-ar th</w>
-ar os
-ar no</w>
-ar no
-ar gymhellion</w>
-ar gyfwng</w>
-ar dal</w>
-ar ben
-ann wyd</w>
+a ch
+am ser</w>
+dd ol</w>
+f fer
+re di
+u ne
+w m</w>
+n od</w>
+si o</w>
+g ion</w>
+â 'r</w>
+dy ch</w>
+cym ru</w>
+an e
+c e
+gy st
+p wy
+e c
+d eith
+ann au</w>
+wn g</w>
+ll a</w>
+lle </w>
+w aith</w>
+f fe
+i ol</w>
+an s
+cyn hyrch
+cyf r
+o i</w>
+r th
+yst yri
+w yn</w>
+h wy
+b ynn
+o gyst
+we l
+ogyst al</w>
+be th</w>
 ann u</w>
-an hygoel</w>
-an fon</w>
-ameri canaidd</w>
-am lwg</w>
+ff redi
+f wy</w>
+h ar
+lla wer</w>
+ym chwi
+ef no
+gw a
+bo b</w>
+yst e
+rh au</w>
+d ydd</w>
+b u</w>
+d ysgu</w>
+s yste
+li au</w>
+d ol</w>
+th e
+f ydd
+f a
+sic rhau</w>
+c ys
+f a</w>
+sef yd
+i' w</w>
+dd at
+p l
+h on</w>
+ff i
+n ydd</w>
+aw dd</w>
+yn g</w>
+gy sy
+ŵ r</w>
+newi d</w>
+hel p
+ri f</w>
+od r
+ri aeth</w>
+dro s</w>
+han fodol</w>
+par u</w>
+ai s</w>
+yst od</w>
+ro e
+l o
+d re
+ar fer
+m a
+g i</w>
+di wy
+han ol</w>
+gw aith</w>
+s en
+ffer m
+yw odr
+f ydd</w>
+w l</w>
+ri n</w>
+li edig</w>
+iad ol</w>
+su t</w>
+go r</w>
+help u</w>
+g au</w>
+d u
+an hi
+ri o</w>
+dd ar
+a c
+gall u</w>
+r i</w>
+sei liedig</w>
+bod aeth</w>
+si bl</w>
+i aeth</w>
+ydd ol</w>
+g en
+s g
+p an</w>
+s wydd
+h on
+anhi gion</w>
+g re
+oe d</w>
+gweith red
+n au</w>
+ango s</w>
+def nyddio</w>
+myn d</w>
+gyf l
+fe ll
+ll uni
+eff aith</w>
+ffor dd</w>
+siyn ol</w>
+her wydd</w>
+di sgyblion</w>
+g le
+t u
+f awr</w>
+c ad
+rh aid</w>
+a d</w>
+ch yf
+lli r</w>
+o herwydd</w>
+po b</w>
+n at
+ar ch
+he b</w>
+ai nt</w>
+chw ane
+a ch</w>
+ddi m</w>
+gwr th
+n ydd
+g aeth</w>
+io l
+a go
+di o</w>
+wy af</w>
+ni fer</w>
+rh oi</w>
+u s
+gynn wys</w>
+gwy dd
+d al</w>
+di e
+ll ei
+fe n
+de wi
+yw 'r</w>
+si g</w>
+s iadau</w>
+b re
 am l</w>
-am hosib</w>
-am g
-all wedd</w>
-al maeneg</w>
-afa l</w>
-ae lod</w>
-add awodd</w>
-a wyddus</w>
-a gosaf</w>
-a fon</w>
-a ffri
-a da</w>
-a bertawe</w>
-' m</w>
-ŵ p</w>
-ô f</w>
-ó na
-óna í
-ónaí </w>
-ï o</w>
-î s</w>
-î m</w>
-ë eg</w>
-ê t</w>
-ê </w>
-é t</w>
-â 'n</w>
-â 'i</w>
-á s</w>
-á in</w>
-á </w>
-z or</w>
-yw odd</w>
-yw ais</w>
-yw 'n</w>
-yu ko</w>
-yu k
-yuk ina</w>
-ysta l</w>
-yst ysg
-ystysg rif</w>
-yst yr</w>
-ysgrifenn ydd</w>
-ysgrif en
-ysgrifen y
-ysgrifeny dde
-ysgrifenydde s</w>
-ysgo n</w>
-ysgo lion</w>
-ysgo gi</w>
-ysgo dd</w>
-ysg y
-ysgy t
-ysgyt l
-ysgytl aeth</w>
-ysg wydd</w>
-ys yll
-ysyll tu</w>
-ys ydd</w>
-ys we
-yswe n
-yswen nod</w>
-ys ty
-ysty ri
+dy l
+d ei
 ystyri ed</w>
-ys te</w>
-ys or</w>
-ys oedd</w>
-ys gwch</w>
+st r
+d o
+c yn</w>
+mae th
+yg u</w>
+ll ywodr
+t ro
+i ant</w>
+fell y</w>
+f an</w>
+datblyg u</w>
+ar all</w>
+m wyn</w>
+m i</w>
+h un
+c re
+m an
+syl weddol</w>
+n h
+y chwane
+io 'r</w>
+wedi 'u</w>
+ny ddi
+all ai</w>
+f od
+d u</w>
+b yn</w>
+wi r</w>
+n u</w>
+d a</w>
+ddef nyddio</w>
+y dych</w>
+we dd</w>
+s au</w>
+gweith io</w>
+as ol</w>
+wedi 'i</w>
+der fyn
+ae n</w>
+o r</w>
+ar fer</w>
+ch no
+gwe l
+c l
+cym deith
+bl anhigion</w>
+y ch
+st a
+b r
+l au</w>
+u che
+oe dd
+uni g</w>
+ol i</w>
+gall wch</w>
+n gh
+ho ll</w>
+d w</w>
+d rwy</w>
+si au</w>
+f i</w>
+f l
+og i</w>
+m at
+ann ol</w>
+gyn hyrch
+d ŵr</w>
+c or
+h aw
+u dd
+arw ei
+a b
+rae g</w>
+per s
+sefyd l
+ll wy
+ym dd
+yn a</w>
+lla ch</w>
+amgyl ch
+ff ur
+ad eil
+on ol</w>
+ll ti
+s ion</w>
+mae nt</w>
+ge llir</w>
+d l
+b wyd</w>
+aeth ol</w>
+w g</w>
+or th</w>
+a 'i</w>
+ne s</w>
+cy ffredi
+am l
+a st
+cyn nig</w>
+di m</w>
+ymchwi l</w>
+e l
+e </w>
+d ra
+ym a</w>
+y s</w>
+ryd ym</w>
+t or
+rh wng</w>
+al iad
+ddat blyg
+ri ol</w>
+g ei
+ys golion</w>
+sta ff</w>
+bynn ag</w>
+y l
+odd i</w>
+gyf r
+c er
+ne dd</w>
+t w
+rheol i</w>
+gwe rth
+gw i
+t af</w>
+dd ynt</w>
+f odd</w>
+b wr
+a de
+f an
+d an</w>
+cys y
+r aw
+fferm io</w>
+di o
+ad ro
+amrywi aeth</w>
+ai l</w>
+wy th
+di au</w>
+cy h
+b yw</w>
 ys g</w>
-yrr u
-yrru 'i</w>
-yrr aedd</w>
-yr wraig</w>
-yr th</w>
-yr nas</w>
-yr nas
-yrnas iad</w>
-yr fu</w>
-yr ddi
-yrddi wr</w>
-yr ch</w>
-yr ae
-yrae dd
-yraedd as
-yraeddas och</w>
-yo to</w>
-yo g
-yog o</w>
-ynn ais</w>
-yng hŷ
-ynghŷ d</w>
-yng h
-yngh yl
-ynghyl ch</w>
-yn ysoedd</w>
-yn y
-yny dd
-ynydd oedd</w>
-yn wch</w>
-yn od</w>
-yn nir</w>
-yn ni'r</w>
-yn fe
-ynfe ydd</w>
-yn ddo</w>
+str ate
+l on</w>
+bo bl</w>
+po bl</w>
+le g</w>
+ar n
+rwy r</w>
+rh yw
+medd wl</w>
+d yn</w>
+si wn</w>
+bwy sig</w>
+amrywi ol</w>
+wyn o</w>
+uche l</w>
+a 'u</w>
+uni golion</w>
+ch yn
+can lyn
+gyd a'r</w>
+ol deb</w>
+efno gi</w>
+c ei
+dd od</w>
+d yn
+wy ne
+chwi lio</w>
+ad u</w>
+s ol</w>
+hy ffor
+gy r
+fyn d</w>
+effeith iol</w>
+dat a</w>
+b yd</w>
+s gwr
+u wch</w>
+l on
+f y
+dd a</w>
+u d
+aw s</w>
+io 'n</w>
+dar paru</w>
+ch i'n</w>
+t u</w>
+si ar
+le n
+g u</w>
+diwy di
+def nydd</w>
+an g</w>
+st er
+gwe lla</w>
+tei sion</w>
+s yn
+b le
+llti edig</w>
+ddi aeth</w>
+ia t
+on o
+lle ol</w>
+cymdeith asol</w>
+an gh
+ia i
+pro f
+nod i</w>
+die t</w>
+s t</w>
+or th
+dd or
+chwarae </w>
+si ec
+ni aeth</w>
+arfer ion</w>
+p re
+lluni o</w>
+ch rau</w>
+lle s</w>
+ddi ant</w>
+we lla</w>
+s er
+dio ge
+ach os
+re d</w>
+po sibl</w>
+la d</w>
+fe </w>
+cym ryd</w>
+c ro
+ast u
+ad no
+syste mau</w>
+m yf
+gh r
+g ra
+ff r
+le oedd</w>
+dy fodol</w>
+c i
+f o
+bwy nt
+amgylch edd</w>
+cynhyrch u</w>
+aliad wy</w>
+' ch</w>
+t a</w>
+or i</w>
+o p
+d al
+cysy llt
+gi s</w>
+g ê
+gysy llt
+at ri</w>
+weith red
+pen derfyn
+me gis</w>
+ha ol</w>
+e ang</w>
+u riol</w>
+add ysg</w>
+dde wi
+di r</w>
+w i</w>
+llywodr aeth</w>
+amgyl che
+y rwyr</w>
+g o</w>
+bydd wch</w>
+ff t</w>
+a p
+gê m</w>
+gwa hanol</w>
+en ghr
+ch ym
+siyn au</w>
+ni o</w>
+ei r
+can ol
+s gi
+le u
+gwy bodaeth</w>
+ï au</w>
+se s</w>
+ynn i</w>
+p ei
+l ydd</w>
+go rau</w>
+ff o
+d ad
+bu dd
+a u'r</w>
+per th
+gweithred u</w>
+by wyd</w>
+be n</w>
+pen odol</w>
+ei ddio</w>
+s ia
+d r</w>
+á u</w>
+se dd</w>
+os bar
+ol is
+nh w</w>
+ll un</w>
+hy rwy
+b yn
+t au</w>
+syste m</w>
+l yn</w>
+ec ono
+c ry
+a gwe
+li r</w>
+fe gan</w>
+ans awdd</w>
+ad wy</w>
+m aidd</w>
+ef allai</w>
+dr aws</w>
+rha gle
+nat uriol</w>
+h un</w>
+gwel d</w>
+ffor m
+ro i</w>
+effeith iau</w>
+m p
+m er
+i r</w>
+gysy lltiedig</w>
+wr th
+wel d</w>
+t i</w>
+s g</w>
+l ch</w>
+ffe siynol</w>
+cyf ar
+ff yn
+yg iad</w>
+fe wn</w>
+tr o</w>
+er byn</w>
+adno ddau</w>
+s i</w>
+ra dd</w>
+dd iad</w>
+cynn al</w>
+ia n</w>
+ha u'r</w>
+as an
+r yn
+ne dl
+d angos</w>
+b ryd</w>
+a se
+th au</w>
+ry ch
+ngh ym
+aeth u</w>
+saf le</w>
+gof al</w>
+di ol</w>
+sym ud</w>
+ll ai</w>
+go s
+un o</w>
+le d</w>
+w s</w>
+to r</w>
+wydd yn</w>
+p ho
+d a
+an g
+ynn u</w>
+c am
+w ei
+amgylche ddol</w>
+m wyaf</w>
+ate b</w>
+weith io</w>
+o c
+f re
+ydd u</w>
+u ch
+t ne
+rh i
+iai th</w>
+di on</w>
+cym une
+ai fft</w>
+na bod</w>
+ll iau</w>
+gre u</w>
+wy f</w>
+nghym ru</w>
+iat áu</w>
+ath re
+arch nad</w>
+all weddol</w>
+ychwane gol</w>
+wy bodaeth</w>
+t a
+no s</w>
+m ar
+ll y
+gi lydd</w>
+rh yn
+pro siec
+f r
+bl ae
+gwy bod</w>
+ddi ol</w>
+ai l
+rh y
+enghr aifft</w>
+u l
+t er
+ll id</w>
+en ion</w>
+aw d
+arfer ol</w>
+tre f</w>
+st i
+s u</w>
+ri n
+gym ryd</w>
+gweith gar
+er ion</w>
+def nydd
+ar be
+le n</w>
+ddatblyg u</w>
+astu di
+ae l
+mo r</w>
+ago red</w>
+a maeth
+od i</w>
+as na
+no g</w>
+fa th</w>
+d ym
+bwy s
+bro ses</w>
+wa hanol</w>
+tei m
+s gl
+hyrwy ddo</w>
+ga i
+ffur f
 yn as</w>
-ymr yd</w>
-ymr wy
-ymrwy miad</w>
-ymlac iwch</w>
-ymlac ia</w>
-ym un
-ymun o</w>
-ym or</w>
-ym hon
-ymhon gar</w>
-ym gynn
-ymgynn u
-ymgynnu ll</w>
-ym g
-ymg eisio</w>
-ym ddi
-ymddi he
-ymddihe uro</w>
-ym dde
-ymdde ol
-ymddeol iad</w>
-ym ddangos</w>
-ym adrodd</w>
-ym a
-yma l</w>
-yll ydd</w>
-yl wyth</w>
-yl wn</w>
-yl ch
-ylch u'r</w>
-yl au</w>
-yg l</w>
-yfr yd</w>
-yfr eith
-yfreith lon</w>
-yfe dodd</w>
-yf u</w>
-yf nig</w>
-ydy w</w>
-ydy dd</w>
-ydy 'ch</w>
-yddi ol</w>
-yd wybod</w>
-yd weith
-ydweith re
-ydweithre diad</w>
-yd ru</w>
-yd edd</w>
-yd au</w>
-ychwaneg aist</w>
-ychwaneg ais</w>
+newi d
+ei siau</w>
+d w
+ch u</w>
+ai 'r</w>
+r th</w>
+h wn
+ff atri</w>
+b au</w>
+sef y
+bu s
+athre bu</w>
+u ogi</w>
+p rif</w>
+gan lyn
+f n</w>
+b i
+a si
+ri sg</w>
+n or
+m awr</w>
+i ddynt</w>
+gw ar
 ych y
 ychy dig</w>
-ych odd</w>
-ybu ddi
-ybuddi o'r</w>
-y t</w>
-y riwr</w>
-y gl
-ygl us</w>
-y er
-yer e
-yere v
-yerev an</w>
-y ddion</w>
-y bl
-ybl ion</w>
-y as</w>
-y a</w>
-y 'u</w>
-y 'i</w>
-y '
-y' th</w>
-x i
-xi t</w>
-x an
-xan der</w>
-wyth r</w>
-wyn wyd</w>
-wyn wch</w>
-wyn odd</w>
-wyn na'r</w>
-wyll ys</w>
-wyll wch</w>
-wydd o'r</w>
-wydd o
-wyddo st</w>
-wydd iadau</w>
-wydd ia
-wyddia nt</w>
-wy s
-wys og</w>
-wy res</w>
-wy r
-wyr n
-wyrn u</w>
-wy nog</w>
-wy neb</w>
-wy ne
-wyne bau</w>
-wy na</w>
-wy ll</w>
-wy lio</w>
-wy li
-wyli o'r</w>
-wy gi
-wygi wyd</w>
-wy dro</w>
-wy ddel</w>
-wy b
-wyb r</w>
-wrth on</w>
-wrth och</w>
-wrth i</w>
-wrth af</w>
-wrth a</w>
-wri n</w>
-wri el</w>
-wr ê</w>
-wr t
-wrt ais</w>
-wr o
-wro g
-wrog i'r</w>
-wr ci</w>
-wr a</w>
-wp o</w>
-wp iau</w>
-wp er</w>
-wp dr
-wpdr a</w>
-wn ydd</w>
-wn t</w>
-wn ol</w>
-wn llyd</w>
-wn ei
-wnei th</w>
-wn ci</w>
-wn aethon</w>
-wi sg
-wisg ais</w>
-wi s</w>
-wi rio</w>
-wi r
-wir f
-wirf odd
-wirfodd ol
-wirfoddol wr</w>
-wer th</w>
-wer s</w>
-wela f</w>
-wela ch</w>
-wel yd</w>
-wel ais</w>
-weith io</w>
-weith i
-weithi o'n</w>
-wedi 'u</w>
-wedi 'm</w>
-wedi 'i</w>
-wedi 'ch</w>
-wedd ar</w>
-wed ais</w>
-we yd</w>
-we le
-wele dig</w>
-we l</w>
-we fan</w>
-we dig</w>
-we deg</w>
-was a
-wasa b
-wasab i</w>
-war th
-warth us</w>
-wahan odd</w>
-wa led</w>
-wa ho
-waho dd</w>
-wa hardd</w>
-wa ch</w>
-w sus</w>
-w s
-ws hi</w>
-w res</w>
-w na</w>
-w na
-wna wn</w>
-w mae</w>
-w llyd</w>
-w io</w>
-w iau</w>
-w i</w>
-w gl
-wgl yd</w>
-w gi
-wgi pio</w>
-w ga
-wga l</w>
-w fed</w>
-w di
-wdi n</w>
-w cr
-wcr áin</w>
-w b</w>
-w allt</w>
-w all
-wall go
-wallgo f</w>
-w aeth
-waeth ygu</w>
-w ael</w>
-vi i</w>
-vi d</w>
-v o
-vo ga
-voga dro</w>
-v es</w>
-v era</w>
-v ent
-vent us</w>
-v </w>
-us r
-usr ul
-usrul e</w>
-ur j
-urj </w>
-ur a</w>
-uni wyd</w>
-un yddiol</w>
-un waith</w>
-un an
-unan ol</w>
-ul us</w>
-ul u'n</w>
-ul t</w>
-ul og</w>
-ug ei
-ugei li
-ugeili ol</w>
-uf en</w>
-uf ain</w>
-ue do</w>
-ue dd
-uedd fa</w>
-u wch</w>
-u ventus</w>
-u t
-ut us</w>
-u pur</w>
-u o
-uo c
-uoc si
-uocsi d</w>
-u ll
-ull ei
-ullei d
-ulleid fa</w>
-u l</w>
-u in
-uin ne
-uinne s
-uinnes s</w>
-u i
-ui ri
-uiri el</w>
-u da</w>
-u ch
-uch af</w>
-u bu
-ubu t</w>
-u 'ch</w>
-tynn wch</w>
-tynn u'r</w>
-tynn a</w>
-ty wysog</w>
-ty wys</w>
-ty wynna'r</w>
-ty wyllwch</w>
-ty ll
-tyll au</w>
-ty '
-ty' d</w>
-twr na
-twrna men
-twrnamen t</w>
-twr ce
-twrce g</w>
-tu riol</w>
-tu nell</w>
-tu do</w>
-tryd an</w>
-try c</w>
-try 'r</w>
-tro wsus</w>
-tro se
-trose ddau</w>
-tro i</w>
-tre thi</w>
-tre fn</w>
-traw s</w>
-traw s
-traws newid</w>
-tra fod</w>
-tra ff
-traff u'ch</w>
-tr ïo</w>
-tr ysor</w>
-tr ydydd</w>
-tr oed</w>
-tr o</w>
-tr e</w>
-tr ai</w>
-tr aed</w>
-tr ae
-trae an</w>
-tr add
-tradd od
-traddod iadau</w>
-tor ri
-torri 'r</w>
-tor r
-torr odd</w>
-toma u'r</w>
-toma to</w>
-toma to
-tomato s</w>
-tom ás</w>
-to r</w>
-to nau</w>
-to n</w>
-to ky
-toky o'n</w>
-to i
-toi led</w>
-to g</w>
-to ch</w>
-ti wgal</w>
-ti r</w>
-ti on</w>
-ti nh
-tinh in
-tinhin an
-tinhinan e</w>
-ti f</w>
-the ulu</w>
-the ma
-thema teg</w>
-th ŷ</w>
-th îm</w>
-th ygl</w>
-th lu</w>
-th a
-tha f
-thaf lu</w>
-teim las</w>
-teim ladau</w>
-te yrnasiad</w>
-te s
-tes tio</w>
-te r</w>
-te ll</w>
-te l</w>
-te gan</w>
-te gan
-tegan au</w>
-te f</w>
-te cs
-tecs tio</w>
-te c
-tec tif</w>
-te by
-teby gol</w>
-tas e
-tase t</w>
-tas ai</w>
-tam po
-tampo nau</w>
-tam pe
-tampe s</w>
-taf wys</w>
-taf ae
-tafae lu</w>
-tacs o
-tacso no
-tacsono meg</w>
-ta u'n</w>
-ta odd</w>
-ta lu</w>
-ta l</w>
-ta l
-tal a</w>
-ta ch</w>
-ta bl</w>
-t âr</w>
-t áu</w>
-t á</w>
-t ystysgrif</w>
-t ymor</w>
-t ylwyth</w>
-t yfu</w>
-t ydych</w>
-t ydi</w>
-t wr</w>
-t wpdra</w>
-t wch</w>
-t v</w>
-t swydd</w>
-t si
-tsi ein
-tsiein ëeg</w>
-t s</w>
-t s
-ts ein
-tsein iaid</w>
-t ri
-tri ni
-trini aeth</w>
-t na</w>
-t i'r</w>
-t gl
-tgl o
-tglo i</w>
-t gau</w>
-t fia</w>
-t erf
-terf yn</w>
-t enni
-tenni s</w>
-t enis</w>
-t eith
-teith io</w>
-t ein</w>
-t ed</w>
-t aith</w>
-t air</w>
-t aidd</w>
-t aid</w>
-synn u</w>
-syn dod</w>
-symu dol</w>
-symu diad</w>
-sym l</w>
-sylweddol odd</w>
-sylweddol ais</w>
-swyddo gol</w>
-swyddo gion</w>
-su r
-sur ol</w>
-str au</w>
-str ae
-strae on</w>
-stop ia</w>
-sto ri</w>
-sto p</w>
-sti on</w>
-st ôf</w>
-st yfnig</w>
-st r</w>
-st era</w>
-so nol</w>
-so m</w>
-sla m</w>
-sla f
-slaf aidd</w>
-siw mp
-siwmp er</w>
-sio pa</w>
-sio p
-siop wr</w>
-sio me
-siome dig</w>
-sio c</w>
-sio c
-sioc led</w>
-siara da</w>
-siara d
-siarad wyr</w>
-siapan eg</w>
-siapan eaidd</w>
-siapan aidd</w>
-si ôn</w>
-si wn</w>
-si wch</w>
-si n</w>
-si l</w>
-si gar
-sigar ét</w>
-si ff
-siff rw
-siffrw d</w>
-si eg</w>
-si ca
-sica ch</w>
-si c
-sic rh
-sicrh au</w>
-si ar
-siar e
-siare dir</w>
-sg yblion</w>
-sg rech
-sgrech ian</w>
-sg lu</w>
-sg er
-sger t</w>
-sefy ll</w>
-sefy ll
-sefyll fa
-sefyllfa 'n</w>
-se y</w>
-se siwn</w>
-se rie</w>
-se g</w>
-se ddodd</w>
-sb âr</w>
-sb wriel</w>
-sb i</w>
-sb ae
-sbae neg</w>
-sam i'n</w>
-saes nes</w>
-sa p
-sap ir</w>
-sa fl
-safl e</w>
-sa ff</w>
-s ŵn</w>
-s êr</w>
-s yrth</w>
-s yn</w>
-s ychodd</w>
-s wshi</w>
-s wrth</w>
-s wper</w>
-s wnllyd</w>
-s wedeg</w>
-s w</w>
-s tudo</w>
-s ol
-sol ar</w>
-s och</w>
-s o</w>
-s ni
-sni p
-snip s</w>
-s k
-sk ura</w>
-s iau</w>
-s h
-sh wmae</w>
-s gwen
-sgwen na</w>
-s gwch</w>
-s gor
-sgor pi
-sgorpi o
-sgorpio nau</w>
-s er
-ser o</w>
-s en
-sen g
-seng l</w>
-s eith
-seith fed</w>
+y g</w>
+gy ffredi
+chno leg</w>
+pers onol</w>
+myf yrwyr</w>
+ho ff
+cy t
+yg ol</w>
 s aw
-saw l</w>
-s au</w>
-s as
-sas h
-sash a</w>
-s ais</w>
-s aint</w>
-s ai
-sai f</w>
-s '
-s' mae</w>
-rwy f</w>
-rw sieg</w>
-rw an</w>
-roes i</w>
-roeddw t</w>
-roeddw on</w>
-roedde t</w>
-roedde ch</w>
-roedd w</w>
-roedd en</w>
-roe si'r</w>
-ro m
-rom ulus</w>
-ro i</w>
-ro gi</w>
-ro fi</w>
-ro ddion</w>
-rio da
-rioda s</w>
-rina ch</w>
-rina ch
-rinach ol</w>
-rif iadur</w>
-rif ais</w>
-ri th</w>
-ri on</w>
-ri ng
-ring o</w>
-ri gad</w>
-ri ga</w>
-ri g</w>
-ri eni</w>
-ri ced</w>
-rhyw un</w>
-rhyfe dd</w>
-rhwy strau</w>
-rhwy dw
-rhwydw aith</w>
-rho wch</w>
-rho i'r</w>
-rho ddodd</w>
-rho ddaist</w>
-rhi fo</w>
-rhi f
-rhif au</w>
-rhi en
-rhien i'n</w>
-rheol iadau</w>
-rheol aidd</w>
-rhe wllyd</w>
-rhe str</w>
-rhe dodd</w>
-rhe d
-rhed on</w>
-rhae ddaist</w>
-rha gfyr</w>
-rha ff
-rhaff au</w>
-rh ydd</w>
-rh wydd</w>
-rh ufain</w>
-rh ein</w>
-rh eil
-rheil ffordd</w>
-rh annu</w>
-rh ain</w>
-rh ag</w>
-rh ad</w>
-rge ll</w>
-rge lion</w>
-reu tur</w>
-reu odd</w>
-reu lon</w>
-redi d</w>
-rec sig</w>
-rec or
-recor dio</w>
-re xit</w>
-re m
-rem us</w>
-re fen
-refen i
-refeni w</w>
-re du</w>
-re da
-reda dwy</w>
-re at
-reat ain</w>
-re a</w>
-ra zor</w>
-ra u'n</w>
-ra f
-raf yrddiwr</w>
-ra dio</w>
-ra cs</w>
-ra ch</w>
-r yna</w>
-r ybuddio'r</w>
-r wy</w>
-r en
-ren a
-rena ult</w>
-r am
-ram sey</w>
-r aith</w>
-r ain</w>
-pwy sau</w>
-pu m</w>
-pryn wch</w>
-pryn u'r</w>
-pryn i</w>
-pro tein</w>
-pro f
-prof iad</w>
-pr awf</w>
-po wys</w>
-po tel</w>
-po cer</w>
-pl îs</w>
-pl annu</w>
-pl a</w>
-pi so</w>
-pi sio</w>
-ph wy</w>
-ph upur</w>
-ph ryna</w>
-ph l
-phl ant</w>
-ph arth</w>
-ph aid</w>
-ph a</w>
-perth ynol</w>
-perffor mi
-perfformi o'n</w>
-per sonol</w>
-per ffaith</w>
-pen derfyn
-penderfyn o
-penderfyno m</w>
-peinti odd</w>
-peinti o'r</w>
-pei ntio</w>
-pei nt</w>
-pe tai</w>
-pe l</w>
-pe l
-pel i</w>
-pe kk
-pekk a</w>
-par snips</w>
-par is</w>
-par cio</w>
-papu ro</w>
-papu rau</w>
-pan nas</w>
-pan eaidd</w>
-pan da</w>
-pa siwch</w>
-pa pur</w>
-pa h
-pah </w>
-p ys</w>
-p ydru</w>
-p wnc</w>
-p wdin</w>
-p tion</w>
-p syn</w>
-p riodas</w>
-p rif</w>
-p o</w>
-p ia
-pia no</w>
-p hosib</w>
-p ho
-pho b</w>
-p hed
-phed air</w>
-p en</w>
-p ed</w>
-p au</w>
-p as
-pas g</w>
-p ais</w>
-osgo dd</w>
-osbar thu</w>
-os berth
-osberth ir</w>
-organe b</w>
-orff en
-orffen naf</w>
-or li
-orli foedd</w>
-or iau</w>
-or ia
-oria wr</w>
-or gra
-orgra ff</w>
-or fwyta</w>
-or fod
-orfod ol</w>
-or ff</w>
-or en
-oren au</w>
-oni tro</w>
-oni ol</w>
-ol iaeth</w>
-ol eg</w>
-ohon ynt</w>
-ohon o</w>
-of ynnodd</w>
-of yn</w>
-of n</w>
-oedd ent</w>
-oedd en</w>
-oe di</w>
-oe di
-oedi wr</w>
-oe den</w>
-oe ddir</w>
-oe dde
-oedde t</w>
-odd wch</w>
-odd iad</w>
-od wyd</w>
-od us</w>
-od odd</w>
-ob sesiwn</w>
-ob e</w>
-ob am
-obam a</w>
-o ws</w>
-o ts</w>
-o seddodd</w>
-o recsig</w>
-o ni</w>
-o ll</w>
-o her
-oher wydd</w>
-o dy
-ody r</w>
-o da</w>
-o cs</w>
-o 'u</w>
-o 'm</w>
-nwydd a
-nwydda u'n</w>
-nor man
-norman di</w>
-nor ma
-norma l</w>
-nofi on</w>
-nofi odd</w>
-nod ol</w>
-nod iadur</w>
-nod iadau</w>
-no dwe
-nodwe dd
-nodwedd iad
-nodweddiad ol</w>
-no di</w>
-no ddau</w>
-ni pah</w>
-ni o'n</w>
-ni lyn</w>
-ni gr
-nigr wydd</w>
-ni byn
-nibyn iaeth</w>
-nhe ulu'n</w>
-nh ŷ</w>
-nghyf rinach</w>
-nghyf rifiadur</w>
-nghas newydd</w>
-nghan ada</w>
-ngh ymal</w>
-ngh ydwybod</w>
-ngh rogi</w>
-ngh au</w>
-ngh aru</w>
-ngh ar
-nghar iad</w>
-ng ŵr</w>
-newy nog</w>
-ne u'n</w>
-ne ri</w>
-ne n
-nen dwr</w>
-ne l</w>
-ne gol</w>
-ne fa</w>
-ne f</w>
-ne dig</w>
-ne dd</w>
-ne d
-ned l
-nedl aeth
-nedlaeth ol</w>
-ne </w>
-na wfed</w>
-na turiol</w>
-na ta</w>
-na g
-nag e</w>
-na fa
-nafa l</w>
-na ddwr</w>
-na 'i</w>
-n tog</w>
-n on</w>
-n odd</w>
-n n
-nn ae
-nnae aidd</w>
-n io</w>
-n gwaith</w>
-n g</w>
-n f
-nf or</w>
-n ei
-nei dia</w>
-n do</w>
-n ant</w>
-n anc
-nanc y</w>
-n ain</w>
-myn e
-myne diad</w>
-myf yrwraig</w>
-mwy th</w>
-mwy af</w>
-mr yste</w>
-mr awd</w>
-mr ai
-mrai ch</w>
-mp fa</w>
-mp as</w>
-mor wr</w>
-mor fil
-morfil od</w>
-mor fi
-morfi l</w>
-mo yn</w>
-mo ddion</w>
-mi wnydd</w>
-mi s</w>
-mi n</w>
-mi ll
-mill tir</w>
-mho wys</w>
-mho b
-mhob man</w>
-mh rofi</w>
-mh riodi</w>
-mh aro
-mharo t</w>
-mh arch
-mharch u</w>
-mh ar
-mhar is</w>
-men ter</w>
-meddw i</w>
-me ysydd</w>
-me wnol</w>
-me lan
-melan ie</w>
-me l
-mel ff
-melff ast</w>
-me gan</w>
-me di'r</w>
-me dd
-medd ai</w>
-me dau</w>
-mar n</w>
-mar i'n</w>
-mar ch
-march nata</w>
-man aeg</w>
-mam iaith</w>
-mam au</w>
-mae 'ch</w>
-ma yuko</w>
-ma themateg</w>
-ma tau</w>
-ma i</w>
-ma c</w>
-ma '
-ma' s</w>
-m êl</w>
-m uiriel</w>
-m onitro</w>
-m o'r</w>
-m lwydd</w>
-m l
-ml ynedd</w>
-m in
-min tai</w>
-m il
-mil wyr</w>
-m i'n</w>
-m hwy
-mhwy nt</w>
-m er
-mer ch</w>
-m aw
-maw rion</w>
-lo ves</w>
-lo sin</w>
-lo ni</w>
-lo gi</w>
-lo c</w>
-llyseu wraig</w>
-llyseu wr</w>
-llyf rgell</w>
-lly ll</w>
-llo ng</w>
-lli wio</w>
-lli nell</w>
-lleol ir</w>
-lleol i</w>
-llef rith</w>
-llef au</w>
-lle win</w>
-lla wen</w>
-ll yswennod</w>
-ll ynedd</w>
-ll yn</w>
-ll wynog</w>
-ll wyddo</w>
-ll wyddiant</w>
-ll wglyd</w>
-ll wch</w>
-ll t</w>
-ll osgodd</w>
-ll ond</w>
-ll ith
-llith rig</w>
-ll in
-llin yn</w>
-ll f
-llf wrdd</w>
-ll es
-lles tri</w>
-ll en
-llen yddiaeth</w>
-ll ein
-llein iau</w>
-ll ed</w>
-ll an
-llan wpo</w>
-liz a</w>
-liz </w>
-li wiau</w>
-li w</w>
-li odd</w>
-li nnaeaidd</w>
-li fa</w>
-li d</w>
-li cio</w>
-le xander</w>
-le wis</w>
-le tau</w>
-le tach</w>
-le r</w>
-le iaf</w>
-le g</w>
-le fyd</w>
-le fel</w>
-law nir</w>
-law d</w>
-lan ha
-lanha u'r</w>
-lan dr
-landr eg
-landreg er</w>
-la wnt</w>
-la u'n</w>
-la tfia</w>
-la t</w>
-la mp</w>
-la f</w>
-la dd
-ladd wyd</w>
-la ch</w>
-la 'n</w>
-l ynwch</w>
-l wyddo</w>
-l wybr</w>
-l wch</w>
-l un</w>
-l oegr</w>
-l g</w>
-l enw
-lenw i'r</w>
-l en</w>
-l ch</w>
-kk ai
-kkai do</w>
-k yoto</w>
-k obe</w>
-k ha
-kha lifa</w>
-k en</w>
-jo nes</w>
-jo iwch</w>
-ja paneaidd</w>
-ja pan</w>
-j uventus</w>
-j ame
-jame s</w>
-j ac
-jac k</w>
-iwer ydd</w>
-isel di
-iseldi reg</w>
-isel der</w>
-in nir</w>
-in nau</w>
-in ce
-ince ption</w>
-il diwch</w>
-ieith yddion</w>
-ieith yddiaeth</w>
-ieith u</w>
-ieith og</w>
-idd ynt</w>
-ian nell</w>
-iai s</w>
-ia táu</w>
-ia taodd</w>
-ia ch</w>
-ia 'r</w>
-i' ch</w>
-i âr</w>
-i th</w>
-i slam</w>
-i pio</w>
-i odd</w>
-i o'i</w>
-i gwr</w>
-i gion</w>
-i eir</w>
-i e
-ie ch
-iech yd</w>
-i d</w>
-i c
-ic enn
-icenn u</w>
-i ard</w>
-hydre fwy
-hydrefwy nt</w>
-hydra du</w>
-hydra dol</w>
-hyd er
-hyder us</w>
-hy ll</w>
-hy ffor
-hyffor ddwr</w>
-hwy rach</w>
-hwy ad
-hwyad en</w>
-hon nodd</w>
-hoff </w>
-ho kkaido</w>
-ho fr
-hofr en
-hofren fa
-hofrenfa d</w>
-ho ci</w>
-ho ch
-hoch r</w>
-her wgipio</w>
-hen ei
-henei ddio</w>
-help wch</w>
-help ais</w>
-hel o</w>
-hel medau</w>
-hedd wch</w>
-hed fan</w>
-he wch</w>
-he ulog</w>
-he riol</w>
-he la'n</w>
-he ddw
-heddw as</w>
-he b
-heb ddi</w>
-he ag</w>
-haw l</w>
-har ol</w>
-har ddangos</w>
-han nibyniaeth</w>
-han iaeth</w>
-ha ul</w>
-ha ol</w>
-ha len</w>
-ha f</w>
-h ystafell</w>
-h yrfu</w>
-h yogo</w>
-h ynod</w>
-h yfryd</w>
-h wrê</w>
-h unanol</w>
-h ufen</w>
-h reatain</w>
-h oeddir</w>
-h iselder</w>
-h ir</w>
-h i'r</w>
-h erdd
-herdd au</w>
-h erbyn</w>
-h enw</w>
-h ei
-hei ntio</w>
-h da
-hda d</w>
-h ae
-hae ar
-haear n</w>
-gynn yrch</w>
-gynn on</w>
-gynn och</w>
-gynn ar</w>
-gyn ulleidfa</w>
-gyn ted</w>
-gyn ru</w>
-gyn nig</w>
-gyn llun</w>
-gyn herddau</w>
-gyn ger
-gynger dd</w>
-gym ydog</w>
-gym orth</w>
-gym hleth</w>
-gym harol</w>
-gym er
-gymer iad</w>
-gym aint</w>
-gyfl wynwyd</w>
-gyfl enw
-gyflenw i</w>
-gyfar wyddiadau</w>
-gyfar wydd</w>
-gyf rinair</w>
-gyf rinachol</w>
-gyf raith</w>
-gyf ododd</w>
-gyf ieithu</w>
-gyf eill
-gyfeill gar</w>
-gyf aill</w>
-gyda g</w>
-gyda 'u</w>
-gy tseiniaid</w>
-gy rhaeddaist</w>
-gy ffur
-gyffur iau</w>
-gy chwyn</w>
-gwyli wn</w>
-gwyli wch</w>
-gwydd oniaeth</w>
-gwydd bwy
-gwyddbwy ll</w>
-gwybo dodd</w>
-gwybo daeth</w>
-gwy ntog</w>
-gwy llt</w>
-gwy dr</w>
-gwran dewch</w>
-gwran daw
-gwrandaw a</w>
-gwr w</w>
-gwr aig</w>
-gwne ler</w>
-gwn aethon</w>
-gwisgo dd</w>
-gwirio nedd</w>
-gwi r</w>
-gwerth wch</w>
-gwerth fa
-gwerthfa wrogi'r</w>
-gwerth a</w>
-gwen wch</w>
-gwel y'n</w>
-gwel soch</w>
-gwel on</w>
-gwel odd</w>
-gwel aist</w>
-gwel ais</w>
-gweithi on</w>
-gweithi o'r</w>
-gweith iwr</w>
-gwe stiwn</w>
-gwe ner</w>
-gwe laf</w>
-gwe igion</w>
-gwe fan</w>
-gwas traffu'ch</w>
-gwas gwch</w>
-gwar ed</w>
-gwar e
-gware du</w>
-gwa hardd</w>
-gwa haniaeth</w>
-gw nes</w>
-gw mpas</w>
-gw air</w>
-gri stion</w>
-gri siau</w>
-gra dd
-gradd iais</w>
-gr ŵp</w>
-gr êt</w>
-gr ysiau</w>
-gr ynfeydd</w>
-gr ym</w>
-gr wpiau</w>
-gr aw
-graw nafal</w>
-gos odwyd</w>
-gos fa</w>
-gor wedd</w>
-gor nel</w>
-gor llewin</w>
-gor ff
-gorff enn
-gorffenn ol</w>
-goleu o</w>
-gol ff</w>
-gol ch
-golch wch</w>
-gof ynnodd</w>
-gof ynnais</w>
-gof nodi</w>
-gobeith iodd</w>
-go swch</w>
-go roesi</w>
-go rau'n</w>
-go miwnydd</w>
-go lled</w>
-go ffi</w>
-go ff
-goff a</w>
-go c</w>
-gla surol</w>
-gla dd</w>
-gl ywais</w>
-gl wb</w>
-gl o</w>
-gl eisi
-gleisi on</w>
-gl eis</w>
-gl an
-glan hewch</w>
-gi târ</w>
-gi nio'n</w>
-gi ers</w>
-ger llaw</w>
-ger dyn</w>
-genn yt</w>
-genn yn</w>
-ge st</w>
-ge nefa</w>
-ge fn</w>
-ge ffyl</w>
-ge dig</w>
-gas tell</w>
-gar wch</w>
-gar reg</w>
-gar dio</w>
-gar b
-garb on</w>
-gan wyd</w>
-gan olbwyntio</w>
-gan ol</w>
-gan ndo</w>
-gan iatáu</w>
-gam gymeriad</w>
-gam era</w>
-gall em</w>
-gall a</w>
-gal wn</w>
-gal on</w>
-gae odd</w>
-ga wn</w>
-ga u'r</w>
-ga sglu</w>
-ga mpfa</w>
-ga letach</w>
-ga lan</w>
-ga fodd</w>
-ga f</w>
-ga dw</w>
-ga darn</w>
-g ŵr</w>
-g ŵn</w>
-g ysylltu</w>
-g ysgodd</w>
-g yrraedd</w>
-g yraeddasoch</w>
-g uinness</w>
-g redid</w>
-g erb
-gerb ydau</w>
-g er</w>
-g eni</w>
-g eisi
-geisi o'n</w>
-g ed</w>
-g ddu</w>
-g ais</w>
-g aethoch</w>
-fyf yrwyr</w>
-fyf yriwr</w>
-fydd i</w>
-fy ddwn</w>
-fu dr</w>
-frawdde gau</w>
-fra thu</w>
-fra sil</w>
-fr wydro</w>
-fr wsel</w>
-fr or</w>
-fr og</w>
-fr odyr</w>
-fr od</w>
-fod iaith</w>
-fny ddir</w>
-fli nedig</w>
-fl ynyddoedd</w>
-fl wyddyn</w>
-fl odau</w>
-fl en</w>
-fl anodd</w>
-fil wyr</w>
-fil a</w>
-fi er</w>
-ffyr nigrwydd</w>
-ffyr c</w>
-ffur flen</w>
-ffur fio</w>
-ffri sbi</w>
-ffor ddio</w>
-ffi tio</w>
-ffi seg</w>
-ffer yllydd</w>
-ffer m</w>
-ff êr</w>
-ff ylau</w>
-ff wrdd</w>
-ff t</w>
-ff reutur</w>
-ff res</w>
-ff odus</w>
-ff liw</w>
-ff lat</w>
-ff ig</w>
-ff ia</w>
-ff air</w>
-ff a
-ffa siynol</w>
-fer ch
-ferch er</w>
-fer ber</w>
-fe wn</w>
-fe lys</w>
-fe ddyg</w>
-fe ddy
-feddy gol</w>
-fe ddw
-feddw l</w>
-fe 'n</w>
-fas wn</w>
-fas ged</w>
-fas e
-fase ch</w>
-far w'r</w>
-far n</w>
-far dd
-fardd oniaeth</w>
-fan aweg</w>
-fa wrth</w>
-fa th</w>
-fa s</w>
-fa lch</w>
-fa gu</w>
-fa gddu</w>
-f' enw</w>
-f' at
-f'at goffa</w>
-f wnci</w>
-f wg</w>
-f rigad</w>
-f rifais</w>
-f ocs</w>
-f iadau</w>
-f eic</w>
-f aw
-faw ddyn</w>
-f am
-fam al
-famal iaid</w>
-f aid</w>
-ewcaryo tau'n</w>
-ewcaryo t</w>
-eu liodd</w>
-esgus oda</w>
-es tampes</w>
-es mwyth</w>
-es bo
-esbo nio</w>
-erb ynnir</w>
-er yn</w>
-er thygl</w>
-er lyn</w>
-er gedd</w>
-er e</w>
-enw og</w>
-en wedig</w>
-en in</w>
-ell oedd</w>
-ell en</w>
-elf ennau</w>
-elf en</w>
-eith rio</w>
-eith as
-eithas ol</w>
-eiste dda</w>
-eiste dd
-eistedd wch</w>
-eisi a</w>
-eis iaf</w>
-eir ydd</w>
-eir iau</w>
-eir iad</w>
-eill garwch</w>
-eil iad</w>
-eil en</w>
-ei rafyrddiwr</w>
-ei g</w>
-ei fio</w>
-ei ddo</w>
-ei ddiau</w>
-ei da
-eida leg</w>
-egl wys</w>
-egl uro</w>
-ef n</w>
-edrych wch</w>
-edrych a</w>
-e wythr</w>
-e wyllys</w>
-e tna</w>
-e liza</w>
-e frog</w>
-dysg a</w>
-dyn ion</w>
-dyn a'r</w>
-dyle tswydd</w>
-dyle m</w>
-dyle dion</w>
-dyl uniwyd</w>
-dyl ai'r</w>
-dy wyll</w>
-dy wedais</w>
-dy weda</w>
-dy sgwch</w>
-dy ro</w>
-dy lu</w>
-dy lan</w>
-dy fed</w>
-dy ch
-dych welyd</w>
-dwy waith</w>
-dwy rain</w>
-dwy lo</w>
-dwy ieithog</w>
-dwe r</w>
-dw yn</w>
-dw psyn</w>
-dw ll</w>
-drys tio</w>
-drys au</w>
-dram a</w>
-draeth au</w>
-dra ffig</w>
-dr ên</w>
-dr ydedd</w>
-dr wy'r</w>
-dr wg</w>
-dr oseddodd</w>
-dr oediwr</w>
-dr euliodd</w>
-dr efn</w>
-dr aig</w>
-dol i</w>
-do p</w>
-diweth af</w>
-dioge lwch</w>
-dioge lu</w>
-dio dde
-diodde f</w>
-diff oddwch</w>
-diff innir</w>
-di wygiwyd</w>
-di wrnod</w>
-di rwy</w>
-di rgelion</w>
-di pyn</w>
-di lynwch</w>
-di gwyddodd</w>
-di gol</w>
-di gedig</w>
-di frod</w>
-di flas</w>
-di flanodd</w>
-derfyn u</w>
-derf ynol</w>
-derf yn</w>
-dechreu wch</w>
-dechreu odd</w>
-dechreu ad</w>
-dechreu a</w>
-dech negol</w>
-de yrnas</w>
-de win</w>
-de wi</w>
-de wach</w>
-de w</w>
-de uocsid</w>
-de ulu</w>
-de tectif</w>
-de st</w>
-de s</w>
-de led</w>
-de gan</w>
-de fol</w>
-de fnyddir</w>
-de faid</w>
-ddywed iad</w>
-ddywed aist</w>
-ddyn oliaeth</w>
-ddyn es</w>
-ddy weda</w>
-ddy lid</w>
-ddy led</w>
-ddy lai</w>
-ddwy waith</w>
-ddw bl
-ddwbl ed</w>
-ddr wg</w>
-ddr eifio</w>
-ddr aig</w>
-ddi ymhongar</w>
-ddi weddar</w>
-ddi wedd</w>
+arwei n
+ry ch</w>
+raw on</w>
+gw l
+ga l
+ddar paru</w>
+ben nig</w>
+ar bennig</w>
+all an</w>
+rio dol</w>
+iol aeth</w>
+e s
+dd i</w>
+ath rawon</w>
+ar l
+an c</w>
+we ud</w>
+h le
+e ddau</w>
+dewi s</w>
 ddi sgyblion</w>
-ddi odd</w>
-ddi gwydd</w>
-ddi fyr</w>
-ddi flas</w>
-ddi euog</w>
-ddi byn
-ddibyn a
-ddibyna dwy</w>
-ddech reuodd</w>
-dde ugain</w>
-dde st</w>
-dde g</w>
-ddan gosfa</w>
-ddae ar
-ddaear grynfeydd</w>
-dd ysgon</w>
-dd ylwn</w>
-dd weyd</w>
-dd osbarthu</w>
-dd osbarth</w>
-dd od</w>
-dd erbynnir</w>
-dd eng</w>
-dd aethon</w>
-dd aeth</w>
-darllen wch</w>
-darllen a</w>
-dan lwybr</w>
-dan goswch</w>
-da welach</w>
-da u'n</w>
-da thlu</w>
-da tgloi</w>
-da lach</w>
-da fodiaith</w>
-da d
-dad lau</w>
-d ân</w>
-d ynol</w>
-d yna</w>
-d wrci</w>
-d rio</w>
-d ringo</w>
-d osberthir</w>
-d os</w>
-d oniol</w>
-d o'n</w>
-d loni</w>
-d lawd</w>
-d ere</w>
-d enis</w>
-d eng</w>
-d eithasol</w>
-d eirydd</w>
-d eilen</w>
-d e</w>
-d ant</w>
-d amwain</w>
-d aith</w>
-d aid</w>
-d aethoch</w>
-cysg a</w>
-cyn hyrfu</w>
-cymr o</w>
-cymr eig</w>
-cymr ae
-cymrae s</w>
-cymer wch</w>
-cymer oedd</w>
-cym ydog</w>
-cym hleth</w>
-cym deithasol</w>
-cym aint</w>
-cyfrif ydd</w>
-cyfrif on</w>
-cyfrif o</w>
-cyfrif iannell</w>
-cyfrif iadur</w>
-cyfleu sterau</w>
-cyfleu stera</w>
-cyfl wynwch</w>
-cyfl wyna</w>
-cyfl wr</w>
-cyfl e</w>
+ber th
+rif ol</w>
+nedl aethol</w>
+eith rin</w>
+at al</w>
+pro ffesiynol</w>
+n g
+cyn aliadwy</w>
+cw l
+dd od
+rwy 'n</w>
+h i</w>
+gym raeg</w>
+dr o</w>
+cyffredi nol</w>
+ate b
+î m</w>
+yr ch</w>
+pl ant</w>
+gyd ag</w>
+f wyaf</w>
+add ysgu</w>
+rh wy
+on au</w>
+fe dd
+ar i
+ym wy
+llei hau</w>
+gynhyrch u</w>
+g rwydd</w>
+f wy
+ym h
+swydd og
+mae s</w>
+fi de
+f yw</w>
+f ar
+d wy
+- l
+ne g</w>
+mi s</w>
+gol ygu</w>
+af ael</w>
+wr dd</w>
+st o
+pe n</w>
+diwydi ant</w>
+ddi au</w>
+angh enion</w>
+p ri
+ll t</w>
+lei hau</w>
+hi 'n</w>
+gy rch
+ysg ri
+ne ll
+d osbar
+we rth
+syl f
+ol ion</w>
+go n</w>
+b io
+hun ain</w>
+effeith io</w>
+gw asan
+che d</w>
+b ei
+tu ag</w>
+p iau</w>
+o hon
+un ol</w>
+sen nol</w>
+ll i</w>
+hun an
+du ll</w>
+cyn taf</w>
+cyh oedd
+cw m
+c on
+aw ni</w>
+ai r</w>
+adeil adu</w>
+yst iolaeth</w>
+ri cwl
+de all
+cyn gor</w>
+se c
+cynhyrch ion</w>
+arl oe
+t en
+ry dd</w>
+l wyr</w>
+d an
+bydd wn</w>
+ym he
+une d</w>
+s on</w>
+l wch</w>
+io n
+p olis
+o ch
+cre u</w>
+we d</w>
+syl w</w>
+ol aeth</w>
+lla wn</w>
+lla w</w>
+cor ff</w>
+sgi liau</w>
+ry dych</w>
+m od
+gr ym
+dd io
+canlyn iadau</w>
+b ri
+li th</w>
+ed rych</w>
+e mo
+c ig</w>
+ar ian</w>
+ach os</w>
+ys b
+o m</w>
+nod wedd
+hy lch</w>
+g ry
+en we
+ad ol</w>
+tw riaeth</w>
+t o</w>
+siar ad</w>
+r ei
+her iau</w>
+def nyddi
+c roe
+-l ein</w>
+yng hylch</w>
+t ri
+o le
+er s</w>
+ch re
+aml wg</w>
+achos ion</w>
+o dau</w>
+de all</w>
+c red
+ym l
+s gwy
+par hau</w>
+m asna
+gof yn</w>
+gan ol
+f u</w>
+e s</w>
+ar -lein</w>
+â n</w>
+wr nod</w>
+rh ain</w>
+if anc</w>
+dewi siadau</w>
+ans odd
+add as
+g aethau</w>
+ei rio</w>
+cym orth</w>
+b r</w>
+yml aen</w>
+p a</w>
+i ddo</w>
+datblyg iad</w>
+s af</w>
+p ry
+lle ol
+le fel</w>
+le fe
+e st
+cyf nod</w>
+an nog</w>
+we d
+to m</w>
+p ryd
+lli ant</w>
+gall ai</w>
+d rau</w>
+ster au</w>
+re s</w>
+p le
+d y</w>
+ti g</w>
+ricwl wm</w>
+newid iadau</w>
+dd ysgu</w>
+bwynt io</w>
+weith iau</w>
+hwy s
+econo maidd</w>
+awd ur
+ŵ p</w>
+tor au</w>
+sefyd lu</w>
+gr ŵp</w>
+dei m
+oe d
+och r</w>
+cyfr annu</w>
+chwarae wr</w>
+rwy th
+lefe lau</w>
+k </w>
+iad u</w>
+hyffor ddiant</w>
+di wedd
+rh an
+f u
+cyd -
+bwy ta</w>
+we ll</w>
+th u</w>
+prosiec t</w>
+haw liau</w>
+ff ac
+f aint</w>
+enwe dig</w>
+dy ddio</w>
+dar par
+sgwr s</w>
+gwe ll</w>
+bo sibl</w>
+re n
+l o</w>
+gall uogi</w>
+di ddor
+ddef nydd
+dd u
+d o</w>
+cym raeg</w>
+ysg wyr</w>
+wyth nos</w>
+ti r</w>
+st ra
+l ys
+ga dar
+e han
+ddod iadol</w>
+dd yl
+ar dal</w>
+yw 'n</w>
+ydd oedd</w>
+yd ynt</w>
+w ch
+s io
+lluni au</w>
+gynn al</w>
+gr w
+c r
+m odd</w>
+gy d</w>
+ganlyn iad</w>
+g ar</w>
+c a
+bro f
+bl yn
+st r</w>
+rhagle n</w>
+f archnad</w>
+ed iad</w>
+ddewi s</w>
+cyf le</w>
+t îm</w>
+m ath
+la wn</w>
+hi n
+gwi rio
+gos od</w>
+di r
+ymhe llach</w>
+ymh lith</w>
+ym gyn
+sen oldeb</w>
+oe th
+de chrau</w>
+cw ricwlwm</w>
+budd s
+am gen</w>
+ym gysyllt
+us o</w>
+tre f
+per fform
+na s</w>
+lo dau</w>
+c iau</w>
+bus nes</w>
+aw b</w>
+ysgri fen
+i se
+gwy dd</w>
+cyn llunio</w>
+aw grym
+ri au</w>
+pe th</w>
+mat erion</w>
+ar chwilio</w>
+t ym
+se gol</w>
+o 'u</w>
+gweithgar eddau</w>
+g er
+cyn llun</w>
+c efnogi</w>
+ar os</w>
+ar ol
+ai 'n</w>
+adro ddiad</w>
+ni r</w>
+man teision</w>
+m ai</w>
+le d
+l an
+h awdd</w>
+ff yr
+cyf rif
+aw s
 cyffredi n</w>
-cyfar fu</w>
-cyf rinair</w>
-cyf ri</w>
-cyf nodol</w>
-cyf newid</w>
-cyf logi</w>
-cyf an</w>
-cy llyll</w>
-cy hoeddir</w>
-cy chwyn</w>
-cwr dd</w>
-cwm ni'n</w>
-cwm n</w>
-cw sg</w>
-cw pla</w>
-cw ffia</w>
-cw ci</w>
-cu t</w>
-cu ddiodd</w>
-croes a
-croesa wyd</w>
-cre odd</w>
-cre da</w>
-cre a
-crea digol</w>
-cr yf</w>
-coll i'r</w>
-co vid</w>
-co rea</w>
-co ginio'n</w>
-co fia</w>
-co dodd</w>
-co ch
-coch yn</w>
-cl ywodd</w>
-cl uedo</w>
-chyf nod</w>
-chyf lawnir</w>
-chyf eiriad</w>
-chyf eillgarwch</w>
-chwil iad</w>
-chwe fror</w>
-chwarae ais</w>
-chw ipio</w>
-chw aith</w>
-cho si'r</w>
-chan iateir</w>
-chan ada</w>
-cha th</w>
-cha fodd</w>
-ch ónaí</w>
-ch ymryd</w>
-ch wyrnu</w>
-ch ubut</w>
-ch redu</w>
-ch os</w>
-ch ithau</w>
-ch inio</w>
-ch elloedd</w>
-ch ar</w>
-ch am
-cham era</w>
-ch aethoch</w>
-ch ael</w>
-ch ad
-chad air</w>
-ces ar</w>
-ces air</w>
-cerdd wch</w>
-cerdd on</w>
-cer dda</w>
-cel taidd</w>
-cel f</w>
-cefno gaeth</w>
-cef nfor</w>
-ce s</w>
+ael od</w>
+ad ol
+uni gol</w>
+saw l</w>
+rh ag</w>
+hoff i</w>
+fan teision</w>
+de un
+ch yd
+am ddi
+ymdd ygiad</w>
+u wch
+og aeth</w>
+nodwedd ion</w>
+m oe
+fe ydd</w>
+di wrnod</w>
+dd o
+cynn ydd</w>
+ae lodau</w>
+ŷ </w>
+wydd o</w>
+udd wyd</w>
+le dd</w>
+i s</w>
+di lyn</w>
+cy r
+b ach</w>
+ang hy
+ai ff</w>
+t y
+ph ro
+gyffredi nol</w>
+emo siynol</w>
+dd yf
+cym er
+c as
+an ni
+ago s</w>
+a dau</w>
+w od</w>
+t io</w>
+ro n</w>
+la wer</w>
+grw piau</w>
+gall wn</w>
+be llach</w>
+t ar
+strate gaethau</w>
+st er</w>
+sgwr sio</w>
+rif ysgol</w>
+n o</w>
+gal w</w>
+yr iadau</w>
+sec tor</w>
+rha d</w>
+ne wydd
+f io
+en t</w>
+ei ddo</w>
+e th
+dyl ai</w>
+du lliau</w>
+d ydd
+can iatáu</w>
+an w
+ge dig</w>
+e dd
+e co
+c odi</w>
+un waith</w>
+st at
+pei ri
+ne </w>
+ha us</w>
+fl wyddyn</w>
+fe d</w>
+ddio ge
+ddef nyddi
+b ra
+ar wydd
+ym arferol</w>
+un ion
+t al
+li d</w>
+gwa han
+er on</w>
+en w</w>
+arbe ni
+si r</w>
+ry w
+ny wod</w>
+lle n</w>
+ff aith</w>
+di gwydd
+dd y
+cynn yrch</w>
+yst a
+ym wneud</w>
+w 'n</w>
+sefy ll
+nell au</w>
+ll aeth</w>
+gen ny
+c le
+ymgyn gh
+wyne b</w>
+ten sia
+tensia l</w>
+st ru</w>
+st rae
+s ae
+ni 'n</w>
+i n</w>
+gor ffor
+eith io</w>
+der byn</w>
+defnydd wyr</w>
+de st
+cyfl wyno</w>
+cyf leoedd</w>
+cyf athrebu</w>
+we r
+swydd og</w>
+p ryd</w>
+le gol</w>
+en i</w>
+e m
+dyn ol</w>
+co f
+c ais</w>
+an t
+ô n</w>
+w ro
+sylf ae
+par tne
+op siynau</w>
+har u</w>
+ff rin
+tra ddodiadol</w>
+s oedd</w>
+ra i</w>
+me drau</w>
+m wyn
+f at
+dy wed
+de g</w>
+d weud</w>
+cei sio</w>
+b ry
+ne saf</w>
+gym deith
+gwy dr</w>
+ei n
+dy f
+deall twriaeth</w>
+dde chrau</w>
+chwarae wyr</w>
+c io</w>
+ar syl
+ys go
+the g</w>
+te chnoleg</w>
+m od</w>
+g efnogi</w>
+di ff
+ddar par
+cad w</w>
+an odd</w>
+ae d</w>
+sylfae nol</w>
+me wn
+l i</w>
+ga d
+ffr am
+e to</w>
+ym ateb</w>
+wedd au</w>
+tra ch</w>
+t ŷ</w>
+strate gaeth</w>
+rh annu</w>
+na f</w>
+n ni</w>
+myn ediad</w>
+me nt
+io dd</w>
+ia ch</w>
+hy trach</w>
+gym he
+ei ll
+de bau</w>
+agwe dd</w>
+pro se
+ha d</w>
+ddi wy
+cad arn
+wi au</w>
+w ar
+ri sg
+ll ys
+gyrch ol</w>
+dre f
+dioge lwch</w>
 ce nedlaethol</w>
-ce lwydd</w>
-ce ffylau</w>
-caw som</w>
-caw l</w>
-cas newydd</w>
-cas au</w>
-car u'r</w>
-car tef</w>
-car ped</w>
-car odd</w>
-car io'i</w>
-car charu</w>
-car char</w>
-can wch</w>
-can tores</w>
-can iateir</w>
-can iataodd</w>
-cae rdydd</w>
-cae ad</w>
-cae </w>
-ca pel</w>
-ca led</w>
-ca lan</w>
-ca dwer</w>
-ca deirydd</w>
-ca darn</w>
-c ystal</w>
-c ysgwch</w>
-c ydweithrediad</w>
-c wynodd</w>
-c wn</w>
-c tv</w>
-c roesi'r</w>
-c rist</w>
-c riced</w>
-c reulon</w>
-c orff</w>
-c oleg</w>
-c oes</w>
-c oeden</w>
+bynn u</w>
+roe dd
+r ôl</w>
+polis i</w>
+p orth
+ny dau</w>
+i' ch</w>
+gyn taf</w>
+gwl adol</w>
+fyn ion</w>
+ffac torau</w>
+am odau</w>
+ade g</w>
+ad ran</w>
+re ol
+perth ynas</w>
+no dau</w>
+ne u'n</w>
+ma th</w>
+hi r</w>
+gwasan aeth</w>
+eith iau</w>
+dd angos</w>
+chwi l
+ch an
+ar u</w>
+ym dre
+yg l</w>
+risg iau</w>
+mae n</w>
+ei s
+c ae
+ari annol</w>
+agwe ddau</w>
+a di
+union gyrchol</w>
+p ryn
+og aethau</w>
+o 'i</w>
+na g</w>
+fide o</w>
+ddi wedd
+c ef
+c aiff</w>
+astudi aethau</w>
+uni o</w>
+st rwyth
+r w
+or gan
+o 'n</w>
+ni ll</w>
+m h
+bydd ai</w>
+bwys iadu</w>
+ble mau</w>
+b on
+ango s
+ŷ n</w>
+ym ddi
+u oedd</w>
+t y</w>
+m eithrin</w>
+hwn n
+he ddi
+ffyr dd</w>
+di sgwy
+cymune dau</w>
+canol bwyntio</w>
+c efno
+by ddiaeth</w>
+b on</w>
+a 'n</w>
+st au</w>
+saf onau</w>
+rwy 'r</w>
+rae dd</w>
+of fer</w>
+ni wei
+hin s
+h yn
+ch y
+me n
+all yriadau</w>
+a li
+we th
+wa dau</w>
+orth wy
+fe dd</w>
+bwr dd</w>
+ar f
+yd -
+rh ei
+oc si
+moe segol</w>
+i eith
+ho ll
+eis oes</w>
+e wro
+cyhoedd us</w>
+c t
+by g</w>
+an og
+pwy sau</w>
+penderfyn iadau</w>
+gadar n
+ffurf io</w>
+eith iol</w>
+car tref</w>
+blae no
+ateb ion</w>
+weth af</w>
+strae n</w>
+r o</w>
+ll yf
+ynn ol</w>
+yd- eang</w>
+y ddiaeth</w>
+we </w>
+tr a</w>
+t iau</w>
+t ai</w>
+ra dd
+r f
+p riodol</w>
+hle th</w>
+hins awdd</w>
+g ae
+fy dau</w>
+fl ae
+d rin</w>
+cyf an</w>
+u lu</w>
+tw f</w>
+t ein</w>
+stra ff</w>
+rh o
+nat ur</w>
+na sol</w>
+hwy l
+dra w</w>
+di gwydd</w>
+di f
+arwein wyr</w>
+am ser
+se f</w>
+ne ll</w>
+lyn edd</w>
+ll gor</w>
+l aw
+in te
+gof re
+fyn y</w>
+en nill</w>
+de dd</w>
+a wyr</w>
+ys ydd</w>
+we sti
+sefydl iadau</w>
+rh yng
+prof iad</w>
+heddi w</w>
+dywed odd</w>
+di bynnu</w>
+c af
+b odol</w>
+amaeth yddol</w>
+w l
+r annu</w>
+p her
+n aeth</w>
+mer ched</w>
+d ia
+cwm ni</w>
+ann us</w>
+t aith</w>
+rhan bar
+ol af</w>
+o nellau</w>
+gyf ar
+genny ch</w>
+ffyn onellau</w>
+dd f
+cyn yddol</w>
+ch ynn
+ben odol</w>
+ym gorffor
+wi o</w>
+p am</w>
+na soedd</w>
+hwnn w</w>
+do dau</w>
+cyf yng
+ch ne
+b le</w>
+ymwy bodol</w>
+ychwane gu</w>
+un deb</w>
+rheol aidd</w>
+re oli</w>
+li n
+le s</w>
+ise l</w>
+er th
+dosbar th</w>
+a u'n</w>
+ymddi ri
+ym rwy
+ohon ynt</w>
+g u
+cy l
+ar dal
+ysgrifen nu</w>
+y ddiau</w>
+th er
+pers on</w>
+p i
+nh w'n</w>
+ne u
+l wy
+io g</w>
+hi r
+he dd
+gym uned</w>
+c westi
+ardal oedd</w>
+ad le
+ymgorffor i</w>
+wy edd</w>
+st ig</w>
+sae s
+s wydd</w>
+me nywod</w>
+h ei
+de l
+de dig</w>
+dar llen</w>
+co lli</w>
+ce l
+achos i</w>
+yng au</w>
+sym ud
+saes neg</w>
+perfform iad</w>
+of al
+n wy
+l ys</w>
+e le
+e gl
+ch ad
+budds odd
+br yn
+ymdd angos</w>
+t ry
+sym l</w>
+s l
+rych iol
+os od</w>
+nt yn</w>
+ll en
+han es</w>
+gyfl ym</w>
+gol au</w>
+fferm ydd</w>
+ddi annus</w>
+cas gl
+ar gymhe
+ymrwy m
+t yf
+t an
+s wm</w>
+rio d
+rhi eni</w>
+re dd</w>
+lon rwydd</w>
+lei d
+fe ll</w>
+est yn</w>
+em ate
+e f</w>
+dy le
+all u</w>
+yn au</w>
+uni gry
+unigry w</w>
+u lio</w>
+tym or</w>
+po tensial</w>
+lleol iad</w>
+ha p
+gwe rth</w>
+go fynion</w>
+g r</w>
+f annau</w>
+di gaeth</w>
+dd u</w>
 c oed</w>
-c od</w>
-c loc</w>
-c lio</w>
-c lefyd</w>
-c laddwyd</w>
-c k</w>
-c eisio</w>
-c eisiaf</w>
-c eisia</w>
-c eir</w>
-c e</w>
-c ctv</w>
-c au</w>
-c am
-cam pau</w>
-byse llfwrdd</w>
-byn nag</w>
-bydd ent</w>
-bydd ed</w>
-bydd af</w>
-bwy ty</w>
-bwy twch</w>
-bwy ton</w>
-bwy sicach</w>
-bw min</w>
-bw ced</w>
-bryn odd</w>
-bryn ith</w>
-bryn ais</w>
-bryd ferth</w>
-bro tonau</w>
-bro testio</w>
-bro fiadau</w>
-brif ddinas</w>
-bri od</w>
-bri matau</w>
-bri dd</w>
-breuddwy dion</w>
-breuddwy dio</w>
-br ys</w>
-br wsel</w>
-br utus</w>
-br o</w>
-br enin</w>
-br awf</w>
-br a
-bra w</w>
-bor tiwgal</w>
-bo st</w>
-bo sib</w>
-bo doli</w>
-bo dloni</w>
-bo cs</w>
-bo bol</w>
-blin o'n</w>
-bl ows</w>
-bl entyn</w>
-bl eiddiau</w>
-bl ant</w>
+c li
+bwy dydd</w>
+u dol</w>
+roedd wn</w>
+le ol</w>
+h ysb
+gym ru</w>
+gyfl awni</w>
+gwirio nedd</w>
+gi dol</w>
+e g
+d ri
+d og
+cyn yddu</w>
+cyh oedd</w>
+chw yn</w>
+car bon</w>
+at gyf
+ymchwi lio</w>
+wn c</w>
+wa d</w>
+o er
+ne gy
+mi l
+me th
+h </w>
+ble m</w>
+ym gei
+ym arfer</w>
+un iad</w>
+pho bl</w>
+nt iau</w>
+hy der</w>
+ff wrdd</w>
+e g</w>
+ddi ddor
+b or
+ysta fell</w>
+weithred u</w>
+t ryd
+rha g
+p to
+nor ol</w>
+negy ddol</w>
+mi cro
+l -
+ia wn
+f ion</w>
+â u</w>
+ym wel
+wy t</w>
+tra fod
+mp as</w>
+le dydd</w>
+gyn nig</w>
+gym er
+gw ei
+g ro
+b ygol</w>
+ŵ er</w>
+ys by
+ymddiri ed
+wy rch
+tr i</w>
+si grwydd</w>
+s ail</w>
+p or
+ni tro</w>
+ni aethau</w>
+m s</w>
+lli annau</w>
+l ywodr
+go b
+gen n
+g roe
+ei st
+effeith lonrwydd</w>
+dde all</w>
+dd f</w>
+c am</w>
+bar od</w>
+ar ti
+addas u</w>
+w riaeth</w>
+ti gau</w>
+rhyn gwladol</w>
+pwy llgor</w>
+n ïau</w>
+l y
+l wyth
+f udd
+c a</w>
+add ysgol</w>
+yng hyd</w>
+w lad</w>
+u m</w>
+mo de
+masna chu</w>
+lei sio</w>
+hy dro
+hy bu</w>
+gy h
+gall ant</w>
+f yf
+dest un</w>
+blyn yddoedd</w>
+awgrym u</w>
+an f
+yn o</w>
+yd ym</w>
+une dau</w>
+tre fi</w>
+syn iadau</w>
+rwy d</w>
+m ho
+m a</w>
+lon deb</w>
+lly th
+lli annol</w>
+hysb ys
+gyd a'i</w>
+genn ym</w>
+ff rwy
+d ynnu</w>
+cry f
+c lei
+ymwy byddiaeth</w>
+ymgysyllt u</w>
+uni gol
+pri dd</w>
+ph ar
+n ei
+maeth olion</w>
+m or
+m lynedd</w>
+ie u
+gyfr annu</w>
+gyfl wyno</w>
+go di</w>
+ge ne
+f yd</w>
+e l</w>
+e gwydd
+dym or</w>
+dy lid</w>
+di wethaf</w>
+co stau</w>
+ch ol</w>
+c nydau</w>
+ar n</w>
+amddi ff
+am can
+wyne bu</w>
+w d</w>
+si s</w>
+ry s</w>
+rwy f</w>
+re </w>
+pryd eron</w>
+math emate
+mat er</w>
+ll ion</w>
+le gau</w>
+l iadau</w>
+gyn yddu</w>
+ga dw</w>
+ddo riaeth</w>
+d or
+cadarn haol</w>
+ar chwil
+amaeth yddiaeth</w>
+adle wyrch
+ac ade
+t ystiolaeth</w>
+s w
+prof iadau</w>
+pre sennol</w>
+llei hau'r</w>
+lla wiau</w>
+l awr</w>
+hyffor ddi</w>
+ffo cw
+ffocw s</w>
+erth ygl</w>
+dd ion</w>
+cyd nabod</w>
+cry f</w>
+cred u</w>
+car diau</w>
+by th</w>
+bro n</w>
+anw adu</w>
+am dan
+th ol</w>
+sefyll fa</w>
+rhyw beth</w>
+rhwy d
+rhagle nni</w>
+pl anhigion</w>
+oe th</w>
+ne sau</w>
+ma g
+llwy ddiannus</w>
+ll yg
+le u</w>
+he n</w>
+gyr ch</w>
+gyf an</w>
+ganol fan</w>
+gadarn haol</w>
+de </w>
+d aeth</w>
+d ae
+ch ael</w>
+al u</w>
+ynn au</w>
+y 'n</w>
+unigol yn</w>
+ud o</w>
+ser ch</w>
+s wy
+s ur</w>
+ple ntyn</w>
+or au</w>
+og ra
+ne r</w>
+ll ys</w>
+j o
+i a</w>
+h al
+h ae
+gy dd</w>
+gai dd</w>
+fio tigau</w>
+ffi l
+ei ddiol</w>
+diwedd ar</w>
+ddu lliau</w>
+d ystiolaeth</w>
+cam au</w>
+bwynt iau</w>
+bro fi</w>
+ben derfyn
+arsyl wi</w>
+adro dd</w>
+niwei diol</w>
+ni au</w>
+ne ddol</w>
+m aint</w>
+ll iad</w>
+lei hau'r</w>
+hwn t</w>
+gwe le
+go st
+gad ael</w>
+f wyd</w>
+eith af</w>
+dioge lu</w>
+cy llid</w>
+chre u
+cei r</w>
+bre sennol</w>
 berth ynas</w>
-ber yglus</w>
-ber ffaith</w>
-ber ber</w>
-ben twr</w>
-ben foel</w>
-ben digedig</w>
-ben derfynu</w>
-ben derfynol</w>
-ben dant</w>
-ben ch</w>
-ben blwydd</w>
-be unyddiol</w>
-be lg</w>
-be g</w>
-be ame
-beame r</w>
-bas ai</w>
-bar lys</w>
-bar haol</w>
-bar f</w>
-bar dd</w>
-bar cut</w>
-bar b
-barb ie</w>
-ban llefau</w>
-bag iau</w>
-bag hdad</w>
-ba ya</w>
-ba pur</w>
-ba cwn</w>
-ba b
-bab an</w>
-b êl</w>
-b âr</w>
-b wy</w>
-b wnc</w>
-b wch</w>
-b urj</w>
-b ugeiliol</w>
-b rif</w>
-b rexit</w>
-b rechdanau</w>
-b oen</w>
-b las</w>
-b ia'r</w>
-b hreatain</w>
-b heag</w>
-b ara
-bara ck</w>
-b ae
-bae ntio</w>
-aw sterau</w>
-aw st</w>
-aw grym</w>
-ath letau</w>
-ate bwch</w>
-at yn</w>
-at ig</w>
-at gyfododd</w>
-astu dia</w>
-aros odd</w>
-aros an</w>
-arno m</w>
-arno f</w>
-arho sais</w>
-arho sa</w>
-arch farchnad</w>
-arben nig</w>
-arben igwr</w>
-ara beg</w>
-ar wyddo'r</w>
-ar wydd</w>
-ar wres</w>
-ar wr</w>
-ar on</w>
-ar non</w>
-ar ni</w>
-ar ennau</w>
-ar ddangosfa</w>
-ar ddangos</w>
-ar chwiliad</w>
-anrhe gion</w>
-angho fier</w>
-angh yfreithlon</w>
-angh wrtais</w>
-angh redadwy</w>
-an weledig</w>
-an tur</w>
-an orecsig</w>
-an gladd</w>
-an ffodus</w>
-an ferth</w>
-an fa</w>
-an awsterau</w>
-an ad
-anad lu</w>
-an a
-ana fu</w>
-amg ylchu'r</w>
-amg ueddfa</w>
-amdan och</w>
-amdan i</w>
-am wys</w>
-am bell</w>
-am au</w>
-am a
-ama yas</w>
-all yrru</w>
-all wn</w>
-all wch</w>
-all gofnodi</w>
-all anfa</w>
-ali ce</w>
-al ys</w>
-al w</w>
-al w'r</w>
-al manaeg</w>
-al giers</w>
-al ergedd</w>
-al bwmin</w>
-ai fft</w>
-affri canaidd</w>
-affri ca</w>
-afa lau'n</w>
-adr oddiad</w>
-adei ladau</w>
-add ysg</w>
+ben naf</w>
+b ryd
+uch af</w>
+te ulu</w>
+te </w>
+s o
+ryd ol</w>
+oeth og</w>
+me ysydd</w>
+iad ur</w>
+gwar theg</w>
+ge d</w>
+fen nau</w>
+er i
+d ysgwyr</w>
+an gen
+tr aws
+su rau</w>
+sgl wyddo</w>
+sefydl iad</w>
+or ion</w>
+hon gl
+g ef
+ffo t
+di 'r</w>
+ddi r</w>
+ddi gon</w>
+dd wy</w>
+c en
+budd ion</w>
+tu a</w>
+rh ydd
+len wi</w>
+gyn llunio</w>
+go ed
+ge mau</w>
+ffrin diau</w>
+f eithrin</w>
+dat gan
+chyf l
+ase su</w>
+arn ynt</w>
+angen rhei
+adi gol</w>
+yn gl
+ym deim
+ti 'n</w>
+teim lo</w>
+rhyw un</w>
+rheol aeth</w>
+rhe sym
+pry dau</w>
+ma bwysiadu</w>
+ll un
+goed wi
+gan fod</w>
+gan ddynt</w>
+g ho
+fe n</w>
+digwydd iadau</w>
+di byn
+de n</w>
+co fre
+ce </w>
+awdur dod</w>
+at i</w>
+ab senoldeb</w>
+wn aeth
+t er</w>
+s wyr</w>
+q u
+nwy on</w>
+hir dymor</w>
+hel aeth</w>
+gar wch</w>
+g wyr</w>
+eth ol
+bynn ol</w>
+bl wyddyn</w>
+af u</w>
+ad nabod</w>
+raw f</w>
+pe </w>
+organ ig</w>
+nod wyd</w>
+n aill</w>
+mod ur</w>
+mho b</w>
+me can
+mag ne
+m y
+gyf nod</w>
+gor ffe
+go nol</w>
+gan iatáu</w>
+fre uddwyd</w>
+dif rifol</w>
+cysyllt u</w>
+cyfr yngau</w>
+ch ar
+caf odd</w>
+ansodd iad</w>
+ae r</w>
 add as</w>
-ad noddau</w>
-ad eryn</w>
-ac tores</w>
-ac tor</w>
-ac en</w>
-a wra</w>
-a wn</w>
-a vogadro</w>
-a ur</w>
-a tomau'r</w>
-a toch</w>
-a ti</w>
-a tafaelu</w>
-a lexander</w>
-a goriad</w>
-a ddo</w>
-a chosi'r</w>
-a chos</w>
-a ch</w>
-a aron</w>
-a 'i</w>
+yg i
+v i
+tyf u</w>
+s ol
+ri aethau</w>
+po bl
+ofal us</w>
+h u
+gw bl</w>
+gw aeth
+en w
+b awb</w>
+at r
+amrywi o</w>
+ad newydd
+yn gedig</w>
+w b</w>
+une dig</w>
+un ion</w>
+t si
+swyddog ion</w>
+pro tein</w>
+pro blemau</w>
+of ynnol</w>
+o b
+ne u'r</w>
+n awr</w>
+fa ch</w>
+chno legau</w>
+amddiff yn</w>
+yngl ŷn</w>
+t at
+sto rio</w>
+sefy ll</w>
+r dydd</w>
+par haus</w>
+p rawf</w>
+p io</w>
+nyddi aeth</w>
+le t
+haw l</w>
+gw lad</w>
+go gle
+gl an
+gi g</w>
+ffram waith</w>
+cysyllt iadau</w>
+cyfl awni</w>
+bwy sedd</w>
+bar hau</w>
+ô r</w>
+weithred ol</w>
+weith wyr</w>
+ul uoedd</w>
+r lwyth
+pryn u</w>
+mo nitro</w>
+le dig</w>
+law rlwyth
+io ed</w>
+gyh oedd
+gwa straff</w>
+gw r</w>
+ge dd</w>
+fydd ai</w>
+fod ydd</w>
+ffur fi
+er ioed</w>
+dw ar</w>
+diff yg</w>
+diddor deb</w>
+deun yddiau</w>
+der au</w>
+ddarpar iaeth</w>
+c u
+b rif</w>
+astudi aeth</w>
+angenrhei diol</w>
+te chne
+rh y</w>
+p wnc</w>
+o ch</w>
+na 'r</w>
+m am
+lys iau</w>
+led led</w>
+h en
+gwe r
+ga ch</w>
+g efno
+e t</w>
+de u
+d eil
+d aith</w>
+cym hleth</w>
+c lir</w>
+c al
+ym estyn</w>
+ydd ion</w>
+we l</w>
+pwy sig</w>
+medd y
+iad au'r</w>
+gynhyrch ion</w>
+gy wir</w>
+gwy ch</w>
+gweith wyr</w>
+gwe fan</w>
+gofre stru</w>
+g lir</w>
+fa oedd</w>
+ehan gach</w>
+effeith lon</w>
+diwy lliant</w>
+dd iadau</w>
+dd ei
+dd ad
+cyfar fod</w>
+cy wir</w>
+cer dyn</w>
+cel fydd
+bro blem</w>
+bod us</w>
+ai g</w>
+a ber
+we fan</w>
+u l</w>
+t ynnu</w>
+swydd i</w>
+os go
+me n</w>
+ll u
+li ni
+ia ch
+go rch
+ge nedlaethol</w>
+f aw
+di wch</w>
+di gidol</w>
+ddefnyddi r</w>
+ddefnydd io'r</w>
+ddat a</w>
+ch ion</w>
+bydd ol</w>
+â d</w>
+yr i</w>
+wy siadau</w>
+wn aeth</w>
+t am
+rhyng rwyd</w>
+rhyn gweithio</w>
+mathemate g</w>
+lon i</w>
+llys iau</w>
+i aethau</w>
+hyn od</w>
+hwys fawr</w>
+gym haru</w>
+fydd wch</w>
+ffot ogra
+fferm wyr</w>
+eir n
+dd yn</w>
+dd weud</w>
+cyf leu
+co mi
+bwy s</w>
+bryn u</w>
+bar n</w>
+b riodol</w>
+arwein iad</w>
+af ur</w>
+adeil ad</w>
+a w</w>
+ymdeim lad</w>
+we dyn</w>
+ur ol</w>
+udd wy
+st re
+rheol wr</w>
+p ŵer</w>
+ni w
+ng hy
+m archnad</w>
+hynn y'n</w>
+gymdeith as</w>
+gyf rifol</w>
+gra ff
+ga sgl
+ffyn hon
+ffer m</w>
+deun ydd</w>
+de byg</w>
+dde d</w>
+cyfr eithiol</w>
+cy d</w>
+an ol</w>
+a 'ch</w>
+tsi ei
+tro se
+tor ri</w>
+syn iad</w>
+si ŵr</w>
+saf leoedd</w>
+s s</w>
+rh odd
+p awb</w>
+orthwy o</w>
+o niaeth</w>
+m p</w>
+m an</w>
+la dau</w>
+gy son</w>
+gw mpas</w>
+fat erion</w>
+f rydol</w>
+dyn ion</w>
+dre f</w>
+cysyllt iad</w>
+cyl ch
+cyfr anog
+croe n</w>
+cor ffor
+can llawiau</w>
+bydd ant</w>
+berth nasol</w>
+bar tne
+aw n
+am eri
+wy th</w>
+s go
+s b
+r iaid</w>
+or m
+ni d
+mat ig</w>
+leid yddol</w>
+h ystyried</w>
+h ol
+gyfr aith</w>
+g l</w>
+ffynhon nell</w>
+d yma</w>
+cyr raedd</w>
+ch wyn
+cer ddoriaeth</w>
+bre uddwy
+ymgyngh or
+ymdre chion</w>
+yl ion</w>
+y wed</w>
+u ron</w>
+tra fod</w>
+ri aethu</w>
+pwy nt</w>
+porth iant</w>
+oe gr</w>
+od iad</w>
+ni 'r</w>
+ne b</w>
+lo 'n</w>
+llwy ddiant</w>
+i w
+ge llid</w>
+f al
+f aeth
+dy ch
+de wch</w>
+cyn u
+canlyn ol</w>
+be ll</w>
+b yd-eang</w>
+arloe si</w>
+a gor</w>
+ymgyngh ori</w>
+y dau</w>
+x </w>
+s iad</w>
+penderfyn iad</w>
+peiri annau</w>
+og i
+nid og</w>
+ni wed</w>
+gyd ol</w>
+gw aed</w>
+ge g</w>
+ewro p</w>
+di wedd</w>
+cyn ef
+cyf rif</w>
+chyn hyrch
+can ol</w>
+bl aen</w>
+at oi</w>
+ad wy
+we rth</w>
+w d
+op siwn</w>
+he d
+har dd</w>
+han ner</w>
+gym orth</w>
+go ll
+gan ddo</w>
+diwy lliannol</w>
+cymdeith as</w>
+ce me
+bydd af</w>
+bl ant</w>
+ym weld</w>
+uwch radd</w>
+ur o</w>
+se n</w>
+rhyw ogaethau</w>
+pei diwch</w>
+o re
+i wr</w>
+gai s</w>
+g ri
+fydd ai'n</w>
+ei te
+dydd ion</w>
+die te
+dd ydd</w>
+cynhyrch iant</w>
+cyn lluniau</w>
+c od</w>
+bo bl
+bio amrywiaeth</w>
+b an
+anni bynnol</w>
+ad ael</w>
+â l</w>
+ysg od</w>
+yd y</w>
+wi ol</w>
+stat ws</w>
+si a</w>
+rf odd
+r ys
+r an
+pro fi</w>
+pro ffi
+no dedig</w>
+math au</w>
+iawn der</w>
+he r</w>
+gwerth fawr</w>
+gw res</w>
+gw is
+gei sio</w>
+fi tam
+ffur f</w>
+ffrwy thau</w>
+ff ro
+f us
+er n</w>
+de hongl
+ddi wedd</w>
+chad w</w>
+ch o
+bre uddwyd</w>
+arbeni gol</w>
+aliad wyedd</w>
+yn iad</w>
+tsiei na</w>
+t iaid</w>
+s am
+rhe deg</w>
+ra ddau</w>
+pwy s
+pe llach</w>
+on i</w>
+me sur</w>
+lywodr aeth</w>
+ha li
+gyffredi n</w>
+gweithred ol</w>
+gw m
+gra wn</w>
+gogle dd</w>
+gho rydd</w>
+eir iad</w>
+eg ni</w>
+ddioge l</w>
+dd yn
+d rwy'r</w>
+cymune dol</w>
+cwesti ynau</w>
+c wr
+bu dd</w>
+bl aid</w>
+an fanteision</w>
+acade maidd</w>
+w ri
+tra 'n</w>
+t ais</w>
+sic r</w>
+sg rif
+r annau</w>
+p yn</w>
+osgo i</w>
+oedd wn</w>
+me surau</w>
+llwy br</w>
+len ni</w>
+iol rwydd</w>
+han e
+h am
+gwerth u</w>
+ge </w>
+faw ro
+dre fn</w>
+di ol
+de chreu
+ddewi siadau</w>
+ddefnydd wyr</w>
+cynn ar</w>
+aw to
+ar no
+ans oddi</w>
+angh ys
+yng iad</w>
+ymchwi lwyr</w>
+wy dau</w>
+wy bod</w>
+t rin</w>
+t as
+stat udol</w>
+se siynau</w>
+se siwn</w>
+prose su</w>
+prose sau</w>
+per fedd</w>
+penderfyn u</w>
+p on
+p oe
+ol iaeth</w>
+o gaidd</w>
+na ch</w>
+n c</w>
+m annau</w>
+llyth ren
+lleol iadau</w>
+ia l</w>
+hle th
+gysyllt u</w>
+gwy bodus</w>
+gw n
+ff ei
+fe gan
+ehan gu</w>
+di gon</w>
+di -
+ddef nydd</w>
+dde un
+dd wyr</w>
+d ai</w>
+cefno gaeth</w>
+can ser</w>
+c od
+brof iad</w>
+b ab
+arloe sol</w>
+ym au</w>
+ym ar
+weith gar
+t s</w>
+sy ch</w>
+si ti
+prosiec tau</w>
+p s</w>
+p an
+p a
+of n</w>
+od iadau</w>
+ne ge
+n dir</w>
+man wl</w>
+lawrlwyth o</w>
+l w
+in g</w>
+hon no</w>
+gr am
+fudd s
+ff u
+dioge l</w>
+dd osbar
+cre adigol</w>
+c ryn
+astu dio</w>
+ym uno</w>
+ym ffurfio</w>
+wa h
+ti w
+t eil
+si ant</w>
+ri s</w>
+p ori</w>
+o 'ch</w>
+llywodr aethu</w>
+llyg redd</w>
+in oedd</w>
+gwr dd</w>
+gorffe n
+gob eithio</w>
+g i'r</w>
+fen siynol</w>
+f ry
+dro i</w>
+diete gol</w>
+di lyn
+defnydd io'r</w>
+de yr
+ddiwedd ar</w>
+dde all
+dd ŵr</w>
+d wy</w>
+cyfr wng</w>
+cy chwyn</w>
+chwarae on</w>
+c ri
+bl as
+ber s
+awdur dodau</w>
+amgylch iadau</w>
+ymrwym iad</w>
+wa han
+trafod aethau</w>
+st ori</w>
+se nedd</w>
+s al
+ryd yn</w>
+rhe str</w>
+r dd</w>
+perth nasoedd</w>
+p rei
+mwyn hau</w>
+m ei
+lly ga
+lei af</w>
+hap us</w>
+gwrth ocsi
+gw yn</w>
+go edd</w>
+fyf yrwyr</w>
+fwy ta</w>
+ff ôn</w>
+far n</w>
+f lyn
+f io</w>
+diol ch</w>
+dd wy
+d air</w>
+cyf lawn</w>
+cyf eirio</w>
+cyd- fynd</w>
+corffor ol</w>
+chwyn nol</w>
+bwr iad</w>
+bod oli</w>
+arwei nyddiaeth</w>
+ar ddangos</w>
+ar af</w>
+a ol</w>
+wi r
+wel yd</w>
+tu edd
+ther ap
+t eithio</w>
+syl wadau</w>
+st rau</w>
+sei co
+rho i'r</w>
+pe thau</w>
+ole dig</w>
+ne dig</w>
+myn e
+lli w</w>
+ll oegr</w>
+ieu en
+her edd</w>
+gwydd oniaeth</w>
+gar tref</w>
+f ei
+dyl unio</w>
+de n
+ddu ll</w>
+ddatblyg iad</w>
+datblyg iadau</w>
+da len</w>
+celfydd ydau</w>
+c oe
+b ac
+arwydd oc
+all anol</w>
+adlewyrch u</w>
+ad fer</w>
+ymar fe
+y fed</w>
+u londeb</w>
+t yn
+sym pto
+red ol</w>
+r u
+ph l
+ogi nio</w>
+ni ol</w>
+ha dau</w>
+gw leidyddol</w>
+gr eiddio</w>
+ga i</w>
+fy wyd</w>
+eco systemau</w>
+do me
+defnyddi r</w>
+de chnoleg</w>
+ddiddor deb</w>
+ddi f
+cyt undeb</w>
+c ol
+bl y
+an tu</w>
+am or</w>
+ŵ yn</w>
+â 'u</w>
+ym agwedd</w>
+yg u'r</w>
+wy l
+u v
+th re
+t rwy'r</w>
+sic rwydd</w>
+s a
+rychiol i</w>
+rhyw faint</w>
+pwy sigrwydd</w>
+polis ïau</w>
+oed ran</w>
+mi g</w>
+hwys o</w>
+holl bwysig</w>
+gy me
+gwy llt</w>
+gweith io'n</w>
+gw ledydd</w>
+gw ch</w>
+go leu
+ge ll</w>
+ffil m
+eith r
+die tau</w>
+dde ddf</w>
+d ant</w>
+cyn hwysfawr</w>
+cyfl o
+b rifysgol</w>
+ath ro</w>
+arbe d</w>
+ysb ryd
+ym der</w>
+w as
+tre ulio</w>
+th o
+sy ddol</w>
+st e
+sg ri
+ry w</w>
+ri g</w>
+rha gor
+rh ae
+p ap
+odd ef
+n wch</w>
+n iadau</w>
+n fa</w>
+m arch
+l ai</w>
+har dd
+hane syddol</w>
+h ad
+gwerth oedd</w>
+gl as
+g li
+fwy dydd</w>
+ffro us</w>
+en fawr</w>
+egwydd orion</w>
+de ddf
+cyd weithio</w>
+c oginio</w>
+bus nesau</w>
+blae norol</w>
+arwei nydd</w>
+ym drin</w>
+w llt</w>
+te s</w>
+rhydd hau</w>
+radd fa</w>
+po peth</w>
+p ol
+of fer
+n hi
+myn ych
+ll oedd</w>
+ll io</w>
+li th
+li nell
+ieuen ct
+ieuenct id</w>
+h orm
+gwy byddol</w>
+ff ydd</w>
+f at</w>
+el w</w>
+el u
+dosbar th
+ddi nas</w>
+cyn hwy
+cle fydau</w>
+casgl u</w>
+can fydd
+bydd ai'r</w>
+bl hau</w>
+b eirn
+asi ant
+ad leu
+ysgo gi</w>
+wy no
+wah ân</w>
+symud iad</w>
+s mer
+rhwyd waith</w>
+pre swy
+p riod
+p la
+og rwydd</w>
+lle wi
+ll wyr</w>
+lei dio</w>
+hedd lu</w>
+gyn radd</w>
+go fod</w>
+e ni
+diddor ol</w>
+dal eithiau</w>
+cyn he
+cyfar fodydd</w>
+cyd lyn
+clei fion</w>
+by r
+blyg iadau</w>
+atgyf eirio</w>
+ate </w>
+ar brof
+amry w
+all uogi</w>
+ymdd yg
+w asan
+u ol</w>
+tri niaeth</w>
+te st
+t ân</w>
+t ad
+sympto mau</w>
+sylf aen</w>
+pry der</w>
+o au</w>
+n g</w>
+m wy
+le du</w>
+l er
+han gen</w>
+gynn ydd</w>
+gwerth fawro
+f ath
+disgwy l</w>
+di aeth</w>
+defnyddi wr</w>
+de bygol</w>
+ddiwy di
+darpar iaeth</w>
+dar o</w>
+d wys</w>
+cys on</w>
+cyn ghorydd</w>
+c yst
+bwy nt</w>
+b yr</w>
+b atri</w>
+arn o</w>
+amgyl ch</w>
+werth u</w>
+us rwydd</w>
+strwyth ur</w>
+smer iaid</w>
+saf bwyntiau</w>
+p u
+of yn</w>
+myf yri
+mode l</w>
+medd ygol</w>
+ma gu</w>
+gyf le</w>
+gwaeth af</w>
+ge lu</w>
+g yn</w>
+ffrin d</w>
+fedd ygol</w>
+diwydi annol</w>
+diwydi annau</w>
+ddi ll</w>
+ddi gwydd
+ddi d</w>
+cymer iant</w>
+cwm nïau</w>
+co st</w>
+cae rdydd</w>
+bwy do</w>
+adro ddiadau</w>
+adeil adau</w>
+ŵ n</w>
+â 'i</w>
+ymgynghor iad</w>
+ydd u'r</w>
+u e</w>
+tra c
+te d</w>
+te chnolegau</w>
+strate gol</w>
+st wr</w>
+st iaid</w>
+sgy bl</w>
+rw sia</w>
+re olaeth</w>
+p wy</w>
+p '
+ol debau</w>
+medd ygi
+llythren nedd</w>
+lei ddio</w>
+la dd</w>
+in ni</w>
+holl ol</w>
+hardd wch</w>
+gyn gor</w>
+gymdeith asol</w>
+gym wys</w>
+gyfr wng</w>
+gyf athrebu</w>
+gr ym</w>
+ga m
+ff ri
+ff i</w>
+effeith iolrwydd</w>
+dydd iad</w>
+di pyn</w>
+deyr nas</w>
+dd ae
+d oes</w>
+cys wllt</w>
+cyfar wydd
+cyd bwysedd</w>
+car iad</w>
+c ra
+by wydau</w>
+b w
+arwyddoc aol</w>
+ans wm</w>
+adol ygiad</w>
+ad na
+ô l-
+ystyri aethau</w>
+ymgei swyr</w>
+wy ch</w>
+wr ol</w>
+w stwr</w>
+uch od</w>
+the ori</w>
+the </w>
+th ra
+techne gau</w>
+t air</w>
+rheol iadau</w>
+ph en
+ment rau</w>
+mar y</w>
+mae th</w>
+ha p</w>
+gyf yng
+gwrth fiotigau</w>
+gwr an
+gre dig</w>
+gram adeg</w>
+goll wng</w>
+go dd</w>
+ga lon</w>
+fod i</w>
+fe th
+el fen</w>
+e llir</w>
+ch ys
+c s</w>
+c i</w>
+blaeno riaethu</w>
+b orth</w>
+b ol</w>
+ango r</w>
+an ed</w>
+ystyri aeth</w>
+yn ciau</w>
+teim ladau</w>
+syn hwy
+swyddog aeth</w>
+ro wn
+ro u
+rhi f</w>
+p rifysgol</w>
+n ac</w>
+mod ern</w>
+meth an</w>
+m ud
+llyf r</w>
+ll an
+li n</w>
+l u
+inte gredig</w>
+h wb</w>
+gyf oethog</w>
+gyd nabod</w>
+gwy rdd</w>
+gwi r</w>
+graff u</w>
+gol wg</w>
+gei r</w>
+ge l
+fyn e
+fi wch</w>
+fedd wl</w>
+faeth olion</w>
+f wyn
+dyle ch</w>
+diwy g
+digwydd iad</w>
+dat rys</w>
+dat bly
+d s</w>
+cyfranog wyr</w>
+con fensiynol</w>
+ch we
+canlyn iad</w>
+c wrdd</w>
+b an</w>
+b ai</w>
+ar wydd</w>
+a wy
+ym gyrch</w>
+wr aig</w>
+wer us</w>
+we s</w>
+v </w>
+uv c</w>
+u on</w>
+si li
+sgy r
+sen siti
+ryd w</w>
+re ali
+pon tio</w>
+ph wy
+per chno
+pen naeth</w>
+p' un</w>
+ol rwydd</w>
+lli ni
+j a
+iad wy</w>
+gyf eill
+gweithgar edd</w>
+ga dewch</w>
+flae no
+ffor dd
+fe nt
+fal ch</w>
+f rwy
+ele ni</w>
+di oddef
+dd en
+dal u</w>
+d ur</w>
+d ry
+cyt uno</w>
+cr aidd</w>
+co s
+co fiwch</w>
+cle fyd</w>
+bro siec
+b olis
+b aidd</w>
+at o
+an d</w>
+ameri ca</w>
+adnewydd adwy</w>
+yst yr</w>
+ys ga
+wyne b
+tei sio</w>
+t b</w>
+t af
+sl yri</w>
+siar ad
+sg yn</w>
+s eil
+ri r</w>
+rh ydd</w>
+ra ddio</w>
+pwy ntiau</w>
+po si
+peiri ant</w>
+ni a</w>
+mewn ol</w>
+man ylion</w>
+maeth ol</w>
+lla 'r</w>
+inte greiddio</w>
+in g
+i ddi</w>
+hwyl uso</w>
+gyr raedd</w>
+gyf leoedd</w>
+gwrthocsi dyddion</w>
+gwel wyd</w>
+gweithred iadau</w>
+gor wedd</w>
+goedwi go</w>
+go e
+gle fydau</w>
+ffurfi ol</w>
+fe wn
+far nu</w>
+f yd-eang</w>
+ewro pe
+eite mau</w>
+dref nau</w>
+dei llio</w>
+dde l
+dde dig</w>
+dd ysgwyr</w>
+d angos
+d -
+cynef inoedd</w>
+cyfyng u</w>
+cyfl wyn
+cy chwynnol</w>
+cwr s</w>
+cofre stru</w>
+chynn al</w>
+ch en
+c ysgod</w>
+bydd ai'n</w>
+buddsodd iad</w>
+budds oddi</w>
+be tes</w>
+b at
+as u</w>
+ar u'r</w>
+ar ab
+aml ygu</w>
+ai nc</w>
+ad fy
+â r</w>
+ysby s</w>
+ymgysyllt iad</w>
+weithgar eddau</w>
+we n
+tryd an</w>
+tas gau</w>
+t an</w>
+saf on</w>
+r ol</w>
+pre senoldeb</w>
+per i</w>
+od us</w>
+newydd ion</w>
+m un
+llywodr aeth
+li ol</w>
+la w</w>
+in au</w>
+ieith oedd</w>
+hysbys e
+gyr ru</w>
+gyme ll</w>
+gyl ch</w>
+gof ynn
+gl ei
+ge r</w>
+ge du</w>
+ffr an
+fegan iaeth</w>
+fe ddol</w>
+f or
+ei r</w>
+ei ff
+dyl anwadu</w>
+di sgybl</w>
+ddeall twriaeth</w>
+dd wr</w>
+dd eiliaid</w>
+cysy lltiedig</w>
+cynu lliad</w>
+cw m</w>
+ci wch</w>
+chym orth</w>
+c ol</w>
+c lo
+bers onol</w>
+benderfyn u</w>
+bar haus</w>
+b a
+ael od
+â 'ch</w>
+ymwel iad</w>
+ter ia</w>
+strwyth u
+se </w>
+s p
+re s
+ra ch</w>
+p atr
+p ane
+oed wi
+li wn</w>
+hwy l</w>
+h ysbys</w>
+h af</w>
+gyr fa</w>
+gyf rif
+gwr s</w>
+gost yngiad</w>
+gorffen nol</w>
+go lli</w>
+gar iad</w>
+fu dd</w>
+ff odus</w>
+ewrope aidd</w>
+enghr eiff
+el fennau</w>
+effeith io'n</w>
+econo mi</w>
+dia betes</w>
+ddyl anwadu</w>
+dd og
+dar n</w>
+dad lau</w>
+dad ansoddiad</w>
+d yna</w>
+cyfr an
+cyfleu sterau</w>
+cyf yngedig</w>
+cy lch</w>
+cl wstwr</w>
+chre u</w>
+ch au</w>
+aeth au'r</w>
+ad borth</w>
+ad ar</w>
+ymdd angos
+ym os
+wydd us</w>
+uche l
+tr ei
+te g</w>
+tal u</w>
+sili c
+seico legol</w>
+rou let
+roulet te</w>
+rheol au</w>
+radd oldeb</w>
+proffi l</w>
+partne r</w>
+me thu</w>
+mar w</w>
+m ôr</w>
+m ai'r</w>
+llei d
+lla d</w>
+li g</w>
+io s</w>
+iach ach</w>
+hei nt
+haw s</w>
+gynn yrch</w>
+gy t
+gwer si</w>
+ffr ainc</w>
+ffilm iau</w>
+ffi br</w>
+fan wl</w>
+f o</w>
+dy s</w>
+dwy ol</w>
+dra fod</w>
+dde f</w>
+dd r
+cym aint</w>
+cyf len
+ch od</w>
+can fod</w>
+ber fform
+bei dio</w>
+b a</w>
+arf aeth
+arfaeth edig</w>
+ar dd
+ail -
+adna bydd
+ach o
+a wyddus</w>
+ê l</w>
+ysby ty</w>
+y a
+wir deb</w>
+weithred iad</w>
+we le
+v e</w>
+the tig</w>
+teim lo'n</w>
+te byg</w>
+swydd fa</w>
+seil waith</w>
+sefydl og</w>
+s o</w>
+pobl ogaidd</w>
+pei dio</w>
+par ti</w>
+p ynciau</w>
+no dir</w>
+no di'r</w>
+ne rth
+n ï
+m as</w>
+lle d</w>
+l aeth</w>
+hunan iaeth</w>
+her iol</w>
+her io</w>
+hali wyd</w>
+ha ul</w>
+gwi rfodd
+gry f
+gasgl u</w>
+flae norol</w>
+fide n
+ffran geg</w>
+ffi aeth</w>
+ff is
+fan tais</w>
+f yn</w>
+f ryd</w>
+el wir</w>
+dy ddiol</w>
+di s</w>
+di roedd</w>
+ddi ff
+datgan iad</w>
+dad ansoddi</w>
+cyn radd</w>
+cymune d</w>
+cyfl wr</w>
+canol fan</w>
+c tro
+buddsodd wyr</w>
+b as
+awto matig</w>
+arol y
+anf on</w>
+an dwyol</w>
+amddi ffyn
+am eg</w>
+adnabydd us</w>
+adeil ad
+tym heredd</w>
+tro sglwyddo</w>
+tro ed</w>
+tr aw
+th rwy</w>
+t rwy
+si w
+sgo rio</w>
+sgi l</w>
+saf bwynt</w>
+rhanbar th</w>
+rh ann
+ra gle
+r ain</w>
+phro f
+pe dwar</w>
+par haol</w>
+pan de
+neu th
+n iad</w>
+n ad
+medd yg</w>
+mam olaeth</w>
+llu os
+lini aru</w>
+l iad</w>
+k a</w>
+is od</w>
+hy der
+hunan -
+gyn yddol</w>
+gyf eirio</w>
+gwirio neddol</w>
+gof al
+ganlyn iadau</w>
+gan rif</w>
+gadar n</w>
+g iau</w>
+flyn yddoedd</w>
+fl aen</w>
+ffotogra ffiaeth</w>
+fer ch</w>
+f wrdd</w>
+f ni
+f au</w>
+dy fu</w>
+dri niaeth</w>
+dre ulio</w>
+dr a</w>
+ddi byn
+ddefnyddi ol</w>
+dd erbyn</w>
+d af
+cyn i
+cyfl ym</w>
+con trac
+cli ciwch</w>
+c an</w>
+bry der</w>
+blas us</w>
+bl ei
+b rio
+b o</w>
+af rif</w>
+ae </w>
+a be
+ysta fell
+ysgri fe
+ym en
+y rau</w>
+wel iad</w>
+un iadau</w>
+rheol eiddio</w>
+rh ol
+ol ygu</w>
+o br</w>
+mwyn au</w>
+m l
+ll ym</w>
+la bor
+l unio</w>
+l afur</w>
+gwy liau</w>
+gwis go</w>
+gwele digaeth</w>
+gw lei
+go le
+gl oi</w>
+fni diaeth</w>
+fitam inau</w>
+ffram weithiau</w>
+fa bwysiadu</w>
+f wr
+f ra
+f asna
+enw og</w>
+eith lon</w>
+ei rio
+e e</w>
+di w
+ddyl ai</w>
+dde g</w>
+cyhoedd i</w>
+cyflo gai</w>
+cro nig</w>
+cod lysiau</w>
+cl ywed</w>
+ch ra
+cei siadau</w>
+c oedwi
+bro se
+be thau</w>
+awgrym iadau</w>
+archwil io'r</w>
+am linell
+a dd</w>
+ystafell oedd</w>
+ymddiried aeth</w>
+wy sterau</w>
+wy ll</w>
+werth uso</w>
+w ledydd</w>
+tro i</w>
+tei r</w>
+sy th</w>
+st or
+sefyll faoedd</w>
+sal wch</w>
+saf onol</w>
+s h</w>
+ri na
+ri ant</w>
+par c</w>
+pap ur</w>
+ll on
+la ch</w>
+ia u'r</w>
+i wm</w>
+hydro gen</w>
+hyder us</w>
+h wyr</w>
+gyn i
+gwrth daro</w>
+gwerth uso</w>
+gwahan iaeth</w>
+gw arch
+gw all
+ff l
+ele ctro
+e v
+e ple
+e n</w>
+dechreu odd</w>
+ddioge lwch</w>
+ddiddor ol</w>
+ddae ar</w>
+dd ych
+d rwydd</w>
+cyr ff</w>
+cym wysiadau</w>
+cyfyng iadau</w>
+cyfl ymder</w>
+cyf agos</w>
+cwesti wn</w>
+cred oau</w>
+ch we</w>
+ch efno
+c n
+c aeth
+blaeno riaeth</w>
+ber son</w>
+bat ris</w>
+ateb ol</w>
+arwydd ion</w>
+arloe sedd</w>
+anif ail</w>
+amdan o</w>
+al ban</w>
+yr ru</w>
+ym ro
+wi rio
+wei nidog</w>
+wd fry
+w a</w>
+te yr
+ta we</w>
+sy s</w>
+si ol</w>
+rw men</w>
+r ael</w>
+r ad
+prei fat</w>
+po st
+pho b</w>
+partne riaeth</w>
+p ar</w>
+ole w</w>
+offer yn</w>
+oed olion</w>
+nor wy</w>
+ni st
+n yn</w>
+mud iad</w>
+me di</w>
+llti r</w>
+llewi n</w>
+lle dae
+ll ol</w>
+ll o
+labor dy</w>
+is rael</w>
+in cwm</w>
+ie s</w>
+hleth dodau</w>
+gy th
+gwl aidd</w>
+gweith drefnau</w>
+gor m
+gor fodi</w>
+go st</w>
+gl as</w>
+gei riau</w>
+fu ddiol</w>
+ffe ne
+eist edd</w>
+dyl uniad</w>
+dyl an
+dro sglwyddo</w>
+dra fod
+di of
+di lys</w>
+di llad</w>
+di d</w>
+ddosbar th</w>
+ddi sgwy
+d ys
+cyf redol</w>
+co re
+co f</w>
+chan ol
+c b
+bl yg</w>
+ben ion</w>
+b riod
+b rau</w>
+as gwlaidd</w>
+ar gyf
+adol ygu</w>
+ad lu</w>
+yn ys</w>
+ymen nydd</w>
+wy l</w>
+wl ad
+we n</w>
+wa straff</w>
+ti r
+ter fyn
+te sto
+t al</w>
+sic rha
+s wch</w>
+rown d</w>
+roe si</w>
+ro lau</w>
+rhesym ol</w>
+rha gor</w>
+rei g</w>
+prof ion</w>
+og en
+o st
+o ll</w>
+masna chol</w>
+m os
+ll au</w>
+l us</w>
+is -
+io grwydd</w>
+if au</w>
+i dau</w>
+hy li
+hy blyg
+hyblyg rwydd</w>
+horm onau</w>
+hed lu</w>
+gyn aliadwy</w>
+gym hleth</w>
+gyfeill gar</w>
+gr ant</w>
+gorm odol</w>
+gar diau</w>
+gan ddi</w>
+fi l</w>
+fen yw</w>
+fath au</w>
+f oe
+es blyg
+en aid</w>
+el wa</w>
+ed rych
+e mp
+dych welyd</w>
+diof asgwlaidd</w>
+dibyn adwy</w>
+di leu</w>
+dde n</w>
+d yst
+d wyn</w>
+d l</w>
+d aw
+cyt bwys</w>
+cynn au</w>
+cym he
+cyfrif oldeb</w>
+cyf iawnder</w>
+cyd na
+cw smeriaid</w>
+comi siwn</w>
+car trefi</w>
+bydd u</w>
+by dau</w>
+bod loni</w>
+b yw
+b io</w>
+arbrof ion</w>
+ang ho
+amgylche ddau</w>
+ad fer
+' m</w>
+â nt</w>
+ysga fn</w>
+ymddangos iad</w>
+ym yr
+ym ach</w>
+wydd onol</w>
+wr a</w>
+testo ster
+te bygol</w>
+symud iadau</w>
+sym au</w>
+su g
+sgyr siau</w>
+ri 'r</w>
+rhi th
+ren nir</w>
+r y</w>
+pande mig</w>
+p ur</w>
+p i</w>
+p as</w>
+o riau</w>
+o f</w>
+mil wrol</w>
+mi n
+magne tig</w>
+llyga id</w>
+lle siant</w>
+lla ll</w>
+hydro lig</w>
+hy gyrch</w>
+hy blyg</w>
+he dl
+h wy</w>
+h t
+gysyllt iad</w>
+gwrth -
+gw ledig</w>
+gos odiadau</w>
+ganol bwyntio</w>
+ffu riau</w>
+ff li
+ff ael</w>
+fe 'i</w>
+enghreiff tiau</w>
+e u
+e -
+dym uno</w>
+dr i</w>
+dor ri</w>
+di fiden
+di ant</w>
+di a</w>
+der byn
+del frydol</w>
+ddiwedd ar
+ddi lyn</w>
+ddi leu</w>
+ddi annau</w>
+dde ddf
+dd al</w>
+cymer adwy
+cyf ansodd
+cam er
+bwr w</w>
+bri dio</w>
+bre nhi
+blyn edd</w>
+asi dau</w>
+arno ch</w>
+ann u'n</w>
+ail gyl
+ago s
+ade gau</w>
+add aw
+ac ti
+a wydd</w>
+ym atebion</w>
+y l</w>
+tryd ydd</w>
+the ma</w>
+ta ledd</w>
+t on</w>
+su l</w>
+sio p</w>
+sefydl wyd</w>

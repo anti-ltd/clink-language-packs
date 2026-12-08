@@ -1,0 +1,35 @@
+{
+  "code": "si",
+  "preprocessingVersion": 2,
+  "source": {
+    "url": "https://data.hplt-project.org/three/sorted/sin_Sinh/9_1.jsonl.zst",
+    "sha256": "79db5752e79e624690e15598f2328ee22b81ce023522f50814b161b907130f5a",
+    "downloaded": {
+      "bytes": 33554432,
+      "complete": false
+    },
+    "packagingLicense": "CC0-1.0",
+    "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+    "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+  },
+  "counts": {
+    "sentences": 100000,
+    "holdout": 10000,
+    "documents": 1080,
+    "eligibleWords": 15756,
+    "domains": 262
+  },
+  "admission": {
+    "minOccurrences": 8,
+    "minDocuments": 5,
+    "minDomains": 3,
+    "maxWordCodepoints": 32
+  },
+  "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+  "outputs": {
+    "_sentences.tsv": "2308be9d772c0393099fb6631b343919a113fce1eba4aab9d504d0baad24f06c",
+    "_holdout.tsv": "b7c0709ae48ecfb2892dbf463944924b6fa86a4dab25bd064eb1e611e3e34381",
+    ".eligible.txt": "b17c292c6aebb55881439ef8109e2e8d104bfb241c0311813c6560851665c299",
+    ".txt": "9787e52c14afc9b8272eaee00c92fb60e8373a32bad02e027eb7408c47441fe9"
+  }
+}

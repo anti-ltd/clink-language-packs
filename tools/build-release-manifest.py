@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build a release manifest and assets for complete packs only."""
 import hashlib, json, pathlib, shutil, sys
+from training_metadata import verified_training_receipt
 
 # BEGIN repository platform policy (Tools/sync_repository_platforms.py)
 def apply_platforms(root, manifest):
@@ -39,6 +40,11 @@ def neural_metadata(code, source, lexicons):
     if len(lines) < 3 or lines[0] != "BPE1": raise SystemExit(f"{code}: invalid BPE vocabulary")
     vocabulary_size = int(lines[1]); merge_index = 2 + vocabulary_size
     if merge_index >= len(lines): raise SystemExit(f"{code}: truncated BPE vocabulary")
+    receipt = verified_training_receipt(code, source, lexicons)
+    if receipt:
+        return {"format":"bpe", "sentenceCount":receipt["sentenceCount"],
+                "vocabularySize":vocabulary_size, "bpeMerges":int(lines[merge_index]),
+                "modelVersion":receipt["modelVersion"]}
     sentence_path = source / f"{code}_sentences.tsv"
     # Historical packs predate this manifest field and may not retain their raw
     # training corpus in the release checkout. They remain publishable; new wave
@@ -60,6 +66,11 @@ for clex in sorted(path for path in lexicons.glob("*.clex") if not path.name.sta
         print(f"Skipping blocked language {code}", file=sys.stderr)
         continue
     entries = []
+    predictions = lexicons / f"{code}.cpred"
+    if predictions.exists() and predictions.read_bytes()[:4] != b"CPP1":
+        # Downloaded tables only provide suggestions. CPX1 spelling evidence
+        # remains bundled with the app and must never be exported as a pack.
+        raise SystemExit(f"{code}: downloadable prediction context must use CPP1")
     for path in sorted(lexicons.glob(code + ".*")):
         for file in (path.rglob("*") if path.is_dir() else [path]):
             if not release_file(file): continue

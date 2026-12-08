@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "code": "gu",
+  "modelVersion": "multilingual-v3",
+  "sentenceCount": 60167,
+  "corpusSHA256": "e4005192ee6c6746b341e23620b3819f8749fe5ccf3f25cfbf5b131af170fadd",
+  "vocabularySHA256": "65534bc6ca365685ec5546c425b31fd69947dcd0da974aa7311644e674fb0ebf",
+  "weightsSHA256": "658ef7e4516844bec7ee64eda68c08bf1871ed4e206e5fbc5a1283c9a1860302",
+  "graphSHA256": "5624a9259f58c55e1d779c7f964d003e8c65e935cf0a8135522667498369c07e",
+  "portableSHA256": "fbf55cbb0544dbc62fdb49e053d3dc0480bbbc8c7e12b36d39abbbfb8d67a945",
+  "training": {
+    "bpeMerges": 12000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sources": [
+    {
+      "url": "https://data.hplt-project.org/three/sorted/guj_Gujr/9_1.jsonl.zst",
+      "sha256": "123d7bc5debd47bcda539bc48969b1337c8b5558afe6478724b900dff43f5303",
+      "downloaded": {
+        "bytes": 16777216,
+        "complete": false
+      },
+      "packagingLicense": "CC0-1.0",
+      "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+      "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+    },
+    {
+      "url": "https://data.hplt-project.org/three/sorted/guj_Gujr/10_1.jsonl.zst",
+      "sha256": "3ef7c6db88c3341ddea6b9bf5fc337678ad0bde3736a7fda17e77f39bdb2f7dc",
+      "downloaded": {
+        "bytes": 3764612,
+        "complete": true
+      },
+      "packagingLicense": "CC0-1.0",
+      "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+      "selection": "HPLT 3 WDS bin 10, language probability >= .95; bounded per-domain contribution"
+    },
+    {
+      "url": "https://data.hplt-project.org/three/sorted/guj_Gujr/9_1.jsonl.zst",
+      "sha256": "fbdd7222addc2fd96cde0dada39a8efc4137c0c65bf5b97b1a1e086abaeb790a",
+      "downloaded": {
+        "bytes": 67108864,
+        "complete": false
+      },
+      "packagingLicense": "CC0-1.0",
+      "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+      "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+    },
+    {
+      "name": "Retained original pack training corpus",
+      "attribution": "Original source attribution and licenses remain in LICENSE.md and source files; the new corpus is blended with the bounded original sentence sample described in selection."
+    }
+  ],
+  "selection": "Deduplicated normalized training-domain sentences from balanced and expanded corpora, seed71 first60000; up to5000 original sentences seed72, final deduplicated shuffle seed73. Domain-held-out rows excluded upstream.",
+  "preprocessing": "NFC and language-aware casing; Unicode letters/marks/internal joiners; corpus TSV final text field; original training recipe and source preprocessing versions retained in multilingual-models-v3. Later Unicode edge refinements do not retroactively change these frozen training inputs.",
+  "validation": "Independent held-out prediction/preservation/repair audits, CoreML/portable numerical agreement and physical Samsung inference. Platform activation checks are recorded in the final selection. This is not native-speaker certification."
+}

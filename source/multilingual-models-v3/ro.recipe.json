@@ -1,0 +1,122 @@
+{
+  "recipe": {
+    "language": "ro",
+    "sources": [
+      {
+        "path": "extended-corpus/ro_sentences.tsv",
+        "sha256": "64c3930b6d65330c4ba365efc2c5ffa56148bfc463d0c09c606eced51750384e",
+        "receipt": "extended-corpus/ro.sources.json"
+      },
+      {
+        "path": "Tools/wordlists/ro_sentences.tsv",
+        "sha256": "a3fb1879d5db4cbe74e904661362b9a5e7b5b5c351e599155a458d1135c3162d"
+      }
+    ],
+    "sentences": 29995,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+    "corpusSHA256": "d598c58dceda97fd0b9fb1330038b031585d3c0c879a735b3ea1df6452e65c70",
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "ro",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/ron_Latn/9_1.jsonl.zst",
+        "sha256": "d8e20f851639f83bd4a7277697411acdbe5678d9a31a4e9bb2c9f3ab405d491b",
+        "downloaded": {
+          "bytes": 33554432,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 100000,
+        "holdout": 10000,
+        "documents": 1157,
+        "eligibleWords": 19409,
+        "domains": 486
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "wonderlandstudio.ro": 155,
+        "mexgazservice.ro": 98,
+        "experttraining.ro": 85,
+        "ziaruldevrancea.ro": 31,
+        "cool-sea.com": 1000,
+        "hotnews.ro": 317,
+        "jocuridecolorat.ro": 91,
+        "cabletv4us.eu": 1000,
+        "beautifuel.me": 1000,
+        "avocatoo.ro": 66,
+        "popularcongress.org": 1000,
+        "maxautomobile.ro": 48,
+        "observatorulph.ro": 74,
+        "rohealthreview.ro": 102,
+        "rasunetul.ro": 36,
+        "mises.ro": 74,
+        "pasevediamo.com": 1000,
+        "cod-posta.ro": 57,
+        "facemsport.ro": 31,
+        "4vip.ro": 57,
+        "divahair.ro": 31,
+        "csrb.ro": 41,
+        "ziarulderoman.ro": 112,
+        "scoalagti.ro": 114,
+        "revista22.ro": 55,
+        "turismmiraslau.ro": 131,
+        "amtap.md": 27,
+        "oradenet.ro": 20,
+        "ziare.com": 165,
+        "revistacariere.ro": 165,
+        "dvideo.ro": 93,
+        "cardinaltravel.ro": 138,
+        "madlenenailbar.ro": 182,
+        "verzuliu.ro": 72,
+        "autocritica.ro": 58,
+        "baneasacnipt.ro": 32,
+        "zp.ro": 342,
+        "iqads.ro": 286,
+        "bzi.ro": 27,
+        "spranceana.com": 58,
+        "tion.ro": 50,
+        "health.ro": 24,
+        "piataauto.md": 309,
+        "levinlaw.com": 188,
+        "ustraveldocs.com": 44,
+        "wowcatering.ro": 66,
+        "motocultoareprofesionale.ro": 41,
+        "raobooks.com": 25,
+        "sanatateabuzoiana.ro": 33,
+        "planu9.ro": 56,
+        "abcdef.wiki": 88,
+        "hunedoaraevanghelica.ro": 74,
+        "bistritaexpress.ro": 46,
+        "pensiuneatomis.ro": 40,
+        "agrofood.ro": 39,
+        "sagasoftware.ro": 94,
+        "diploma2005.ro": 72,
+        "eurolife-asigurari.ro": 56,
+        "viataromaneasca.eu": 184
+      },
+      "outputs": {
+        "_sentences.tsv": "64c3930b6d65330c4ba365efc2c5ffa56148bfc463d0c09c606eced51750384e",
+        "_holdout.tsv": "9117acb56c33fefc13d9339fbd03063393b4631628be0e919ed8ad4b90eea8dd",
+        ".eligible.txt": "26743ecda63edeb70307411096f5031f1c1c0acd91992a4c3983fc67f4838d82",
+        ".txt": "a6280714c4c6037dd90c5dc09d9d6a199e897cf1cbf791cbdb96d166c3dd36da"
+      }
+    }
+  ]
+}

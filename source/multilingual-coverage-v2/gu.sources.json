@@ -1,0 +1,35 @@
+{
+  "code": "gu",
+  "preprocessingVersion": 2,
+  "source": {
+    "url": "https://data.hplt-project.org/three/sorted/guj_Gujr/9_1.jsonl.zst",
+    "sha256": "fbdd7222addc2fd96cde0dada39a8efc4137c0c65bf5b97b1a1e086abaeb790a",
+    "downloaded": {
+      "bytes": 67108864,
+      "complete": false
+    },
+    "packagingLicense": "CC0-1.0",
+    "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+    "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+  },
+  "counts": {
+    "sentences": 100000,
+    "holdout": 10000,
+    "documents": 831,
+    "eligibleWords": 16386,
+    "domains": 218
+  },
+  "admission": {
+    "minOccurrences": 8,
+    "minDocuments": 5,
+    "minDomains": 3,
+    "maxWordCodepoints": 32
+  },
+  "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+  "outputs": {
+    "_sentences.tsv": "0c9f3b24b62487e9b41aedf4f7ebf7162466f60767b6185d55b142483fcf6dc6",
+    "_holdout.tsv": "d25fd9c12039d4ba2723364480d75cf743112964f7e526993df3a1ba8966767b",
+    ".eligible.txt": "0f6a10599c6e4650a39faeea7e1ed78541ff747cdc4d960f12d6268de25e1381",
+    ".txt": "3f646c9127b50396a73116a70547a5307f6a1bcb93e40960b56f7d90909f32e1"
+  }
+}

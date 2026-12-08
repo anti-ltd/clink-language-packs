@@ -1,0 +1,134 @@
+{
+  "recipe": {
+    "language": "da",
+    "sources": [
+      {
+        "path": "extended-corpus/da_sentences.tsv",
+        "sha256": "56bfafb1a339190bfa4590ff490e9df52e341870053da4153e878e8e23888b91",
+        "receipt": "extended-corpus/da.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/da_sentences.tsv",
+        "sha256": "1781c7ac3881ba4630892e7c11c1ae86179d3d6793fb96e2100b6ea6d7d064da"
+      }
+    ],
+    "sentences": 29997,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+    "corpusSHA256": "65005933854e1d7c1ef60dc9328ef066152dfaff7bee60ff8ae015cedf26a5c8",
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "da",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/dan_Latn/9_1.jsonl.zst",
+        "sha256": "20ef965a6508e4ceb3f2c0648086d4dfa8a8b9ba3652f51313987c9b553a9352",
+        "downloaded": {
+          "bytes": 33554432,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 100000,
+        "holdout": 10000,
+        "documents": 902,
+        "eligibleWords": 12426,
+        "domains": 627
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "danskeakademi.dk": 296,
+        "pengetanken.dk": 1000,
+        "svendsensbutik.com": 51,
+        "annatjanst.com": 151,
+        "geoviden.dk": 113,
+        "greeleymedcare.com": 1000,
+        "hvidovregymnasium.dk": 69,
+        "tradeinn.com": 208,
+        "aalum.dk": 329,
+        "socregh.dk": 98,
+        "nordic-viewpoint.com": 96,
+        "tandlaegebladet.dk": 59,
+        "onlinecasinosdk.com": 89,
+        "mareabravacostarica.com": 188,
+        "gylle.dk": 154,
+        "dedanskesland.dk": 179,
+        "turbulens.net": 184,
+        "erhvervsfronten.dk": 80,
+        "pet-advices.com": 62,
+        "denoffentlige.dk": 399,
+        "escapeaway.dk": 111,
+        "sz-logo.com": 32,
+        "forsilvra.info": 336,
+        "nabi.dk": 171,
+        "storyboardthat.com": 36,
+        "stjernesti.dk": 110,
+        "kgsaucsd.org": 159,
+        "byplanlab.dk": 57,
+        "michaeladamguul.dk": 39,
+        "eftertrykket.dk": 123,
+        "rfarmfresh.com": 84,
+        "mariejavet.com": 59,
+        "regovs.dk": 79,
+        "the-cryptomethod-pro.com": 40,
+        "dansehallerne.dk": 45,
+        "bootstrapping.dk": 170,
+        "toadmin.dk": 232,
+        "uio.no": 234,
+        "xn--pantebrevsln-3cb.dk": 67,
+        "ranumefterskole.dk": 55,
+        "plantinavia.dk": 52,
+        "funtunner.com": 14,
+        "cupoconcept.dk": 142,
+        "ugeskriftet.dk": 40,
+        "watermantravel.dk": 113,
+        "hellosign.com": 35,
+        "grupocomum.org": 180,
+        "medlemsservice.nu": 40,
+        "refocus.dk": 82,
+        "businessnamegenerator.com": 104,
+        "gotutor.dk": 96,
+        "dagensmedicin.dk": 208,
+        "velomore.dk": 110,
+        "trockenblumen-blossom.com": 183,
+        "ey.com": 34,
+        "detailfolk.dk": 34,
+        "praxia.nu": 71,
+        "aarhus.dk": 95,
+        "limpuissance-masculine.fr": 392,
+        "rootszone.dk": 30,
+        "made.dk": 60,
+        "alquileresandamiosbarcelona.es": 151,
+        "altomdata.dk": 73,
+        "tec-rubber.com": 70,
+        "balslow.com": 99,
+        "eeo.dk": 124,
+        "arbejdsmiljoegruppen.dk": 42,
+        "animeguiden.dk": 48,
+        "masterstudies.dk": 57,
+        "rito.dk": 61,
+        "taphoaso85.com": 116
+      },
+      "outputs": {
+        "_sentences.tsv": "56bfafb1a339190bfa4590ff490e9df52e341870053da4153e878e8e23888b91",
+        "_holdout.tsv": "ad3cc50455a1b3e8479cfd9bd11701c74773a7062bbcb4ff754617562cf94bfa",
+        ".eligible.txt": "131182207d722c373116bef5669f996e6629d5143f5b52786ac8801f75f2e9f7",
+        ".txt": "dcb277acd95b90c901bd211816348e0cc41d31d3fea0ae1b286748cf217ad3da"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "code": "hy",
+  "modelVersion": "multilingual-v3",
+  "sentenceCount": 29990,
+  "corpusSHA256": "753b4b5d69e1316ca85dffd160ee13d39e74b8f8a22a4608824beedf262ec8e7",
+  "vocabularySHA256": "8d2e5e8b870587e8947bc18107c562a520409de36a53856ca929006e2712c40d",
+  "weightsSHA256": "de9ed40624e74d2b3ed6fd90d958f7a54b34fbd42eeae6df7c771be486932c64",
+  "graphSHA256": "143b6e37f35dd3c54883b7e22ed6e2ab12c276b432a958ddf45799fd291d8c0f",
+  "portableSHA256": "9f0360103bbf3fe7078745b9053e8b9b23f945aab665b060bcf12a2222d3b643",
+  "training": {
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sources": [
+    {
+      "url": "https://data.hplt-project.org/three/sorted/hye_Armn/9_1.jsonl.zst",
+      "sha256": "cf525d0cffbf1933254a4621571c1fdc4f19f34e4b1a081ac108b8b1505dea00",
+      "downloaded": {
+        "bytes": 33554432,
+        "complete": false
+      },
+      "packagingLicense": "CC0-1.0",
+      "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+      "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+    },
+    {
+      "name": "Retained original pack training corpus",
+      "attribution": "Original source attribution and licenses remain in LICENSE.md and source files; the new corpus is blended with the bounded original sentence sample described in selection."
+    }
+  ],
+  "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+  "preprocessing": "NFC and language-aware casing; Unicode letters/marks/internal joiners; corpus TSV final text field; original training recipe and source preprocessing versions retained in multilingual-models-v3. Later Unicode edge refinements do not retroactively change these frozen training inputs.",
+  "validation": "Independent held-out prediction/preservation/repair audits, CoreML/portable numerical agreement and physical Samsung inference. Platform activation checks are recorded in the final selection. This is not native-speaker certification."
+}

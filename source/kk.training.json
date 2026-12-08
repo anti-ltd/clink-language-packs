@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "code": "kk",
+  "modelVersion": "multilingual-v3",
+  "sentenceCount": 24910,
+  "corpusSHA256": "f1e9f9b6755b9b29b849444267440afb980d1635eff58e6381028cebbc278190",
+  "vocabularySHA256": "029f94bf5ca431a00f68f6fd3d004d79e1facbdda641630d2d4719390ca264d9",
+  "weightsSHA256": "65843e29aa718acfbf222f581edfbaa418b916a6ddea2c813c38915d07dbbde5",
+  "graphSHA256": "dbc864c4471b69634f61e349a867c8986bddadb1292ecfc8712f2b6623688da1",
+  "portableSHA256": "0d084fd017feedd17a778c5340d7f390752edc8c2dbfac087330e3ccddc2719b",
+  "training": {
+    "bpeMerges": 4000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sources": [
+    {
+      "url": "https://data.hplt-project.org/three/sorted/kaz_Cyrl/9_1.jsonl.zst",
+      "sha256": "2f0ce5154c9d55acaba1f8ab379e68626dac96b164f18e6d2d5471e36c650046",
+      "downloaded": {
+        "bytes": 16777216,
+        "complete": false
+      },
+      "packagingLicense": "CC0-1.0",
+      "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+      "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+    },
+    {
+      "name": "Retained original pack training corpus",
+      "attribution": "Original source attribution and licenses remain in LICENSE.md and source files; the new corpus is blended with the bounded original sentence sample described in selection."
+    }
+  ],
+  "selection": "Seed-42 shuffled first 20000 training-domain HPLT sentences plus up to 5000 original corpus sentences; deduplicated, seed-43 combined shuffle",
+  "preprocessing": "NFC and language-aware casing; Unicode letters/marks/internal joiners; corpus TSV final text field; original training recipe and source preprocessing versions retained in multilingual-models-v3. Later Unicode edge refinements do not retroactively change these frozen training inputs.",
+  "validation": "Independent held-out prediction/preservation/repair audits, CoreML/portable numerical agreement and physical Samsung inference. Platform activation checks are recorded in the final selection. This is not native-speaker certification."
+}

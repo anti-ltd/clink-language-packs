@@ -1,0 +1,192 @@
+{
+  "recipe": {
+    "language": "ml",
+    "sources": [
+      {
+        "path": "balanced-corpus/ml_sentences.tsv",
+        "sha256": "22ff2810f169c515ef3864ac0039952b9acc44f2a4d1ecbc9e28426fd3d0edff",
+        "receipt": "balanced-corpus/ml.sources.json"
+      },
+      {
+        "path": "expanded-corpus/ml_sentences.tsv",
+        "sha256": "75860489a38d23789c0097a5e184b10113c4b1af9ef3e6c01811c34bc0c860cc",
+        "receipt": "expanded-corpus/ml.sources.json"
+      },
+      {
+        "path": "clink-index/clink-language-packs/source/ml_sentences.tsv",
+        "sha256": "ea84335a4bbec849bec48671257b540272c5c5e99a3b75d39d9e0d989844b8b5"
+      }
+    ],
+    "sentences": 60894,
+    "selection": "Deduplicated normalized training-domain sentences from balanced and expanded corpora, seed71 first60000; up to5000 original sentences seed72, final deduplicated shuffle seed73. Domain-held-out rows excluded upstream. Continued for three additional epochs at learning rate0.0005; Adam restarted from frozen three-epoch weights; exact BPE token IDs reused.",
+    "corpusSHA256": "2117bf9537d67bbb911709c4f8035cdcc7f03dc6c18787a1aa87b4610519c18b",
+    "bpeMerges": 12000,
+    "epochs": 6,
+    "batch": 512,
+    "seed": 0,
+    "window": 12,
+    "vocabularySource": "/Volumes/Whitehouse/Clink-iOS/test-results/multilingual-models-remaining/.build/refined-resources/Lexicons/ml.bpevocab",
+    "continuedFromCheckpointSHA256": "9c78eb63c41c4e102466391574e7e2738ecbfd5f91e3eceb062c63c5c54f52ca",
+    "reuseVocabularySHA256": "71d716e0eaf54295813d3b12763845d7a7aaaebc3af0a091a47709bef0e4baaa",
+    "learningRateSchedule": [
+      {
+        "epochs": [
+          0,
+          1,
+          2
+        ],
+        "learningRate": 0.001
+      },
+      {
+        "epochs": [
+          3,
+          4,
+          5
+        ],
+        "learningRate": 0.0005
+      }
+    ]
+  },
+  "sourceReceipts": [
+    {
+      "code": "ml",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/mal_Mlym/9_1.jsonl.zst",
+        "sha256": "da6858cfb5d0d7e1ee237b26274643fb5b32aaa768e514c70281a0e9470e5ae2",
+        "downloaded": {
+          "bytes": 16777216,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 50000,
+        "holdout": 5000,
+        "documents": 621,
+        "eligibleWords": 7882,
+        "domains": 207
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "zodiacsigns-horoscope.com": 192,
+        "sunnivoice.net": 500,
+        "narendramodi.in": 500,
+        "sodari.in": 97,
+        "kathakavyam.com": 63,
+        "reporterlive.com": 169,
+        "aiderfoundation.org": 123,
+        "drjojojosephoncosurgeon.org": 92,
+        "islamonweb.net": 500,
+        "metrovaartha.com": 228,
+        "sathyadeepam.org": 500,
+        "malankaraorthodox.tv": 89,
+        "tax-definition.org": 310,
+        "m3db.com": 296,
+        "snehasamvadam.org": 63,
+        "epiccharterschools.org": 40,
+        "sayahna.org": 500,
+        "indiavisionmedia.com": 115,
+        "azchavattomonline.com": 59,
+        "timurovets.com": 50,
+        "measurable-difference.com": 125,
+        "m3dbcafe.com": 111,
+        "globalindiannews.in": 104,
+        "assisijeevan.com": 174
+      },
+      "outputs": {
+        "_sentences.tsv": "22ff2810f169c515ef3864ac0039952b9acc44f2a4d1ecbc9e28426fd3d0edff",
+        "_holdout.tsv": "4e345efdde1c6e90462a3ca3181b325126125905ad937740e7cf8f22293e560d",
+        ".eligible.txt": "95bbf3ecd4c9127248484f3a5fb133493d429ab2a4067bc060fcc3d65dec1b83",
+        ".txt": "ca08ac76d3d440658e24571e5b900a61a4675230000038ef92549887796246c1"
+      }
+    },
+    {
+      "code": "ml",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/mal_Mlym/10_1.jsonl.zst",
+        "sha256": "b48331f59dd70b7e1da15f59f857ddd2f18a2dd9aec56f22a6717631f0f3c929",
+        "downloaded": {
+          "bytes": 67108864,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 10, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 200000,
+        "holdout": 20000,
+        "documents": 2259,
+        "eligibleWords": 29480,
+        "domains": 363
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "narendramodi.in": 1566,
+        "assisijeevan.com": 626,
+        "pudava.in": 51,
+        "truecopy.media": 1109,
+        "keralaexpress.com": 556,
+        "sathyadeepam.org": 1191,
+        "indianexpress.com": 564,
+        "sayahna.org": 2000,
+        "islamonweb.net": 1531,
+        "werindia.com": 2000,
+        "readvision.in": 97,
+        "zerkalo-fastpay-kazino.best": 39,
+        "xn--3vco8bbsc6cd9b3fe9ng.com": 374,
+        "southwrap.in": 181,
+        "news18.com": 704,
+        "wkg-ch.org": 223,
+        "mymediatrend.com": 222,
+        "healthylifehappylife.in": 60,
+        "theeditor.in": 1549,
+        "thejasnews.com": 218,
+        "thekeralapost.com": 92,
+        "tripeat.in": 79,
+        "litart.media": 124,
+        "ezzalive.com": 148,
+        "sreyas.in": 1573,
+        "wayanadvartha.com": 72,
+        "snehasamvadam.org": 944,
+        "davefineart.com": 146,
+        "m3dbcafe.com": 82,
+        "mallupixmedia.com": 26,
+        "sathyadhara.com": 91,
+        "cdhcinstrument.com": 23,
+        "thafseeramani.com": 169,
+        "truthlive.news": 109,
+        "malankaraorthodox.tv": 196,
+        "starvisionnews.com": 202,
+        "kambikathakal.me": 441,
+        "reporterlive.com": 53,
+        "channeliam.com": 152,
+        "newsrupt.in": 93,
+        "omg-solutions.com": 248,
+        "indiavisionmedia.com": 76
+      },
+      "outputs": {
+        "_sentences.tsv": "75860489a38d23789c0097a5e184b10113c4b1af9ef3e6c01811c34bc0c860cc",
+        "_holdout.tsv": "1aa39678ab1103c8ae2d8ab342c5280157646c89ebfffdc91865cbb9d0dc3f97",
+        ".eligible.txt": "039a67db82dc602b2d1872fb051dfeaf8751a212290a53ba2c6a6509bd0e5909",
+        ".txt": "2c2a99cc25fbce666f812c3c0f36685cc47fd0d3c5101d7abddb0cc4d282ea25"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "code": "pa",
+  "preprocessingVersion": 2,
+  "source": {
+    "url": "https://data.hplt-project.org/three/sorted/pan_Guru/9_1.jsonl.zst",
+    "sha256": "5640705d6ca689124ce485d9d42aba415ab6419391ad60f1348688e1f5319085",
+    "downloaded": {
+      "bytes": 33554432,
+      "complete": false
+    },
+    "packagingLicense": "CC0-1.0",
+    "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+    "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+  },
+  "counts": {
+    "sentences": 100000,
+    "holdout": 10000,
+    "documents": 690,
+    "eligibleWords": 13370,
+    "domains": 252
+  },
+  "admission": {
+    "minOccurrences": 8,
+    "minDocuments": 5,
+    "minDomains": 3,
+    "maxWordCodepoints": 32
+  },
+  "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+  "outputs": {
+    "_sentences.tsv": "45e70498993a36cadbf5f34372c7737c2f936e960f3286712504e254e19354ba",
+    "_holdout.tsv": "be941bea8f5cc1171316505a396d2c3e06168bc16b8936ffe760885ba9994632",
+    ".eligible.txt": "1155ae50e259700d891157b55dcd792e23632f376b55fe86d6e2212df0b429a7",
+    ".txt": "d37aed360543cbddfb28213bea1f7e489733335cac994430d24240fdd5db2a57"
+  }
+}

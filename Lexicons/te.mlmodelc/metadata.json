@@ -7,9 +7,9 @@
         "hasShapeFlexibility" : "0",
         "isOptional" : "0",
         "dataType" : "Float16",
-        "formattedType" : "MultiArray (Float16 1 × 2116)",
+        "formattedType" : "MultiArray (Float16 1 × 12103)",
         "shortDescription" : "",
-        "shape" : "[1, 2116]",
+        "shape" : "[1, 12103]",
         "name" : "logProbs",
         "type" : "MultiArray"
       }
@@ -23,8 +23,9 @@
       "Ios16.softmax" : 1,
       "Ios17.scatter" : 2,
       "Ios17.transpose" : 1,
+      "Select" : 2,
       "Ios17.expandDims" : 2,
-      "Ios17.add" : 10,
+      "Ios17.add" : 12,
       "Ios16.sigmoid" : 4,
       "Ios17.sliceByIndex" : 7,
       "Ios17.squeeze" : 4,
@@ -35,10 +36,11 @@
       "Ios17.less" : 2,
       "Ios17.sub" : 2,
       "Ios17.tanh" : 2,
-      "Ios17.cast" : 11,
+      "Ios17.cast" : 14,
       "Ios17.log" : 1,
       "Ios17.linear" : 14,
       "Ios17.concat" : 5,
+      "Ios17.greaterEqual" : 2,
       "Ios17.mul" : 6
     },
     "computePrecision" : "Mixed (Float16, Float32, Int16, Int32, UInt16)",
@@ -58,8 +60,9 @@
       "name" : "MLModelType_mlProgram"
     },
     "userDefinedMetadata" : {
-      "com.github.apple.coremltools.version" : "8.0",
-      "com.github.apple.coremltools.source" : "torch==2.4.0",
+      "com.github.apple.coremltools.conversion_date" : "2026-10-21",
+      "com.github.apple.coremltools.source" : "torch==2.8.0",
+      "com.github.apple.coremltools.version" : "9.0",
       "com.github.apple.coremltools.source_dialect" : "TorchScript"
     },
     "inputSchema" : [

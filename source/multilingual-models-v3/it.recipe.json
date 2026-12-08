@@ -1,0 +1,138 @@
+{
+  "recipe": {
+    "language": "it",
+    "sources": [
+      {
+        "path": "extended-corpus/it_sentences.tsv",
+        "sha256": "4da32fd60a5a716ce8b36b54025e016321c76579d651663a8c4ab83aacbc0c71",
+        "receipt": "extended-corpus/it.sources.json"
+      },
+      {
+        "path": "Tools/wordlists/it_sentences.tsv",
+        "sha256": "1c0695905011097dc9de0d095910fdb6cd3bcf493f5a923a3f74981584e83cff"
+      }
+    ],
+    "sentences": 30000,
+    "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+    "corpusSHA256": "9327789da802596bfdd0f86f2ffba92cff3d16a77e24d98ba7090d505d3ec008",
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sourceReceipts": [
+    {
+      "code": "it",
+      "preprocessingVersion": 3,
+      "source": {
+        "url": "https://data.hplt-project.org/three/sorted/ita_Latn/9_1.jsonl.zst",
+        "sha256": "47ce4431839aa1ed00caf88e90e15412724325108379d13b9e5f0154ee7801d9",
+        "downloaded": {
+          "bytes": 33554432,
+          "complete": false
+        },
+        "packagingLicense": "CC0-1.0",
+        "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+        "selection": "HPLT 3 WDS bin 9, language probability >= .95; bounded per-domain contribution"
+      },
+      "counts": {
+        "sentences": 100000,
+        "holdout": 10000,
+        "documents": 1213,
+        "eligibleWords": 16655,
+        "domains": 926
+      },
+      "admission": {
+        "minOccurrences": 8,
+        "minDocuments": 5,
+        "minDomains": 3,
+        "maxWordCodepoints": 32
+      },
+      "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+      "holdoutDomains": {
+        "giardinodel.it": 59,
+        "marcoallanti.com": 35,
+        "siani-food.com": 151,
+        "abrolproperties.com": 172,
+        "bergonziufficio.it": 148,
+        "china-files.com": 130,
+        "nile-tours.com": 125,
+        "gazzettadellemilia.it": 129,
+        "sognare.biz": 720,
+        "torneoletterariodirobinson.it": 98,
+        "aranzulla.it": 196,
+        "decrescita.it": 59,
+        "ordineavvocatiroma.it": 40,
+        "ac.uk": 1000,
+        "thewaymagazine.it": 42,
+        "barba-legal.com": 120,
+        "mazzoninews.com": 527,
+        "tecnicadellascuola.it": 40,
+        "exlibris20.it": 77,
+        "mambart.com": 388,
+        "rollingstone.it": 54,
+        "socalcozycats.com": 110,
+        "personaedanno.it": 23,
+        "procontro.com": 210,
+        "fchub.it": 77,
+        "videogiochi.com": 35,
+        "jotform.com": 138,
+        "tiscali.it": 74,
+        "com.mx": 56,
+        "nagora.org": 120,
+        "micam.it": 33,
+        "psychiatryonline.it": 39,
+        "recyclingweb.it": 31,
+        "nuovacosenza.com": 83,
+        "thestrokesports.com": 130,
+        "ziipbeauty.it": 52,
+        "horroritalia24.it": 45,
+        "afrretail.com": 251,
+        "scheletri.com": 115,
+        "fashiontravel.it": 139,
+        "infomoduli.it": 82,
+        "altreconomia.it": 67,
+        "mgeimt.com": 149,
+        "ildubbio.news": 36,
+        "greenreport.it": 74,
+        "europadellaliberta.it": 48,
+        "bluestonefs.com": 190,
+        "frizzifrizzi.it": 89,
+        "benecomune.net": 79,
+        "cipra.org": 97,
+        "medicalmed.de": 116,
+        "automoto.it": 86,
+        "mgmediatech.com": 69,
+        "911myfood.com": 125,
+        "ildomaniditalia.eu": 23,
+        "ecomuseovalledeilaghi.it": 51,
+        "radicali.it": 157,
+        "lifedentalspa.ro": 130,
+        "libertas.sm": 29,
+        "dottlattuada.it": 62,
+        "rfidlivestock.com": 122,
+        "amanikelly.com": 500,
+        "accademia20.it": 71,
+        "whitehuskyfilms.com": 232,
+        "bahteramulyajaya.com": 59,
+        "jeuxtricheastuce.fr": 50,
+        "icrewplay.com": 51,
+        "freeforumzone.com": 79,
+        "muncyt.es": 32,
+        "reteimola.it": 98,
+        "scomodo.org": 271,
+        "hitopindustrial.com": 183,
+        "srichinmoylibrary.com": 96,
+        "oppmed.com": 148,
+        "korazym.org": 178
+      },
+      "outputs": {
+        "_sentences.tsv": "4da32fd60a5a716ce8b36b54025e016321c76579d651663a8c4ab83aacbc0c71",
+        "_holdout.tsv": "e0ed26c8423aac3982f934ecd7ad92c2f1316a7b9fe4e216c230bf68eac065fa",
+        ".eligible.txt": "3528d4436e11f951b38e5315f8cd610a3e35d3f5228073b8d861c6ec1bbdc37f",
+        ".txt": "fa9c421300027e2722b2b244cefca5540640cdef41e499907857735a77d927b8"
+      }
+    }
+  ]
+}

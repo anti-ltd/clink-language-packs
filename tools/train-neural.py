@@ -33,6 +33,7 @@ Usage: python3 Tools/train_lm.py --lang en --bpe 12000
 """
 import argparse
 import os
+import re
 import pathlib
 import sys
 import unicodedata
@@ -48,6 +49,8 @@ def canonicalize(lang, word):
     """Normalize legacy corpus spellings to the characters the keyboard emits."""
     if lang == "ro":
         return word.replace("ş", "ș").replace("ţ", "ț")
+    if lang == "fa":
+        return word.replace("ي", "ی").replace("ك", "ک")
     return word
 
 
@@ -116,42 +119,86 @@ def build_vocab(lang, cap):
 
 # Strip surrounding punctuation/quotes, lowercase, keep only letter tokens (internal
 # apostrophes allowed, so "don't"/"i'm" survive). Returns None for anything that
-# isn't a clean word — digits, hyphenates, symbols, emoji — so the vocab and the
+# isn't a clean word — digits, symbols, emoji — so the vocab and the
 # training tokens are real words, not corpus artefacts.
 _STRIP = ".,!?;:\"'()[]{}…—–-«»¿¡*_/\\|@#"
 
 
 def clean_word(w, lang=None):
-    w = canonicalize(lang, w.strip().lower()).strip(_STRIP)
+    # Match the runtime scalar tokenizer, including decomposed dotted I.
+    w = unicodedata.normalize("NFC", w)
+    if lang in ("tr", "az"):
+        w = w.replace("İ", "i").replace("I", "ı")
+    w = canonicalize(lang, w.strip().lower())
+    # Strip nested Unicode quotation/bracket edges in one pass. Do not strip
+    # every punctuation scalar: Burmese grammatical marks remain word content.
+    punctuation = _STRIP + "“”‘’。！？।॥።፣፤፥፦፧፨،؛؟۔၊။។៕‽"
+    def edge(c):
+        return c in punctuation or unicodedata.category(c) in {"Ps", "Pe", "Pi", "Pf"}
+    while w and edge(w[0]): w = w[1:]
+    while w and edge(w[-1]): w = w[:-1]
     if not w:
         return None
-    for c in w:
-        # Indic and several other scripts use combining vowel/sign marks inside
-        # ordinary words.  `str.isalpha()` is false for those marks, so accept
-        # Unicode mark categories while still rejecting punctuation and digits.
-        if not (c.isalpha() or unicodedata.category(c).startswith("M") or c == "'"):
+    has_letter = False
+    for i, c in enumerate(w):
+        if c.isalpha():
+            has_letter = True
+        elif unicodedata.category(c).startswith("M"):
+            # Python isalpha excludes vowel signs, viramas and accents. They
+            # belong to the preceding letter in the model's scalar tokenizer.
+            if not has_letter:
+                return None
+        elif c in "\u200c\u200d":
+            # Internal joining controls are orthographic in Persian and Indic
+            # text. A bare/terminal control is not an independently valid word.
+            terminal_virama = i + 1 == len(w) and i > 0 and unicodedata.combining(w[i - 1]) == 9
+            if not has_letter or (not terminal_virama and (i + 1 == len(w) or not w[i + 1].isalpha())):
+                return None
+        elif c in "'-":
+            has_letter = False
+        else:
             return None
     return w
 
 
+def sentence_text(line):
+    """Text is the last TSV field: plain text, id/text, or Tatoeba id/lang/text.
+
+    The language metadata is not sentence context. Splitting only at the first
+    tab accidentally trained a synthetic language-code word at every boundary.
+    """
+    return line.rsplit("\t", 1)[-1].strip()
+
+
+def sentence_segments(text, lang):
+    """Keep sentence and rejected-token boundaries; never invent adjacency."""
+    for clause in re.split(r'[.!?‽。！？।॥።፧፨؟۔။។៕]+', text):
+        current = []
+        for raw in clause.split():
+            token = clean_word(raw, lang)
+            if token is None:
+                if current:
+                    yield current
+                    current = []
+            else:
+                current.append(token)
+        if current:
+            yield current
+
+
 def iter_sentences(lang, max_lines):
-    """Yield cleaned, tokenized lowercased sentences from <lang>_sentences.tsv. The
-    file is `id<TAB>sentence`; we take the text column and clean each token so the
-    training distribution matches the cleaned vocab (no "you." vs "you" split)."""
+    """Read final TSV text and retain real, language-correct token boundaries."""
     path = os.path.join(SOURCE, f"{lang}_sentences.tsv")
     if not os.path.exists(path):
-        sys.exit(f"missing {path} — create it from your sentence corpus first")
+        sys.exit(f"missing {path} — supply the training corpus first")
     n = 0
     with open(path, encoding="utf-8") as f:
         for line in f:
-            if max_lines and n >= max_lines:
-                break
-            text = line.split("\t", 1)[-1].strip().lower()
-            if text:
-                toks = [t for t in (clean_word(x, lang) for x in text.split()) if t]
-                if toks:
-                    yield toks
-                    n += 1
+            for tokens in sentence_segments(sentence_text(line), lang):
+                if max_lines and n >= max_lines:
+                    return
+                yield tokens
+                n += 1
 
 
 # ─── BPE subword tokenizer (Phase 4) ───────────────────────────────────────
@@ -195,33 +242,63 @@ def train_bpe(sentences, num_merges):
     merges = []
     print(f"[bpe] {len(word_freqs)} unique words, {len(vocab_set)} initial tokens")
 
-    # Step 3: greedily merge the most frequent adjacent pair, repeat.
+    # Update only words containing the selected pair. Recounting the entire
+    # corpus for each merge made restoring missing-script models prohibitively
+    # slow. Counts and the original lexical tie-break are identical.
+    import collections
+    import heapq
+    sequences = list(word_freqs)
+    frequencies = list(word_freqs.values())
+    pair_counts = collections.Counter()
+    owners = collections.defaultdict(set)
+    for number, tokens in enumerate(sequences):
+        counts = collections.Counter(zip(tokens, tokens[1:]))
+        for pair, count in counts.items():
+            pair_counts[pair] += count * frequencies[number]
+            owners[pair].add(number)
+
+    class Priority:
+        __slots__ = ("count", "pair")
+        def __init__(self, count, pair): self.count, self.pair = count, pair
+        def __lt__(self, other):
+            return (self.count, self.pair) > (other.count, other.pair)
+
+    heap = [Priority(count, pair) for pair, count in pair_counts.items()]
+    heapq.heapify(heap)
     for step in range(num_merges):
-        pair_counts = {}
-        for tokens, freq in word_freqs.items():
-            for i in range(len(tokens) - 1):
-                pair = (tokens[i], tokens[i + 1])
-                pair_counts[pair] = pair_counts.get(pair, 0) + freq
-        if not pair_counts:
-            break
-        best_pair = max(pair_counts, key=lambda p: (pair_counts[p], p))
+        while heap:
+            item = heapq.heappop(heap)
+            if item.count > 0 and pair_counts.get(item.pair) == item.count: break
+        else: break
+        best_pair = item.pair
         merged = best_pair[0] + best_pair[1]
-        merges.append(best_pair)
-        vocab_set.add(merged)
-        new_word_freqs = {}
-        for tokens, freq in word_freqs.items():
-            new_tokens = []
+        merges.append(best_pair); vocab_set.add(merged)
+        changed_pairs = set()
+        for number in tuple(owners[best_pair]):
+            tokens = sequences[number]
+            old = collections.Counter(zip(tokens, tokens[1:]))
+            result = []
             i = 0
             while i < len(tokens):
-                if i < len(tokens) - 1 and tokens[i] == best_pair[0] and tokens[i + 1] == best_pair[1]:
-                    new_tokens.append(merged)
-                    i += 2
+                if i + 1 < len(tokens) and (tokens[i], tokens[i + 1]) == best_pair:
+                    result.append(merged); i += 2
                 else:
-                    new_tokens.append(tokens[i])
-                    i += 1
-            key = tuple(new_tokens)
-            new_word_freqs[key] = new_word_freqs.get(key, 0) + freq
-        word_freqs = new_word_freqs
+                    result.append(tokens[i]); i += 1
+            sequences[number] = tuple(result)
+            new = collections.Counter(zip(result, result[1:]))
+            for pair in old.keys() | new.keys():
+                delta = new[pair] - old[pair]
+                if delta:
+                    pair_counts[pair] += delta * frequencies[number]
+                    changed_pairs.add(pair)
+                if pair not in new: owners[pair].discard(number)
+                elif pair not in old: owners[pair].add(number)
+        for pair in changed_pairs:
+            if pair_counts[pair] > 0:
+                heapq.heappush(heap, Priority(pair_counts[pair], pair))
+        if len(heap) > 8 * len(pair_counts):
+            heap = [Priority(count, pair) for pair, count in pair_counts.items() if count > 0]
+            heapq.heapify(heap)
         if (step + 1) % 2000 == 0:
             print(f"[bpe] merge {step + 1}/{num_merges}: '{best_pair[0]}' + '{best_pair[1]}' -> '{merged}'")
 

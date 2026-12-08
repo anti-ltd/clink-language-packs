@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "code": "hi_latn",
+  "modelVersion": "multilingual-v3",
+  "sentenceCount": 18691,
+  "corpusSHA256": "5e97c706042b9fa1e5d318fc34356952864290afd1fa90dc56f0b5217c5ed6e6",
+  "vocabularySHA256": "8195e403bc69af502b80ed7955d59c16bf53085da027227a57a8c98a05e32ec9",
+  "weightsSHA256": "3b6c7e0a801e3ecec9ed11fb532c56b4f21266de9d1bdff9ba6cc673cd9f86d3",
+  "graphSHA256": "bb3195cfc2fd32ec0008f5924283b3c6e137edb939dd32d851d32672ef751a21",
+  "portableSHA256": "df33d3b82d0f9ec3f7a580535040db016482124da8128f8928ca92bdc2766996",
+  "training": {
+    "bpeMerges": 12000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sources": [
+    {
+      "url": "https://huggingface.co/datasets/LingoIITGN/HinGE/resolve/main/HinGE.csv",
+      "name": "HinGE",
+      "author": "Vivek Srivastava and Mayank Singh, Lingo Research Group IIT Gandhinagar",
+      "license": "CC-BY-4.0",
+      "scope": "Only Human-generated Hinglish; WAC and PAC generated columns excluded. Authored translations, not spontaneous chat.",
+      "sha256": "dcfaf37ca9d7528e27da7be6b0cfffafb8bbe7825fe4da45077b96236cd9c9c3",
+      "trainingRows": 4981,
+      "heldoutRows": 638,
+      "excludedOriginalTraining": 0,
+      "split": "SHA256 source identity mod10=0 heldout; normalized duplicates and all exact original training sentences excluded",
+      "sourceGroups": 1976
+    },
+    {
+      "name": "Retained original pack training corpus",
+      "attribution": "Original source attribution and licenses remain in LICENSE.md and source files; the new corpus is blended with the bounded original sentence sample described in selection."
+    }
+  ],
+  "selection": "Source-group-held-out human-authored Romanized corpus training rows plus up to60000 original corpus rows, deduplicated and shuffled seed73; all new held-out rows excluded upstream.",
+  "preprocessing": "NFC and language-aware casing; Unicode letters/marks/internal joiners; corpus TSV final text field; original training recipe and source preprocessing versions retained in multilingual-models-v3. Later Unicode edge refinements do not retroactively change these frozen training inputs.",
+  "validation": "Independent held-out prediction/preservation/repair audits, CoreML/portable numerical agreement and physical Samsung inference. Platform activation checks are recorded in the final selection. This is not native-speaker certification."
+}

@@ -1,0 +1,35 @@
+{
+  "code": "ta",
+  "preprocessingVersion": 2,
+  "source": {
+    "url": "https://data.hplt-project.org/three/sorted/tam_Taml/10_1.jsonl.zst",
+    "sha256": "fc61a7eb21a903cae67b7309c7e83b0522e6255c6a4f3be58dfc411d1a6f7649",
+    "downloaded": {
+      "bytes": 52428800,
+      "complete": false
+    },
+    "packagingLicense": "CC0-1.0",
+    "underlyingText": "Original website rights retained; https://data.hplt-project.org/one/",
+    "selection": "HPLT 3 WDS bin 10, language probability >= .95; bounded per-domain contribution"
+  },
+  "counts": {
+    "sentences": 100000,
+    "holdout": 10000,
+    "documents": 829,
+    "eligibleWords": 16356,
+    "domains": 504
+  },
+  "admission": {
+    "minOccurrences": 8,
+    "minDocuments": 5,
+    "minDomains": 3,
+    "maxWordCodepoints": 32
+  },
+  "holdout": "SHA256 domain modulo 10 == 0; excluded from all frequency and pair counts",
+  "outputs": {
+    "_sentences.tsv": "430d4efffd8b6f17fd58d8da5aaa6afef862705ca4efb273c574b70fa76fd554",
+    "_holdout.tsv": "132f638e3b0f2f4d84c036e92bc8920ea0432d0c6fef2a36832ec7bdff103cc7",
+    ".eligible.txt": "99a847a846d7c9b05d03dd875b675c1f52f40c80e65544914f186fb1f3f6daef",
+    ".txt": "7e4aeda60624e4164f360e23c65c560df378bbb36c384849b77fcdf896402218"
+  }
+}

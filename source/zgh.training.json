@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "code": "zgh",
+  "modelVersion": "multilingual-v3",
+  "sentenceCount": 10768,
+  "corpusSHA256": "b9ddad4a10ad7374d2094b8248ed42ef6bc7fe8906ba1300d03a62cf4afb7fa4",
+  "vocabularySHA256": "99f86fd794b12ef9184fb97b7519bd9a7909cb3bcb4aa15f485fc28eef6aebd7",
+  "weightsSHA256": "00b791ec40fc3a37d02d1e43b7f6174beb252080526f38358b4a0e8a6afec42a",
+  "graphSHA256": "0f54e8f5e8b3e520c6cffda8b6ad826c78727b2b7d4348aa8ac21e63a8583521",
+  "portableSHA256": "b82270926e010aa7abcf2ab1cd80f18d920f2e7b29866d5802ce246dbd2dd3e4",
+  "training": {
+    "bpeMerges": 8000,
+    "epochs": 3,
+    "batch": 512,
+    "seed": 0,
+    "window": 12
+  },
+  "sources": [
+    {
+      "name": "OLDI Seed Standard Moroccan Tamazight, expert-corrected 2025 revision",
+      "url": "https://huggingface.co/datasets/openlanguagedata/oldi_seed",
+      "revision": "4bcdd99e91519487e98eef8efad17200959b8367",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Oktem, Farhi, Essaidi, Jabouja and Boudichat (2025), Correcting the Tamazight Portions of FLORES+ and OLDI Seed Datasets; Maillard et al. (2023), Small Data, Big Impact.",
+      "card": "https://oldi.org/cards/seed/zgh_Tfng",
+      "sha256": "e8b7e33f274827dc2c941cf089dd8c3e1a57456559eb2fea0e23de9edc3b7b6b"
+    },
+    {
+      "name": "Retained original pack training corpus",
+      "attribution": "Original source attribution and licenses remain in LICENSE.md and source files; the new corpus is blended with the bounded original sentence sample described in selection."
+    }
+  ],
+  "selection": "Deduplicated normalized training-domain sentences, seed181 first25000 plus up to5000 original sentences seed182, final shuffle seed183. Domain-held-out text excluded upstream.",
+  "preprocessing": "NFC and language-aware casing; Unicode letters/marks/internal joiners; corpus TSV final text field; original training recipe and source preprocessing versions retained in multilingual-models-v3. Later Unicode edge refinements do not retroactively change these frozen training inputs.",
+  "validation": "Independent held-out prediction/preservation/repair audits, CoreML/portable numerical agreement and physical Samsung inference. Platform activation checks are recorded in the final selection. This is not native-speaker certification."
+}
